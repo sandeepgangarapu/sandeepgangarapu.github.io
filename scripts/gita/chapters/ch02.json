@@ -1,0 +1,99 @@
+{
+ "chapter": 2,
+ "app_title": "Gītā 2",
+ "title": "Bhagavad Gītā, Chapter 2: learn to chant and understand it",
+ "description": "Learn Chapter 2 of the Bhagavad Gita, Sankhya Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · సాంఖ్యయోగః · Learn to chant and understand it",
+ "og_description": "All 72 verses of Chapter 2 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "ద్వితీయోఽధ్యాయః",
+ "title_te": "సాంఖ్యయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 2: The Yoga of Knowledge",
+ "name_en": "The Yoga of Knowledge",
+ "intro": "Arjuna, still sitting in his chariot, asks Kṛṣṇa to teach him, and the teaching begins: the Self that cannot be killed, a warrior’s duty, action without craving for results, and the person whose wisdom is steady. It is often called a summary of the whole Gītā. It has 72 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Most verses are in the anuṣṭubh meter, two lines of sixteen syllables chanted to one tune. Verses 5–8, 20, 22, 29 and 70 are in the longer triṣṭubh meter, four quarters of eleven syllables, with a tune of their own.",
+  "Know who is speaking. Sañjaya speaks in verses 1 and 9–10; Arjuna speaks in verses 4–8 and 54; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Read the meaning before you memorize. Verses 11 to 30 build one argument about the Self, and verses 55 to 72 answer one question, so learn each scene as a whole.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "In the second chapter Arjuna, unable to decide what is right, becomes Kṛṣṇa’s student. Kṛṣṇa first explains the Self, which is never born and never dies; then a warrior’s duty; then the yoga of acting without clinging to results; and he ends with a portrait of the person whose wisdom is steady. Verse 2.47, on doing your work without claiming its fruits, is among the best known in the Gītā."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde sāṅkhyayogo nāma dvitīyo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the second chapter, called the Yoga of Knowledge (Sāṅkhya), in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "plea",
+   "from": 1,
+   "to": 10,
+   "te": "అర్జునుడి శరణాగతి",
+   "en": "Arjuna’s Plea",
+   "gist": "He asks to be taught"
+  },
+  {
+   "key": "self",
+   "from": 11,
+   "to": 30,
+   "te": "ఆత్మ తత్త్వం",
+   "en": "The Undying Self",
+   "gist": "The Self cannot be killed"
+  },
+  {
+   "key": "duty",
+   "from": 31,
+   "to": 38,
+   "te": "స్వధర్మం",
+   "en": "A Warrior’s Duty",
+   "gist": "Why he should fight"
+  },
+  {
+   "key": "action",
+   "from": 39,
+   "to": 53,
+   "te": "కర్మయోగం",
+   "en": "Yoga of Action",
+   "gist": "Act without craving results"
+  },
+  {
+   "key": "steady",
+   "from": 54,
+   "to": 72,
+   "te": "స్థితప్రజ్ఞుడు",
+   "en": "The Steady Mind",
+   "gist": "Marks of the wise"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Sañjaya narrates"
+  ],
+  [
+   2,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   4,
+   "Arjuna pleads"
+  ],
+  [
+   9,
+   "Sañjaya narrates"
+  ],
+  [
+   11,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   54,
+   "Arjuna asks"
+  ],
+  [
+   55,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

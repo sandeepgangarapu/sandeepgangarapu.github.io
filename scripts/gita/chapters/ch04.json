@@ -1,0 +1,75 @@
+{
+ "chapter": 4,
+ "app_title": "Gītā 4",
+ "title": "Bhagavad Gītā, Chapter 4: learn to chant and understand it",
+ "description": "Learn Chapter 4 of the Bhagavad Gita, Jnana Karma Sannyasa Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · జ్ఞానకర్మసన్న్యాసయోగః · Learn to chant and understand it",
+ "og_description": "All 42 verses of Chapter 4 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "చతుర్థోఽధ్యాయః",
+ "title_te": "జ్ఞానకర్మసన్న్యాసయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 4: Knowledge and the Renunciation of Action",
+ "name_en": "Knowledge and the Renunciation of Action",
+ "intro": "Kṛṣṇa reveals that he taught this yoga long ago, and that he takes birth age after age to protect the good. He explains how to see inaction in action, describes the many forms of offering, and praises knowledge as the greatest purifier. It has 42 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verse 4; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Verses 7 and 8 are among the best known in the Gītā, so they are a good place to start. Verse 24 is widely chanted before meals.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 4 begins with the history of this teaching, handed down from the Sun to Manu and later lost, and with Kṛṣṇa’s statement that he comes into the world whenever dharma declines (4.7–8). He then explains how the wise act without being bound: they see inaction in action, give up attachment to results, and treat all of life as an offering. The chapter closes by praising knowledge, which burns away the bonds of action like fire."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde jñānakarmasannyāsayogo nāma caturtho'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the fourth chapter, called the Yoga of Knowledge and the Renunciation of Action, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "ancient",
+   "from": 1,
+   "to": 10,
+   "te": "పురాతన యోగం",
+   "en": "The Ancient Yoga",
+   "gist": "Why the Lord takes birth"
+  },
+  {
+   "key": "action",
+   "from": 11,
+   "to": 24,
+   "te": "కర్మలో అకర్మ",
+   "en": "Action and Inaction",
+   "gist": "Acting without bondage"
+  },
+  {
+   "key": "offering",
+   "from": 25,
+   "to": 33,
+   "te": "యజ్ఞాల రకాలు",
+   "en": "Kinds of Offering",
+   "gist": "Many forms of yajña"
+  },
+  {
+   "key": "knowledge",
+   "from": 34,
+   "to": 42,
+   "te": "జ్ఞానాగ్ని",
+   "en": "The Fire of Knowledge",
+   "gist": "Learn from the wise"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   4,
+   "Arjuna asks"
+  ],
+  [
+   5,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "chapter": 14,
+ "app_title": "Gītā 14",
+ "title": "Bhagavad Gītā, Chapter 14: learn to chant and understand it",
+ "description": "Learn Chapter 14 of the Bhagavad Gita, Gunatraya Vibhaga Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · గుణత్రయవిభాగయోగః · Learn to chant and understand it",
+ "og_description": "All 27 verses of Chapter 14 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "చతుర్దశోఽధ్యాయః",
+ "title_te": "గుణత్రయవిభాగయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 14: The Three Guṇas",
+ "name_en": "The Three Guṇas",
+ "intro": "Kṛṣṇa explains the three guṇas, sattva, rajas and tamas, the strands of nature that bind the Self to the body. He describes how each shows itself, where each leads, and how a person rises beyond all three. It has 27 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verse 21; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Verses 6 to 18 treat sattva, rajas and tamas in turn, again and again. Track which guṇa each verse describes, and the pattern will help you remember the order.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 14 deepens the analysis of nature begun in chapter 13. Sattva binds by attachment to happiness and knowledge, rajas by attachment to action, and tamas by heedlessness and sleep; whichever prevails at death shapes what follows. When Arjuna asks how to recognise someone who has gone beyond the guṇas, Kṛṣṇa describes a person who is the same in pleasure and pain, praise and blame, and says that unwavering devotion takes one beyond them."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde guṇatrayavibhāgayogo nāma caturdaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the fourteenth chapter, called the Yoga of Distinguishing the Three Guṇas, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "womb",
+   "from": 1,
+   "to": 4,
+   "te": "సృష్టికి మూలం",
+   "en": "The Womb of Creation",
+   "gist": "Father of all beings"
+  },
+  {
+   "key": "gunas",
+   "from": 5,
+   "to": 13,
+   "te": "మూడు గుణాలు",
+   "en": "The Three Guṇas",
+   "gist": "How each binds"
+  },
+  {
+   "key": "fruits",
+   "from": 14,
+   "to": 20,
+   "te": "గుణాల ఫలితాలు",
+   "en": "Where They Lead",
+   "gist": "Beyond them is freedom"
+  },
+  {
+   "key": "beyond",
+   "from": 21,
+   "to": 27,
+   "te": "గుణాతీతుడు",
+   "en": "Beyond the Guṇas",
+   "gist": "Marks of the free"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   21,
+   "Arjuna asks"
+  ],
+  [
+   22,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

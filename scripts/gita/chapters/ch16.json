@@ -1,0 +1,59 @@
+{
+ "chapter": 16,
+ "app_title": "Gītā 16",
+ "title": "Bhagavad Gītā, Chapter 16: learn to chant and understand it",
+ "description": "Learn Chapter 16 of the Bhagavad Gita, Daivasura Sampad Vibhaga Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · దైవాసురసంపద్విభాగయోగః · Learn to chant and understand it",
+ "og_description": "All 24 verses of Chapter 16 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "షోడశోఽధ్యాయః",
+ "title_te": "దైవాసురసంపద్విభాగయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 16: The Divine and the Demonic",
+ "name_en": "The Divine and the Demonic",
+ "intro": "Kṛṣṇa lists the qualities that lead to freedom, such as fearlessness, purity and compassion, and those that lead to bondage, such as arrogance, anger and cruelty. He describes the demonic outlook in its own words, names desire, anger and greed as the three gates to ruin, and points to scripture as the guide. It has 24 verses in three scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Kṛṣṇa speaks the whole chapter. The gold label on the first line, <i>śrībhagavānuvāca</i>, means “the Lord said”; chant it as part of that line.",
+  "Verses 1 to 3 are a list of twenty-six divine qualities. Learn them with the glossary open, a few words at a time.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 16 sets two kinds of qualities side by side. The divine qualities, beginning with fearlessness and purity of heart, lead to freedom; the demonic ones, such as hypocrisy, arrogance and anger, lead to bondage. Kṛṣṇa reassures Arjuna that he is born with the divine qualities, portrays the demonic outlook through its own boasts, and ends by naming desire, anger and greed as the gates to self-destruction and scripture as the guide to right action."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde daivāsurasampadvibhāgayogo nāma ṣoḍaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the sixteenth chapter, called the Yoga of Distinguishing the Divine and the Demonic, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "divine",
+   "from": 1,
+   "to": 5,
+   "te": "దైవీ సంపద",
+   "en": "Divine Qualities",
+   "gist": "Fearlessness, purity…"
+  },
+  {
+   "key": "demonic",
+   "from": 6,
+   "to": 20,
+   "te": "ఆసురీ సంపద",
+   "en": "The Demonic Nature",
+   "gist": "How they think"
+  },
+  {
+   "key": "gates",
+   "from": 21,
+   "to": 24,
+   "te": "మూడు నరక ద్వారాలు",
+   "en": "Three Gates",
+   "gist": "Desire, anger, greed"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

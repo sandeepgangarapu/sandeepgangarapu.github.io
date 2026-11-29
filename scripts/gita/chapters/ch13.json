@@ -1,0 +1,75 @@
+{
+ "chapter": 13,
+ "app_title": "Gītā 13",
+ "title": "Bhagavad Gītā, Chapter 13: learn to chant and understand it",
+ "description": "Learn Chapter 13 of the Bhagavad Gita, Kshetra Kshetrajna Vibhaga Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · క్షేత్రక్షేత్రజ్ఞవిభాగయోగః · Learn to chant and understand it",
+ "og_description": "All 34 verses of Chapter 13 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "త్రయోదశోఽధ్యాయః",
+ "title_te": "క్షేత్రక్షేత్రజ్ఞవిభాగయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 13: The Field and Its Knower",
+ "name_en": "The Field and Its Knower",
+ "intro": "Kṛṣṇa begins the last six chapters by distinguishing the field, the body and everything that can be known, from the knower of the field. He lists the virtues that make up true knowledge, describes the reality to be known, and explains how nature and spirit together produce all that exists. It has 34 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Kṛṣṇa speaks the whole chapter. The gold label on the first line, <i>śrībhagavānuvāca</i>, means “the Lord said”; chant it as part of that line.",
+  "Verses 7 to 11 are one long list of the qualities that make up knowledge. Read the glossary first; the list is easier to hold once each word means something.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 13 opens the final six chapters, which analyse what a person is made of. The body is the field, and the one who knows it is the knower of the field; Kṛṣṇa says he is the knower in all fields. He calls humility, non-violence and steadiness knowledge, describes brahman as beyond being and non-being, and explains that nature acts while the Self only witnesses. Whoever sees the Lord abiding equally in all beings sees truly."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde kṣetrakṣetrajñavibhāgayogo nāma trayodaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the thirteenth chapter, called the Yoga of Distinguishing the Field and Its Knower, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "field",
+   "from": 1,
+   "to": 6,
+   "te": "క్షేత్రం, క్షేత్రజ్ఞుడు",
+   "en": "The Field",
+   "gist": "Body and its knower"
+  },
+  {
+   "key": "knowledge",
+   "from": 7,
+   "to": 11,
+   "te": "జ్ఞాన లక్షణాలు",
+   "en": "What Knowledge Is",
+   "gist": "Humility, patience…"
+  },
+  {
+   "key": "known",
+   "from": 12,
+   "to": 18,
+   "te": "జ్ఞేయం",
+   "en": "What Is to Be Known",
+   "gist": "Brahman everywhere"
+  },
+  {
+   "key": "nature",
+   "from": 19,
+   "to": 23,
+   "te": "ప్రకృతి, పురుషుడు",
+   "en": "Nature and Spirit",
+   "gist": "Prakṛti and puruṣa"
+  },
+  {
+   "key": "seeing",
+   "from": 24,
+   "to": 34,
+   "te": "నిజమైన దృష్టి",
+   "en": "Seeing Truly",
+   "gist": "The Lord in every being"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "chapter": 6,
+ "app_title": "Gītā 6",
+ "title": "Bhagavad Gītā, Chapter 6: learn to chant and understand it",
+ "description": "Learn Chapter 6 of the Bhagavad Gita, Atma Samyama Yoga (Dhyana Yoga), verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · ఆత్మసంయమయోగః · Learn to chant and understand it",
+ "og_description": "All 47 verses of Chapter 6 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "షష్ఠోఽధ్యాయః",
+ "title_te": "ఆత్మసంయమయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 6: The Yoga of Meditation",
+ "name_en": "The Yoga of Meditation",
+ "intro": "Kṛṣṇa explains how to meditate: where to sit, how to hold the body, how to steady the mind, and what the settled yogi sees. Arjuna says the mind is as restless as the wind, and asks what becomes of one who tries and fails. It has 47 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verses 33–34 and 37–39; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Verses 10 to 17 are practical instructions. Read them slowly, then learn verse 19, the lamp in a windless place, as the picture they lead to.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 6 completes the first six chapters, which centre on action and the discipline of the self. Kṛṣṇa describes the yogi who lifts himself up by his own effort, gives practical instructions for meditation, and pictures the settled mind as a lamp that does not flicker in a windless place. To Arjuna’s doubts he answers that the mind is tamed by practice and detachment, and that one who strives sincerely is never lost."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde ātmasaṁyamayogo nāma ṣaṣṭho'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the sixth chapter, called the Yoga of Self-Control (Meditation), in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "lift",
+   "from": 1,
+   "to": 9,
+   "te": "ఆత్మోద్ధరణ",
+   "en": "Lift Yourself",
+   "gist": "Be your own friend"
+  },
+  {
+   "key": "practice",
+   "from": 10,
+   "to": 17,
+   "te": "ధ్యాన విధానం",
+   "en": "How to Meditate",
+   "gist": "Seat, posture, moderation"
+  },
+  {
+   "key": "steady",
+   "from": 18,
+   "to": 32,
+   "te": "స్థిర చిత్తం",
+   "en": "The Steady Mind",
+   "gist": "A lamp in a windless place"
+  },
+  {
+   "key": "restless",
+   "from": 33,
+   "to": 36,
+   "te": "చంచల మనస్సు",
+   "en": "The Restless Mind",
+   "gist": "Practice and detachment"
+  },
+  {
+   "key": "fallen",
+   "from": 37,
+   "to": 47,
+   "te": "యోగభ్రష్టుడు",
+   "en": "If One Falls Short",
+   "gist": "No effort is lost"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   33,
+   "Arjuna asks"
+  ],
+  [
+   35,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   37,
+   "Arjuna asks"
+  ],
+  [
+   40,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

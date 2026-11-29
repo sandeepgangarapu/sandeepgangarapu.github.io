@@ -1,0 +1,67 @@
+{
+ "chapter": 15,
+ "app_title": "Gītā 15",
+ "title": "Bhagavad Gītā, Chapter 15: learn to chant and understand it",
+ "description": "Learn Chapter 15 of the Bhagavad Gita, Purushottama Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · పురుషోత్తమయోగః · Learn to chant and understand it",
+ "og_description": "All 20 verses of Chapter 15 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "పంచదశోఽధ్యాయః",
+ "title_te": "పురుషోత్తమయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 15: The Supreme Person",
+ "name_en": "The Supreme Person",
+ "intro": "The chapter opens with the world pictured as an aśvattha tree with its roots above and branches below, to be cut down with the axe of detachment. Kṛṣṇa then describes the Self as a fragment of himself, and himself as the Supreme Person beyond both the perishable and the imperishable. It has 20 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Most verses are in the anuṣṭubh meter, two lines of sixteen syllables chanted to one tune. Verses 2–5 and 15 are in the longer triṣṭubh meter, four quarters of eleven syllables, with a tune of their own.",
+  "Kṛṣṇa speaks the whole chapter. The gold label on the first line, <i>śrībhagavānuvāca</i>, means “the Lord said”; chant it as part of that line.",
+  "The chapter is short enough to learn whole. Start with the image of the tree in verses 1 to 4; the rest of the chapter answers what lies beyond it.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 15 is short and dense. Kṛṣṇa describes saṁsāra as a vast tree whose roots are above, to be felled by detachment, and the individual Self as an eternal fragment of himself that carries the senses from body to body as the wind carries scents. He is the light of the sun and moon and the fire that digests food, and the Supreme Person beyond the perishable and the imperishable."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde puruṣottamayogo nāma pañcadaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the fifteenth chapter, called the Yoga of the Supreme Person, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "tree",
+   "from": 1,
+   "to": 6,
+   "te": "అశ్వత్థ వృక్షం",
+   "en": "The Inverted Tree",
+   "gist": "Cut it with detachment"
+  },
+  {
+   "key": "self",
+   "from": 7,
+   "to": 11,
+   "te": "దేహంలో ఆత్మ",
+   "en": "The Self in the Body",
+   "gist": "A fragment of me"
+  },
+  {
+   "key": "life",
+   "from": 12,
+   "to": 15,
+   "te": "జగత్తుకు ప్రాణం",
+   "en": "Life of the World",
+   "gist": "Light, nourishment, digestion"
+  },
+  {
+   "key": "supreme",
+   "from": 16,
+   "to": 20,
+   "te": "పురుషోత్తముడు",
+   "en": "The Supreme Person",
+   "gist": "Beyond perishable and imperishable"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

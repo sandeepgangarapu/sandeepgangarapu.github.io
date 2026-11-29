@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#171a45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gītā">
+{{icon_link}}
+<title>Bhagavad Gītā: learn to chant and understand it</title>
+<meta name="description" content="Learn the Bhagavad Gita chapter by chapter: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.">
+<meta property="og:title" content="శ్రీమద్భగవద్గీత · Learn to chant and understand it">
+<meta property="og:description" content="The Bhagavad Gītā verse by verse, with Telugu script, transliteration, meanings, audio and practice modes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400&family=Alegreya+Sans:wght@400;500&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f5f4f8; --ink: #23213b; --ink-soft: #626078; --rule: #dcd9e6; --surface: #ffffff;
+  --turmeric: #e8b23a; --night: #171a45;
+  --te: "Tiro Telugu", "Noto Serif Telugu", "Gautami", serif;
+  --lat: "Alegreya", "Noto Serif", Georgia, serif;
+  --ui: "Alegreya Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121329; --ink: #ecebf5; --ink-soft: #a6a4bf; --rule: #2d2f52; --surface: #1a1c38; }
+}
+html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); font-family: var(--lat); font-size: 17px; line-height: 1.55; }
+main {
+  max-width: 780px; margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 32px) max(20px, env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+}
+h1 { margin: 0; font-weight: 400; }
+.kicker { display: block; font-family: var(--te); font-size: 34px; line-height: 1.35; }
+.title-en { display: block; font-style: italic; font-size: 19px; color: var(--ink-soft); margin-top: 2px; }
+.intro { margin: 12px 0 0; max-width: 62ch; color: var(--ink-soft); font-size: 16px; }
+ol { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--rule); }
+li { border-bottom: 1px solid var(--rule); }
+a.ch { display: grid; grid-template-columns: 40px 1fr auto; gap: 2px 14px; align-items: baseline; padding: 14px 4px; color: inherit; text-decoration: none; }
+a.ch:hover .te, a.ch:focus-visible .te { text-decoration: underline; text-decoration-color: var(--turmeric); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a.ch:focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
+.num { grid-row: span 2; font-family: var(--ui); font-size: 22px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.te { font-family: var(--te); font-size: 21px; line-height: 1.4; }
+.en { grid-column: 2; font-family: var(--ui); font-size: 15px; color: var(--ink-soft); }
+.count { grid-row: span 2; align-self: center; font-family: var(--ui); font-size: 14px; color: var(--ink-soft); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.count b { display: block; font-weight: 500; color: var(--ink); }
+.count.done b { color: var(--turmeric); }
+.foot { margin-top: 28px; font-family: var(--ui); font-size: 14px; color: var(--ink-soft); }
+@media (max-width: 640px) {
+  main { padding-top: calc(env(safe-area-inset-top) + 20px); padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+  .kicker { font-size: 28px; }
+  .title-en { font-size: 16px; }
+  a.ch { grid-template-columns: 30px 1fr auto; gap: 0 10px; padding: 12px 2px; }
+  .num { font-size: 18px; }
+  .te { font-size: 19px; }
+  .en { font-size: 14px; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1><span class="kicker">శ్రీమద్భగవద్గీత</span><span class="title-en">Bhagavad Gītā</span></h1>
+  <p class="intro">Learn to chant and understand the Gītā one chapter at a time. Each chapter has the Telugu script, transliteration, the meaning of every line and word, per-line audio and practice modes.</p>
+  <ol id="chapters"></ol>
+  <p class="foot">Audio: Swami Brahmananda, <i>Geeta Chanting</i> (Chinmaya Mission). Your progress is saved in this browser.</p>
+</main>
+<script>
+const CHAPTERS = {{CHAPTERS}};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function learnedCount(ch) {
+  try {
+    const learned = JSON.parse(localStorage.getItem(ch.key) || "{}").learned || {};
+    return ch.ids.filter(id => learned[id]).length;
+  } catch (e) { return 0; }
+}
+document.getElementById("chapters").innerHTML = CHAPTERS.map(ch => {
+  const n = learnedCount(ch);
+  const count = n ? `<b>${n}/${ch.verses}</b>learned` : `<b>${ch.verses}</b>verses`;
+  return `<li><a class="ch" href="${ch.n}/">
+    <span class="num">${ch.n}</span>
+    <span class="te" lang="sa-Telu">${esc(ch.te)}</span>
+    <span class="count${n === ch.verses ? " done" : ""}">${count}</span>
+    <span class="en">${esc(ch.en)}</span>
+  </a></li>`;
+}).join("");
+</script>
+</body>
+</html>

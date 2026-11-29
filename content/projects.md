@@ -63,9 +63,9 @@ A page for learning the Sri Venkateswara Suprabhatam verse by verse. It shows th
 
 ## Bhagavad Gita
 
-A page for learning Bhagavad Gita Chapter 1 (Arjuna Vishada Yoga) to chant and understand. It has Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.
+Pages for learning the Bhagavad Gita chapter by chapter, to chant and understand it. Each has Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice. Chapters 1 to 4 are up so far.
 
-[Open Chapter 1](/bhagavad-gita/1/)
+[Open the Bhagavad Gita](/bhagavad-gita/)
 
 ## Poll Normalizer bot
 

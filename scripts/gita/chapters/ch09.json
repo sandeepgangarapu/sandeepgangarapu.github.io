@@ -1,0 +1,75 @@
+{
+ "chapter": 9,
+ "app_title": "Gītā 9",
+ "title": "Bhagavad Gītā, Chapter 9: learn to chant and understand it",
+ "description": "Learn Chapter 9 of the Bhagavad Gita, Raja Vidya Raja Guhya Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · రాజవిద్యారాజగుహ్యయోగః · Learn to chant and understand it",
+ "og_description": "All 34 verses of Chapter 9 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "నవమోఽధ్యాయః",
+ "title_te": "రాజవిద్యారాజగుహ్యయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 9: The Royal Knowledge and Royal Secret",
+ "name_en": "The Royal Knowledge and Royal Secret",
+ "intro": "Kṛṣṇa calls this the king of sciences and the king of secrets. All beings rest in him, yet he is untouched by them; he accepts even a leaf, a flower, a fruit or water offered with love; and no devotee of his is ever lost. It has 34 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Most verses are in the anuṣṭubh meter, two lines of sixteen syllables chanted to one tune. Verses 20–21 are in the longer triṣṭubh meter, four quarters of eleven syllables, with a tune of their own.",
+  "Kṛṣṇa speaks the whole chapter. The gold label on the first line, <i>śrībhagavānuvāca</i>, means “the Lord said”; chant it as part of that line.",
+  "Verses 22, 26 and 34 are often learned on their own. Learn them in place here, and the verses around them will give them their meaning.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 9 is Kṛṣṇa’s most direct teaching on devotion so far. He sends forth and withdraws all beings at the end of each age, yet remains detached; the deluded overlook him in human form, while great souls worship him constantly. He asks that whatever one does, eats or gives be offered to him, and promises that anyone who takes refuge in him, whatever their birth, reaches the highest goal."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde rājavidyārājaguhyayogo nāma navamo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the ninth chapter, called the Yoga of the Royal Knowledge and the Royal Secret, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "secret",
+   "from": 1,
+   "to": 6,
+   "te": "రాజవిద్య",
+   "en": "The Royal Secret",
+   "gist": "All rests in me"
+  },
+  {
+   "key": "cycle",
+   "from": 7,
+   "to": 10,
+   "te": "సృష్టి చక్రం",
+   "en": "The Cycle of Creation",
+   "gist": "Under my watch"
+  },
+  {
+   "key": "all",
+   "from": 11,
+   "to": 19,
+   "te": "నేనే సర్వం",
+   "en": "I Am All",
+   "gist": "The ritual and the offering"
+  },
+  {
+   "key": "seekers",
+   "from": 20,
+   "to": 25,
+   "te": "కోరికలతో పూజ",
+   "en": "What People Seek",
+   "gist": "Heaven and the return"
+  },
+  {
+   "key": "leaf",
+   "from": 26,
+   "to": 34,
+   "te": "పత్రం పుష్పం",
+   "en": "A Leaf, a Flower",
+   "gist": "Offered with love"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

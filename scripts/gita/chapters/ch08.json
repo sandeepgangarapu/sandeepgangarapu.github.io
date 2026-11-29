@@ -1,0 +1,71 @@
+{
+ "chapter": 8,
+ "app_title": "Gītā 8",
+ "title": "Bhagavad Gītā, Chapter 8: learn to chant and understand it",
+ "description": "Learn Chapter 8 of the Bhagavad Gita, Akshara Brahma Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · అక్షరబ్రహ్మయోగః · Learn to chant and understand it",
+ "og_description": "All 28 verses of Chapter 8 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "అష్టమోఽధ్యాయః",
+ "title_te": "అక్షరబ్రహ్మయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 8: The Imperishable Brahman",
+ "name_en": "The Imperishable Brahman",
+ "intro": "Arjuna asks seven questions: what is brahman, what is the Self, what is action, and how the Lord is known at the moment of death. Kṛṣṇa teaches that whatever one remembers at the end, one reaches, and describes the path of light from which there is no return. It has 28 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Most verses are in the anuṣṭubh meter, two lines of sixteen syllables chanted to one tune. Verses 9–11 and 28 are in the longer triṣṭubh meter, four quarters of eleven syllables, with a tune of their own.",
+  "Know who is speaking. Arjuna speaks in verses 1–2; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Arjuna’s questions in verses 1 and 2 are answered in order in verses 3 and 4. Keep them in mind; the rest of the chapter expands the last one.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 8 answers the seven questions Arjuna asks at its start, about brahman, the Self, action, and how one knows the Lord at death. Kṛṣṇa says that whatever a person remembers when leaving the body, that they reach; so remember him at all times, and fight. He describes the days and nights of Brahmā, in which worlds appear and dissolve, and the two paths the departed travel, one of no return and one of return."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde akṣarabrahmayogo nāma aṣṭamo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the eighth chapter, called the Yoga of the Imperishable Brahman, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "questions",
+   "from": 1,
+   "to": 4,
+   "te": "ఏడు ప్రశ్నలు",
+   "en": "Seven Questions",
+   "gist": "Arjuna asks"
+  },
+  {
+   "key": "last",
+   "from": 5,
+   "to": 16,
+   "te": "అంత్యకాల స్మరణ",
+   "en": "The Last Thought",
+   "gist": "Remember me always"
+  },
+  {
+   "key": "cycles",
+   "from": 17,
+   "to": 22,
+   "te": "సృష్టి, ప్రళయం",
+   "en": "Day and Night of Brahmā",
+   "gist": "Worlds come and go"
+  },
+  {
+   "key": "paths",
+   "from": 23,
+   "to": 28,
+   "te": "రెండు మార్గాలు",
+   "en": "Two Paths",
+   "gist": "Light and smoke"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Arjuna asks"
+  ],
+  [
+   3,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

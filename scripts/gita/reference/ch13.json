@@ -1,0 +1,429 @@
+{
+ "chapter": 13,
+ "verses": [
+  {
+   "num": 0,
+   "unnumbered": true,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "prakṛtiṁ puruṣaṁ caiva kṣetraṁ kṣetrajñameva ca",
+     "speaker": "arjuna"
+    },
+    {
+     "iast": "etadveditumicchāmi jñānaṁ jñeyaṁ ca keśava"
+    }
+   ]
+  },
+  {
+   "num": 1,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "idaṁ śarīraṁ kaunteya kṣetramityabhidhīyate",
+     "speaker": "bhagavan"
+    },
+    {
+     "iast": "etadyo vetti taṁ prāhuḥ kṣetrajña iti tadvidaḥ"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "kṣetrajñaṁ cāpi māṁ viddhi sarvakṣetreṣu bhārata"
+    },
+    {
+     "iast": "kṣetrakṣetrajñayorjñānaṁ yattajjñānaṁ mataṁ mama"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "tatkṣetraṁ yacca yādṛk ca yadvikāri yataśca yat"
+    },
+    {
+     "iast": "sa ca yo yatprabhāvaśca tatsamāsena me śṛṇu"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "ṛṣibhirbahudhā gītaṁ chandobhirvividhaiḥ pṛthak"
+    },
+    {
+     "iast": "brahmasūtrapadaiścaiva hetumadbhirviniścitaiḥ"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "mahābhūtānyahaṅkāro buddhiravyaktameva ca"
+    },
+    {
+     "iast": "indriyāṇi daśaikaṁ ca pañca cendriyagocarāḥ"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "icchā dveṣaḥ sukhaṁ duḥkhaṁ saṅghātaścetanādhṛtiḥ"
+    },
+    {
+     "iast": "etatkṣetraṁ samāsena savikāramudāhṛtam"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "amānitvamadambhitvamahiṁsā kṣāntirārjavam"
+    },
+    {
+     "iast": "ācāryopāsanaṁ śaucaṁ sthairyamātmavinigrahaḥ"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "indriyārtheṣu vairāgyamanahaṅkāra eva ca"
+    },
+    {
+     "iast": "janmamṛtyujarāvyādhiduḥkhadoṣānudarśanam"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "asaktiranabhiṣvaṅgaḥ putradāragṛhādiṣu"
+    },
+    {
+     "iast": "nityaṁ ca samacittatvamiṣṭāniṣṭopapattiṣu"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "mayi cānanyayogena bhaktiravyabhicāriṇī"
+    },
+    {
+     "iast": "viviktadeśasevitvamaratirjanasaṁsadi"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "adhyātmajñānanityatvaṁ tattvajñānārthadarśanam"
+    },
+    {
+     "iast": "etajjñānamiti proktamajñānaṁ yadatonyathā"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "jñeyaṁ yattatpravakṣyāmi yajjñātvāmṛtamaśnute"
+    },
+    {
+     "iast": "anādimatparaṁ brahma na sattannāsaducyate"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "sarvataḥ pāṇipādaṁ tatsarvato'kṣiśiromukham"
+    },
+    {
+     "iast": "sarvataḥ śrutimalloke sarvamāvṛtya tiṣṭhati"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "sarvendriyaguṇābhāsaṁ sarvendriyavivarjitam"
+    },
+    {
+     "iast": "asaktaṁ sarvabhṛccaiva nirguṇaṁ guṇabhoktṛ ca"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "bahirantaśca bhūtānāmacaraṁ carameva ca"
+    },
+    {
+     "iast": "sūkṣmatvāttadavijñeyaṁ dūrasthaṁ cāntike ca tat"
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "avibhaktaṁ ca bhūteṣu vibhaktamiva ca sthitam"
+    },
+    {
+     "iast": "bhūtabhartṛ ca tajjñeyaṁ grasiṣṇu prabhaviṣṇu ca"
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "jyotiṣāmapi tajjyotistamasaḥ paramucyate"
+    },
+    {
+     "iast": "jñānaṁ jñeyaṁ jñānagamyaṁ hṛdi sarvasya viṣṭhitam"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "iti kṣetraṁ tathā jñānaṁ jñeyaṁ coktaṁ samāsataḥ"
+    },
+    {
+     "iast": "madbhakta etadvijñāya madbhāvāyopapadyate"
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "prakṛtiṁ puruṣaṁ caiva viddhyanādī ubhāvapi"
+    },
+    {
+     "iast": "vikārāṁśca guṇāṁścaiva viddhi prakṛtisambhavān"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "kāryakaraṇakartṛtve hetuḥ prakṛtirucyate"
+    },
+    {
+     "iast": "puruṣaḥ sukhaduḥkhānāṁ bhoktṛtve heturucyate"
+    }
+   ]
+  },
+  {
+   "num": 21,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "puruṣaḥ prakṛtistho hi bhuṅkte prakṛtijānguṇān"
+    },
+    {
+     "iast": "kāraṇaṁ guṇasaṅgo'sya sadasadyonijanmasu"
+    }
+   ]
+  },
+  {
+   "num": 22,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "upadraṣṭānumantā ca bhartā bhoktā maheśvaraḥ"
+    },
+    {
+     "iast": "paramātmeti cāpyukto dehe'sminpuruṣaḥ paraḥ"
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "ya evaṁ vetti puruṣaṁ prakṛtiṁ ca guṇaiḥ saha"
+    },
+    {
+     "iast": "sarvathā vartamāno'pi na sa bhūyo'bhijāyate"
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "dhyānenātmani paśyanti kecidātmānamātmanā"
+    },
+    {
+     "iast": "anye sāṅkhyena yogena karmayogena cāpare"
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "anye tvevamajānantaḥ śrutvānyebhya upāsate"
+    },
+    {
+     "iast": "te'pi cātitarantyeva mṛtyuṁ śrutiparāyaṇāḥ"
+    }
+   ]
+  },
+  {
+   "num": 26,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "yāvatsañjāyate kiñcitsattvaṁ sthāvarajaṅgamam"
+    },
+    {
+     "iast": "kṣetrakṣetrajñasaṁyogāttadviddhi bharatarṣabha"
+    }
+   ]
+  },
+  {
+   "num": 27,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "samaṁ sarveṣu bhūteṣu tiṣṭhantaṁ parameśvaram"
+    },
+    {
+     "iast": "vinaśyatsvavinaśyantaṁ yaḥ paśyati sa paśyati"
+    }
+   ]
+  },
+  {
+   "num": 28,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "samaṁ paśyanhi sarvatra samavasthitamīśvaram"
+    },
+    {
+     "iast": "na hinastyātmanātmānaṁ tato yāti parāṁ gatim"
+    }
+   ]
+  },
+  {
+   "num": 29,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "prakṛtyaiva ca karmāṇi kriyamāṇāni sarvaśaḥ"
+    },
+    {
+     "iast": "yaḥ paśyati tathātmānamakartāraṁ sa paśyati"
+    }
+   ]
+  },
+  {
+   "num": 30,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "yadā bhūtapṛthagbhāvamekasthamanupaśyati"
+    },
+    {
+     "iast": "tata eva ca vistāraṁ brahma sampadyate tadā"
+    }
+   ]
+  },
+  {
+   "num": 31,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "anāditvānnirguṇatvātparamātmāyamavyayaḥ"
+    },
+    {
+     "iast": "śarīrastho'pi kaunteya na karoti na lipyate"
+    }
+   ]
+  },
+  {
+   "num": 32,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "yathā sarvagataṁ saukṣmyādākāśaṁ nopalipyate"
+    },
+    {
+     "iast": "sarvatrāvasthito dehe tathātmā nopalipyate"
+    }
+   ]
+  },
+  {
+   "num": 33,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "yathā prakāśayatyekaḥ kṛtsnaṁ lokamimaṁ raviḥ"
+    },
+    {
+     "iast": "kṣetraṁ kṣetrī tathā kṛtsnaṁ prakāśayati bhārata"
+    }
+   ]
+  },
+  {
+   "num": 34,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "kṣetrakṣetrajñayorevamantaraṁ jñānacakṣuṣā"
+    },
+    {
+     "iast": "bhūtaprakṛtimokṣaṁ ca ye viduryānti te param"
+    }
+   ]
+  }
+ ],
+ "colophon": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde kṣetrakṣetrajñavibhāgayogo nāma trayodaśo'dhyāyaḥ"
+}

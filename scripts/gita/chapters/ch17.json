@@ -1,0 +1,71 @@
+{
+ "chapter": 17,
+ "app_title": "Gītā 17",
+ "title": "Bhagavad Gītā, Chapter 17: learn to chant and understand it",
+ "description": "Learn Chapter 17 of the Bhagavad Gita, Shraddhatraya Vibhaga Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · శ్రద్ధాత్రయవిభాగయోగః · Learn to chant and understand it",
+ "og_description": "All 28 verses of Chapter 17 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "సప్తదశోఽధ్యాయః",
+ "title_te": "శ్రద్ధాత్రయవిభాగయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 17: The Three Kinds of Faith",
+ "name_en": "The Three Kinds of Faith",
+ "intro": "Arjuna asks about people who worship with faith but set scripture aside. Kṛṣṇa explains that faith, food, sacrifice, austerity and giving each take three forms, according to the guṇas, and ends with the meaning of oṁ tat sat. It has 28 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verse 1; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Most topics come in threes, one verse each for sattva, rajas and tamas. Learn each set of three together.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 17 applies the three guṇas to everyday religious life. A person’s faith matches their nature, and so do the food they like, the sacrifices they perform, the austerities they practise and the gifts they give, each sāttvika, rājasika or tāmasika. Kṛṣṇa describes austerity of body, speech and mind, and closes with oṁ tat sat, the threefold name of brahman spoken at the start of sacrifice, austerity and giving."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde śraddhātrayavibhāgayogo nāma saptadaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the seventeenth chapter, called the Yoga of Distinguishing the Three Kinds of Faith, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "faith",
+   "from": 1,
+   "to": 6,
+   "te": "మూడు రకాల శ్రద్ధ",
+   "en": "Three Kinds of Faith",
+   "gist": "As one’s faith, so one is"
+  },
+  {
+   "key": "food",
+   "from": 7,
+   "to": 13,
+   "te": "ఆహారం, యజ్ఞం",
+   "en": "Food and Sacrifice",
+   "gist": "Three of each"
+  },
+  {
+   "key": "tapas",
+   "from": 14,
+   "to": 22,
+   "te": "తపస్సు, దానం",
+   "en": "Austerity and Giving",
+   "gist": "Body, speech and mind"
+  },
+  {
+   "key": "om",
+   "from": 23,
+   "to": 28,
+   "te": "ఓం తత్ సత్",
+   "en": "Oṁ Tat Sat",
+   "gist": "The threefold name"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Arjuna asks"
+  ],
+  [
+   2,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

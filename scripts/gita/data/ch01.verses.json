@@ -1,0 +1,3832 @@
+[
+ {
+  "id": "bg1-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ధర్మక్షేత్రే కురుక్షేత్రే సమవేతా యుయుత్సవః",
+    "iast": "dharmakṣetre kurukṣetre samavetā yuyutsavaḥ",
+    "meaning": "Gathered at Kurukṣetra, the field of righteousness, eager to fight…",
+    "speaker": "dhritarashtra"
+   },
+   {
+    "te": "మామకాః పాండవాశ్చైవ కిమకుర్వత సంజయ",
+    "iast": "māmakāḥ pāṇḍavāścaiva kimakurvata sañjaya",
+    "meaning": "…what did my sons and the sons of Pāṇḍu do, O Sañjaya?"
+   }
+  ],
+  "words": [
+   {
+    "te": "ధర్మ క్షేత్రే",
+    "iast": "dharma-kṣetre",
+    "meaning": "in the field of righteousness"
+   },
+   {
+    "te": "కురు క్షేత్రే",
+    "iast": "kuru-kṣetre",
+    "meaning": "at Kurukṣetra, the Kurus’ field"
+   },
+   {
+    "te": "సమవేతాః",
+    "iast": "samavetāḥ",
+    "meaning": "gathered together"
+   },
+   {
+    "te": "యుయుత్సవః",
+    "iast": "yuyutsavaḥ",
+    "meaning": "eager to fight"
+   },
+   {
+    "te": "మామకాః",
+    "iast": "māmakāḥ",
+    "meaning": "my sons"
+   },
+   {
+    "te": "పాండవాః",
+    "iast": "pāṇḍavāḥ",
+    "meaning": "the sons of Pāṇḍu"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; also"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what action"
+   },
+   {
+    "te": "అకుర్వత",
+    "iast": "akurvata",
+    "meaning": "did they do"
+   },
+   {
+    "te": "సంజయ",
+    "iast": "sañjaya",
+    "meaning": "O Sañjaya"
+   }
+  ],
+  "summary": "Dhṛtarāṣṭra asks Sañjaya what happened when the two sides gathered for battle at Kurukṣetra. His words “my sons” and “the sons of Pāṇḍu” introduce the division within the family.",
+  "tatparyam": "ధర్మక్షేత్రమైన కురుక్షేత్రంలో యుద్ధానికి సిద్ధంగా చేరిన తన కుమారులు, పాండవులు ఏమి చేశారో చెప్పమని ధృతరాష్ట్రుడు సంజయుణ్ణి అడుగుతున్నాడు. ఒకే కుటుంబానికి చెందినవారైనా, తన పిల్లలను ఒక పక్షంగా, పాండవులను మరో పక్షంగా చూస్తున్నాడు.",
+  "note": "Dhṛtarāṣṭra is the blind father of Duryodhana; Pāṇḍu is his brother. Sañjaya narrates the battle to him, traditionally through the divine sight granted by Vyāsa."
+ },
+ {
+  "id": "bg1-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దృష్ట్వా తు పాండవానీకం వ్యూఢం దుర్యోధనస్తదా",
+    "iast": "dṛṣṭvā tu pāṇḍavānīkaṁ vyūḍhaṁ duryodhanastadā",
+    "meaning": "Then, when Duryodhana saw the Pāṇḍava army drawn up for battle…",
+    "speaker": "sanjaya"
+   },
+   {
+    "te": "ఆచార్యముపసంగమ్య రాజా వచనమబ్రవీత్",
+    "iast": "ācāryamupasaṅgamya rājā vacanamabravīt",
+    "meaning": "…the king approached his teacher and spoke these words."
+   }
+  ],
+  "words": [
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; now"
+   },
+   {
+    "te": "పాండవ అనీకమ్",
+    "iast": "pāṇḍava-anīkam",
+    "meaning": "the army of the Pāṇḍavas"
+   },
+   {
+    "te": "వ్యూఢమ్",
+    "iast": "vyūḍham",
+    "meaning": "arranged for battle"
+   },
+   {
+    "te": "దుర్యోధనః",
+    "iast": "duryodhanaḥ",
+    "meaning": "Duryodhana, Dhṛtarāṣṭra’s eldest son"
+   },
+   {
+    "te": "తదా",
+    "iast": "tadā",
+    "meaning": "at that time"
+   },
+   {
+    "te": "ఆచార్యమ్",
+    "iast": "ācāryam",
+    "meaning": "his teacher, Droṇa"
+   },
+   {
+    "te": "ఉపసంగమ్య",
+    "iast": "upasaṅgamya",
+    "meaning": "having approached"
+   },
+   {
+    "te": "రాజా",
+    "iast": "rājā",
+    "meaning": "the king"
+   },
+   {
+    "te": "వచనమ్",
+    "iast": "vacanam",
+    "meaning": "these words"
+   },
+   {
+    "te": "అబ్రవీత్",
+    "iast": "abravīt",
+    "meaning": "he spoke"
+   }
+  ],
+  "summary": "Sañjaya begins his account with Duryodhana surveying the Pāṇḍava army. Duryodhana goes to his teacher Droṇa, and the next verses give his assessment of the two armies.",
+  "tatparyam": "పాండవుల సైన్యం యుద్ధానికి సిద్ధంగా నిలబడి ఉండటం దుర్యోధనుడు చూశాడని సంజయుడు చెబుతున్నాడు. ఆ సైన్యాన్ని చూసి దుర్యోధనుడు తన గురువైన ద్రోణాచార్యుడి దగ్గరకు వెళ్లి మాట్లాడటం మొదలుపెట్టాడు.",
+  "note": "Droṇa taught martial skills to both the Kauravas and the Pāṇḍavas. Here he stands on the Kaurava side, while many of his former pupils face him across the battlefield."
+ },
+ {
+  "id": "bg1-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పశ్యైతాం పాండుపుత్రాణామాచార్య మహతీం చమూమ్",
+    "iast": "paśyaitāṁ pāṇḍuputrāṇāmācārya mahatīṁ camūm",
+    "meaning": "O teacher, look at this great army of the sons of Pāṇḍu…"
+   },
+   {
+    "te": "వ్యూఢాం ద్రుపదపుత్రేణ తవ శిష్యేణ ధీమతా",
+    "iast": "vyūḍhāṁ drupadaputreṇa tava śiṣyeṇa dhīmatā",
+    "meaning": "…arranged for battle by Drupada’s son, your intelligent pupil."
+   }
+  ],
+  "words": [
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "look; behold"
+   },
+   {
+    "te": "ఏతామ్",
+    "iast": "etām",
+    "meaning": "this army"
+   },
+   {
+    "te": "పాండు పుత్రాణామ్",
+    "iast": "pāṇḍu-putrāṇām",
+    "meaning": "of the sons of Pāṇḍu"
+   },
+   {
+    "te": "ఆచార్య",
+    "iast": "ācārya",
+    "meaning": "O teacher"
+   },
+   {
+    "te": "మహతీమ్",
+    "iast": "mahatīm",
+    "meaning": "great; mighty"
+   },
+   {
+    "te": "చమూమ్",
+    "iast": "camūm",
+    "meaning": "the army"
+   },
+   {
+    "te": "వ్యూఢామ్",
+    "iast": "vyūḍhām",
+    "meaning": "drawn up for battle"
+   },
+   {
+    "te": "ద్రుపద పుత్రేణ",
+    "iast": "drupada-putreṇa",
+    "meaning": "by Drupada’s son, Dhṛṣṭadyumna"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your own"
+   },
+   {
+    "te": "శిష్యేణ",
+    "iast": "śiṣyeṇa",
+    "meaning": "by the pupil"
+   },
+   {
+    "te": "ధీమతా",
+    "iast": "dhīmatā",
+    "meaning": "who is intelligent"
+   }
+  ],
+  "summary": "Duryodhana points out the Pāṇḍava army to Droṇa. He stresses that the man who arranged it is Droṇa’s own pupil, drawing attention to the personal ties that cross the battle lines.",
+  "tatparyam": "పాండవుల పెద్ద సైన్యాన్ని చూడమని దుర్యోధనుడు ద్రోణాచార్యుడికి చెబుతున్నాడు. ద్రుపదుడి కుమారుడూ, ద్రోణాచార్యుడి తెలివైన శిష్యుడూ అయిన ధృష్టద్యుమ్నుడే ఆ సైన్యాన్ని యుద్ధానికి సిద్ధం చేశాడని గుర్తుచేస్తున్నాడు.",
+  "note": "Drupada’s son is Dhṛṣṭadyumna, commander of the Pāṇḍava army. Although Drupada and Droṇa were enemies, Dhṛṣṭadyumna learned martial skills from Droṇa himself."
+ },
+ {
+  "id": "bg1-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అత్ర శూరా మహేష్వాసా భీమార్జునసమా యుధి",
+    "iast": "atra śūrā maheṣvāsā bhīmārjunasamā yudhi",
+    "meaning": "Here are heroes, mighty archers equal to Bhīma and Arjuna in battle…"
+   },
+   {
+    "te": "యుయుధానో విరాటశ్చ ద్రుపదశ్చ మహారథః",
+    "iast": "yuyudhāno virāṭaśca drupadaśca mahārathaḥ",
+    "meaning": "…Yuyudhāna, Virāṭa, and Drupada, the great chariot warrior."
+   }
+  ],
+  "words": [
+   {
+    "te": "అత్ర",
+    "iast": "atra",
+    "meaning": "here in this army"
+   },
+   {
+    "te": "శూరాః",
+    "iast": "śūrāḥ",
+    "meaning": "brave warriors"
+   },
+   {
+    "te": "మహా ఇష్వాసాః",
+    "iast": "mahā-iṣvāsāḥ",
+    "meaning": "wielders of mighty bows"
+   },
+   {
+    "te": "భీమ అర్జున సమాః",
+    "iast": "bhīma-arjuna-samāḥ",
+    "meaning": "equal to Bhīma and Arjuna"
+   },
+   {
+    "te": "యుధి",
+    "iast": "yudhi",
+    "meaning": "in battle"
+   },
+   {
+    "te": "యుయుధానః",
+    "iast": "yuyudhānaḥ",
+    "meaning": "Yuyudhāna, also called Sātyaki"
+   },
+   {
+    "te": "విరాటః",
+    "iast": "virāṭaḥ",
+    "meaning": "Virāṭa, king of Matsya"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "ద్రుపదః",
+    "iast": "drupadaḥ",
+    "meaning": "Drupada, king of Pāñcāla"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "మహా రథః",
+    "iast": "mahā-rathaḥ",
+    "meaning": "a great chariot warrior"
+   }
+  ],
+  "summary": "Duryodhana begins naming the powerful warriors in the opposing army. Comparing them with Bhīma and Arjuna makes clear that the Pāṇḍavas have formidable allies.",
+  "tatparyam": "పాండవుల పక్షంలో భీమార్జునులతో సమానంగా పోరాడగల గొప్ప విలుకాళ్లు ఉన్నారని దుర్యోధనుడు చెబుతున్నాడు. యుయుధానుడు, విరాటుడు, ద్రుపదుడు వంటి యోధుల పేర్లు చెప్పి వారి బలాన్ని ద్రోణాచార్యుడికి గుర్తుచేస్తున్నాడు.",
+  "note": "Yuyudhāna is better known as Sātyaki. Virāṭa sheltered the Pāṇḍavas during their year in disguise, and Drupada is Draupadī’s father."
+ },
+ {
+  "id": "bg1-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ధృష్టకేతుశ్చేకితానః కాశిరాజశ్చ వీర్యవాన్",
+    "iast": "dhṛṣṭaketuścekitānaḥ kāśirājaśca vīryavān",
+    "meaning": "Dhṛṣṭaketu, Cekitāna, and the valiant king of Kāśī are here…"
+   },
+   {
+    "te": "పురుజిత్కుంతిభోజశ్చ శైబ్యశ్చ నరపుంగవః",
+    "iast": "purujitkuntibhojaśca śaibyaśca narapuṅgavaḥ",
+    "meaning": "…as are Purujit, Kuntibhoja, and Śaibya, foremost among men."
+   }
+  ],
+  "words": [
+   {
+    "te": "ధృష్టకేతుః",
+    "iast": "dhṛṣṭaketuḥ",
+    "meaning": "Dhṛṣṭaketu, king of Cedi"
+   },
+   {
+    "te": "చేకితానః",
+    "iast": "cekitānaḥ",
+    "meaning": "Cekitāna, a Pāṇḍava ally"
+   },
+   {
+    "te": "కాశి రాజః",
+    "iast": "kāśi-rājaḥ",
+    "meaning": "the king of Kāśī"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "వీర్యవాన్",
+    "iast": "vīryavān",
+    "meaning": "possessed of great valor"
+   },
+   {
+    "te": "పురుజిత్",
+    "iast": "purujit",
+    "meaning": "Purujit, a Pāṇḍava ally"
+   },
+   {
+    "te": "కుంతిభోజః",
+    "iast": "kuntibhojaḥ",
+    "meaning": "Kuntibhoja, Kuntī’s foster father"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "శైబ్యః",
+    "iast": "śaibyaḥ",
+    "meaning": "Śaibya, a Pāṇḍava ally"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "నర పుంగవః",
+    "iast": "nara-puṅgavaḥ",
+    "meaning": "foremost among men"
+   }
+  ],
+  "summary": "Duryodhana continues listing the heroes who support the Pāṇḍavas. These names show that the coming battle involves allied rulers and families as well as the rival cousins.",
+  "tatparyam": "ధృష్టకేతువు, చేకితానుడు, కాశీరాజు, పురుజిత్తు, కుంతిభోజుడు, శైబ్యుడు కూడా పాండవుల పక్షంలో ఉన్నారని దుర్యోధనుడు చెబుతున్నాడు. ఈ యుద్ధంలో అన్నదమ్ముల కుటుంబాలే కాక, వారికి తోడుగా వచ్చిన రాజులు కూడా పాల్గొంటున్నారు.",
+  "note": "Kuntibhoja is the king who raised Kuntī, the mother of Yudhiṣṭhira, Bhīma, and Arjuna. Kāśī is the ancient kingdom centered on Vārāṇasī."
+ },
+ {
+  "id": "bg1-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యుధామన్యుశ్చ విక్రాంత ఉత్తమౌజాశ్చ వీర్యవాన్",
+    "iast": "yudhāmanyuśca vikrānta uttamaujāśca vīryavān",
+    "meaning": "The bold Yudhāmanyu and the valiant Uttamaujā…"
+   },
+   {
+    "te": "సౌభద్రో ద్రౌపదేయాశ్చ సర్వ ఏవ మహారథాః",
+    "iast": "saubhadro draupadeyāśca sarva eva mahārathāḥ",
+    "meaning": "…along with Subhadrā’s son (Abhimanyu) and Draupadī’s sons, are all great chariot warriors."
+   }
+  ],
+  "words": [
+   {
+    "te": "యుధామన్యుః",
+    "iast": "yudhāmanyuḥ",
+    "meaning": "Yudhāmanyu, a Pāṇḍava ally"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "విక్రాంతః",
+    "iast": "vikrāntaḥ",
+    "meaning": "bold; courageous"
+   },
+   {
+    "te": "ఉత్తమౌజాః",
+    "iast": "uttamaujāḥ",
+    "meaning": "Uttamaujā, a Pāṇḍava ally"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "వీర్యవాన్",
+    "iast": "vīryavān",
+    "meaning": "possessed of great valor"
+   },
+   {
+    "te": "సౌభద్రః",
+    "iast": "saubhadraḥ",
+    "meaning": "Subhadrā’s son, Abhimanyu"
+   },
+   {
+    "te": "ద్రౌపదేయాః",
+    "iast": "draupadeyāḥ",
+    "meaning": "the sons of Draupadī"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all of them"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; certainly"
+   },
+   {
+    "te": "మహా రథాః",
+    "iast": "mahā-rathāḥ",
+    "meaning": "great chariot warriors"
+   }
+  ],
+  "summary": "Duryodhana completes this list of Pāṇḍava heroes with Yudhāmanyu, Uttamaujā, Abhimanyu, and Draupadī’s sons. The younger generation is present beside the older kings, making the family’s involvement in the war especially clear.",
+  "tatparyam": "యుధామన్యుడు, ఉత్తమౌజుడు, సుభద్ర కుమారుడైన అభిమన్యుడు, ద్రౌపదీ పుత్రులు కూడా పాండవుల పక్షంలో ఉన్నారని దుర్యోధనుడు చెబుతున్నాడు. వీరంతా మహారథులు, అంటే యుద్ధంలో ఎంతో సమర్థులైన గొప్ప యోధులని అంటున్నాడు.",
+  "note": "Saubhadra means “son of Subhadrā” and refers to Abhimanyu, whose father is Arjuna. The Draupadeyas are Draupadī’s five sons, one by each of the five Pāṇḍavas."
+ },
+ {
+  "id": "bg1-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అస్మాకం తు విశిష్టా యే తాన్నిబోధ ద్విజోత్తమ",
+    "iast": "asmākaṁ tu viśiṣṭā ye tānnibodha dvijottama",
+    "meaning": "But know the distinguished men on our side, O best of the twice-born…"
+   },
+   {
+    "te": "నాయకా మమ సైన్యస్య సంజ్ఞార్థం తాన్బ్రవీమి తే",
+    "iast": "nāyakā mama sainyasya sañjñārthaṁ tānbravīmi te",
+    "meaning": "…the leaders of my army; I name them for your information."
+   }
+  ],
+  "words": [
+   {
+    "te": "అస్మాకమ్",
+    "iast": "asmākam",
+    "meaning": "on our side"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; now"
+   },
+   {
+    "te": "విశిష్టాః",
+    "iast": "viśiṣṭāḥ",
+    "meaning": "distinguished; outstanding"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "తాన్",
+    "iast": "tān",
+    "meaning": "those men"
+   },
+   {
+    "te": "నిబోధ",
+    "iast": "nibodha",
+    "meaning": "know; take note"
+   },
+   {
+    "te": "ద్విజ ఉత్తమ",
+    "iast": "dvija-uttama",
+    "meaning": "O best of the twice-born"
+   },
+   {
+    "te": "నాయకాః",
+    "iast": "nāyakāḥ",
+    "meaning": "the leading warriors"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "of mine"
+   },
+   {
+    "te": "సైన్యస్య",
+    "iast": "sainyasya",
+    "meaning": "of the army"
+   },
+   {
+    "te": "సంజ్ఞా అర్థమ్",
+    "iast": "sañjñā-artham",
+    "meaning": "for your information"
+   },
+   {
+    "te": "తాన్",
+    "iast": "tān",
+    "meaning": "those men"
+   },
+   {
+    "te": "బ్రవీమి",
+    "iast": "bravīmi",
+    "meaning": "I name; I tell"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   }
+  ],
+  "summary": "Duryodhana turns from the Pāṇḍava warriors to the leaders of his own army. Addressing Droṇa respectfully, he prepares to list the men on whom he depends.",
+  "tatparyam": "ఇప్పుడు తమ పక్షంలో ఉన్న ప్రముఖ యోధుల గురించి దుర్యోధనుడు మాట్లాడుతున్నాడు. ద్రోణాచార్యుణ్ణి గౌరవంగా సంబోధించి, తన సైన్యాన్ని నడిపించే వీరుల పేర్లు చెబుతానంటున్నాడు.",
+  "note": "Dvijottama means “best of the twice-born” and here addresses Droṇa as a Brahmin. Traditionally, “twice-born” refers to birth and initiation into sacred learning."
+ },
+ {
+  "id": "bg1-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "భవాన్భీష్మశ్చ కర్ణశ్చ కృపశ్చ సమితింజయః",
+    "iast": "bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ",
+    "meaning": "You yourself, Bhīṣma, Karṇa, and Kṛpa, victorious in battle…"
+   },
+   {
+    "te": "అశ్వత్థామా వికర్ణశ్చ సౌమదత్తిస్తథైవ చ",
+    "iast": "aśvatthāmā vikarṇaśca saumadattistathaiva ca",
+    "meaning": "…Aśvatthāmā, Vikarṇa, and also the son of Somadatta (Bhūriśravā)."
+   }
+  ],
+  "words": [
+   {
+    "te": "భవాన్",
+    "iast": "bhavān",
+    "meaning": "you yourself, Droṇa"
+   },
+   {
+    "te": "భీష్మః",
+    "iast": "bhīṣmaḥ",
+    "meaning": "Bhīṣma, the Kuru elder"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "కర్ణః",
+    "iast": "karṇaḥ",
+    "meaning": "Karṇa, Duryodhana’s close ally"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "కృపః",
+    "iast": "kṛpaḥ",
+    "meaning": "Kṛpa, the royal teacher"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "సమితిం జయః",
+    "iast": "samitiṁ-jayaḥ",
+    "meaning": "victorious in battle"
+   },
+   {
+    "te": "అశ్వత్థామా",
+    "iast": "aśvatthāmā",
+    "meaning": "Aśvatthāmā, Droṇa’s son"
+   },
+   {
+    "te": "వికర్ణః",
+    "iast": "vikarṇaḥ",
+    "meaning": "Vikarṇa, Duryodhana’s brother"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "సౌమదత్తిః",
+    "iast": "saumadattiḥ",
+    "meaning": "Somadatta’s son, Bhūriśravā"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; also"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; too"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   }
+  ],
+  "summary": "Duryodhana names Droṇa and the other leading warriors on his side. Elders, teachers, friends, and relatives together form the strength of the Kaurava army.",
+  "tatparyam": "ద్రోణాచార్యుడు, భీష్ముడు, కర్ణుడు, కృపాచార్యుడు, అశ్వత్థామ, వికర్ణుడు, భూరిశ్రవుడు తమ పక్షంలో ఉన్నారని దుర్యోధనుడు చెబుతున్నాడు. అనుభవజ్ఞులైన పెద్దలు, గురువులు, బంధువులు తనకు అండగా ఉన్నారని గుర్తుచేస్తున్నాడు.",
+  "note": "Saumadatti is Bhūriśravā, the son of Somadatta. Aśvatthāmā is Droṇa’s son, and Vikarṇa is one of Duryodhana’s brothers."
+ },
+ {
+  "id": "bg1-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అన్యే చ బహవః శూరా మదర్థే త్యక్తజీవితాః",
+    "iast": "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ",
+    "meaning": "Many other brave warriors are ready to give their lives for my sake…"
+   },
+   {
+    "te": "నానాశస్త్రప్రహరణాః సర్వే యుద్ధవిశారదాః",
+    "iast": "nānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ",
+    "meaning": "…equipped with many kinds of weapons, all skilled in warfare."
+   }
+  ],
+  "words": [
+   {
+    "te": "అన్యే",
+    "iast": "anye",
+    "meaning": "other warriors"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "బహవః",
+    "iast": "bahavaḥ",
+    "meaning": "many in number"
+   },
+   {
+    "te": "శూరాః",
+    "iast": "śūrāḥ",
+    "meaning": "brave warriors"
+   },
+   {
+    "te": "మత్ అర్థే",
+    "iast": "mat-arthe",
+    "meaning": "for my sake"
+   },
+   {
+    "te": "త్యక్త జీవితాః",
+    "iast": "tyakta-jīvitāḥ",
+    "meaning": "ready to give up their lives"
+   },
+   {
+    "te": "నానా శస్త్ర ప్రహరణాః",
+    "iast": "nānā-śastra-praharaṇāḥ",
+    "meaning": "equipped with many kinds of weapons"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all of them"
+   },
+   {
+    "te": "యుద్ధ విశారదాః",
+    "iast": "yuddha-viśāradāḥ",
+    "meaning": "skilled in warfare"
+   }
+  ],
+  "summary": "Duryodhana says that many more experienced warriors are ready to fight and die for him. After naming individual leaders, he emphasizes the wider army’s skill and commitment to his cause.",
+  "tatparyam": "ఇంకా ఎంతోమంది వీరులు తన కోసం ప్రాణాలు ఇవ్వడానికైనా సిద్ధంగా ఉన్నారని దుర్యోధనుడు చెబుతున్నాడు. వారందరికీ రకరకాల ఆయుధాలు వాడటం తెలుసనీ, యుద్ధంలో మంచి అనుభవం ఉందనీ అంటున్నాడు.",
+  "note": "Tyakta-jīvitāḥ literally describes those who have given up their lives. Here it means warriors who have set aside concern for their own survival and are prepared to die in battle."
+ },
+ {
+  "id": "bg1-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అపర్యాప్తం తదస్మాకం బలం భీష్మాభిరక్షితమ్",
+    "iast": "aparyāptaṁ tadasmākaṁ balaṁ bhīṣmābhirakṣitam",
+    "meaning": "Our strength, guarded by Bhīṣma, is unlimited…"
+   },
+   {
+    "te": "పర్యాప్తం త్విదమేతేషాం బలం భీమాభిరక్షితమ్",
+    "iast": "paryāptaṁ tvidameteṣāṁ balaṁ bhīmābhirakṣitam",
+    "meaning": "…but their strength, guarded by Bhīma, is limited."
+   }
+  ],
+  "words": [
+   {
+    "te": "అపర్యాప్తమ్",
+    "iast": "aparyāptam",
+    "meaning": "unlimited; alternatively, inadequate"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that force"
+   },
+   {
+    "te": "అస్మాకమ్",
+    "iast": "asmākam",
+    "meaning": "belonging to us"
+   },
+   {
+    "te": "బలమ్",
+    "iast": "balam",
+    "meaning": "strength; armed force"
+   },
+   {
+    "te": "భీష్మ అభిరక్షితమ్",
+    "iast": "bhīṣma-abhirakṣitam",
+    "meaning": "fully protected by Bhīṣma"
+   },
+   {
+    "te": "పర్యాప్తమ్",
+    "iast": "paryāptam",
+    "meaning": "limited; alternatively, adequate"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; however"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this force"
+   },
+   {
+    "te": "ఏతేషామ్",
+    "iast": "eteṣām",
+    "meaning": "belonging to these opponents"
+   },
+   {
+    "te": "బలమ్",
+    "iast": "balam",
+    "meaning": "strength; armed force"
+   },
+   {
+    "te": "భీమ అభిరక్షితమ్",
+    "iast": "bhīma-abhirakṣitam",
+    "meaning": "fully protected by Bhīma"
+   }
+  ],
+  "summary": "Duryodhana compares the armies through their protectors, Bhīṣma and Bhīma. In this reading he speaks confidently of his own side’s unlimited strength, just before ordering special protection for Bhīṣma.",
+  "tatparyam": "భీష్ముడు కాపాడుతున్న తమ సైన్యబలం అపారమనీ, భీముడు కాపాడుతున్న పాండవుల బలం పరిమితమనీ దుర్యోధనుడు అంటున్నాడు. ఈ అర్థంలో అతని మాటల్లో తన పక్షంపై ధైర్యం కనిపిస్తుంది; తరువాత భీష్ముడికి రక్షణ కల్పించమని చెబుతాడు.",
+  "note": "The words aparyāptam and paryāptam have two traditional readings: “unlimited” and “limited,” or “inadequate” and “adequate.” The second reading presents Duryodhana as anxious about his army; the first is used here."
+ },
+ {
+  "id": "bg1-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అయనేషు చ సర్వేషు యథాభాగమవస్థితాః",
+    "iast": "ayaneṣu ca sarveṣu yathābhāgamavasthitāḥ",
+    "meaning": "And stationed in your assigned positions at all approaches…"
+   },
+   {
+    "te": "భీష్మమేవాభిరక్షంతు భవంతః సర్వ ఏవ హి",
+    "iast": "bhīṣmamevābhirakṣantu bhavantaḥ sarva eva hi",
+    "meaning": "…all of you must indeed give special protection to Bhīṣma."
+   }
+  ],
+  "words": [
+   {
+    "te": "అయనేషు",
+    "iast": "ayaneṣu",
+    "meaning": "at the approaches to the formation"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "సర్వేషు",
+    "iast": "sarveṣu",
+    "meaning": "at all of them"
+   },
+   {
+    "te": "యథా భాగమ్",
+    "iast": "yathā-bhāgam",
+    "meaning": "according to your assigned positions"
+   },
+   {
+    "te": "అవస్థితాః",
+    "iast": "avasthitāḥ",
+    "meaning": "remaining stationed"
+   },
+   {
+    "te": "భీష్మమ్",
+    "iast": "bhīṣmam",
+    "meaning": "Bhīṣma, the Kuru elder"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "in particular; especially"
+   },
+   {
+    "te": "అభిరక్షంతు",
+    "iast": "abhirakṣantu",
+    "meaning": "must protect on all sides"
+   },
+   {
+    "te": "భవంతః",
+    "iast": "bhavantaḥ",
+    "meaning": "you gentlemen"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all of you"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; without exception"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed; certainly"
+   }
+  ],
+  "summary": "Duryodhana tells the warriors to hold their assigned places and protect Bhīṣma. His instructions show how much the army depends on its elder commander as battle is about to begin.",
+  "tatparyam": "యోధులందరూ తమకు కేటాయించిన స్థానాల్లో ఉండి భీష్ముడికి రక్షణ కల్పించాలని దుర్యోధనుడు చెబుతున్నాడు. సైన్యాన్ని నడిపించే భీష్ముడు క్షేమంగా ఉండటం తమ పక్షానికి ఎంతో అవసరమని అతను భావిస్తున్నాడు.",
+  "note": "Ayana here refers to an approach or passage within the battle formation. Bhīṣma is the Kaurava commander at the beginning of the war, so Duryodhana asks the warriors to protect him while holding their own positions."
+ },
+ {
+  "id": "bg1-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తస్య సంజనయన్హర్షం కురువృద్ధః పితామహః",
+    "iast": "tasya sañjanayanharṣaṁ kuruvṛddhaḥ pitāmahaḥ",
+    "meaning": "To gladden Duryodhana, the Kuru elder and grandsire Bhīṣma…"
+   },
+   {
+    "te": "సింహనాదం వినద్యోచ్చైః శంఖం దధ్మౌ ప్రతాపవాన్",
+    "iast": "siṁhanādaṁ vinadyoccaiḥ śaṅkhaṁ dadhmau pratāpavān",
+    "meaning": "…gave a loud lion’s roar and, full of valor, blew his conch."
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్య",
+    "iast": "tasya",
+    "meaning": "his; of Duryodhana"
+   },
+   {
+    "te": "సంజనయన్",
+    "iast": "sañjanayan",
+    "meaning": "bringing about"
+   },
+   {
+    "te": "హర్షమ్",
+    "iast": "harṣam",
+    "meaning": "joy; delight"
+   },
+   {
+    "te": "కురు వృద్ధః",
+    "iast": "kuru-vṛddhaḥ",
+    "meaning": "the eldest of the Kurus"
+   },
+   {
+    "te": "పితామహః",
+    "iast": "pitāmahaḥ",
+    "meaning": "the grandfather (Bhīṣma)"
+   },
+   {
+    "te": "సింహ నాదమ్",
+    "iast": "siṁha-nādam",
+    "meaning": "a lion’s roar"
+   },
+   {
+    "te": "వినద్య",
+    "iast": "vinadya",
+    "meaning": "having sounded"
+   },
+   {
+    "te": "ఉచ్చైః",
+    "iast": "uccaiḥ",
+    "meaning": "very loudly"
+   },
+   {
+    "te": "శంఖమ్",
+    "iast": "śaṅkham",
+    "meaning": "a conch"
+   },
+   {
+    "te": "దధ్మౌ",
+    "iast": "dadhmau",
+    "meaning": "he blew"
+   },
+   {
+    "te": "ప్రతాపవాన్",
+    "iast": "pratāpavān",
+    "meaning": "valiant; full of might"
+   }
+  ],
+  "summary": "Bhīṣma raises Duryodhana’s spirits with a lion-like roar and a blast of his conch. The Kuru elder’s response gives the army its signal to sound the battle instruments.",
+  "tatparyam": "కురువంశంలో పెద్దవాడైన భీష్ముడు సింహంలా బిగ్గరగా గర్జించి తన శంఖాన్ని ఊదాడు. ఆయన శంఖనాదం దుర్యోధనుడికి ఆనందం కలిగించింది.",
+  "note": "Pitāmaha means “grandfather”; Bhīṣma is the revered elder of both the Pāṇḍavas and the Kauravas. This verse does not give a name for his conch."
+ },
+ {
+  "id": "bg1-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తతః శంఖాశ్చ భేర్యశ్చ పణవానకగోముఖాః",
+    "iast": "tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ",
+    "meaning": "Then conches, kettledrums, small drums, large drums and cow-horn instruments…"
+   },
+   {
+    "te": "సహసైవాభ్యహన్యంత స శబ్దస్తుములోఽభవత్",
+    "iast": "sahasaivābhyahanyanta sa śabdastumulo'bhavat",
+    "meaning": "…all sounded at once, and the noise became a tremendous uproar."
+   }
+  ],
+  "words": [
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then; after that"
+   },
+   {
+    "te": "శంఖాః",
+    "iast": "śaṅkhāḥ",
+    "meaning": "conches"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "భేర్యః",
+    "iast": "bheryaḥ",
+    "meaning": "kettledrums"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "పణవ ఆనక గో ముఖాః",
+    "iast": "paṇava-ānaka-go-mukhāḥ",
+    "meaning": "small drums, large drums, and cow-horns"
+   },
+   {
+    "te": "సహసా",
+    "iast": "sahasā",
+    "meaning": "suddenly; all at once"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; just"
+   },
+   {
+    "te": "అభ్యహన్యంత",
+    "iast": "abhyahanyanta",
+    "meaning": "were sounded"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that"
+   },
+   {
+    "te": "శబ్దః",
+    "iast": "śabdaḥ",
+    "meaning": "sound; noise"
+   },
+   {
+    "te": "తుములః",
+    "iast": "tumulaḥ",
+    "meaning": "tumultuous; tremendous"
+   },
+   {
+    "te": "అభవత్",
+    "iast": "abhavat",
+    "meaning": "became"
+   }
+  ],
+  "summary": "After Bhīṣma’s conch, the Kaurava army’s instruments sound together. Their combined noise fills the battlefield as the army announces its readiness for battle.",
+  "tatparyam": "భీష్ముడి శంఖనాదం వినగానే కౌరవ సైన్యంలో శంఖాలు, భేరీలు, ఇతర వాయిద్యాలు ఒక్కసారిగా మోగాయి. వాటి శబ్దాలన్నీ కలిసి యుద్ధభూమిలో పెద్ద కోలాహలాన్ని సృష్టించాయి.",
+  "note": "A paṇava is a small drum or tabor, an ānaka is a large drum, and a gomukha is a cow-horn wind instrument. Bherī is a kettledrum; translations sometimes use different English names for these ancient instruments."
+ },
+ {
+  "id": "bg1-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తతః శ్వేతైర్హయైర్యుక్తే మహతి స్యందనే స్థితౌ",
+    "iast": "tataḥ śvetairhayairyukte mahati syandane sthitau",
+    "meaning": "Then, seated in a magnificent chariot drawn by white horses…"
+   },
+   {
+    "te": "మాధవః పాండవశ్చైవ దివ్యౌ శంఖౌ ప్రదధ్మతుః",
+    "iast": "mādhavaḥ pāṇḍavaścaiva divyau śaṅkhau pradadhmatuḥ",
+    "meaning": "…Mādhava (Kṛṣṇa) and the son of Pāṇḍu (Arjuna) also blew their divine conches."
+   }
+  ],
+  "words": [
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then; after that"
+   },
+   {
+    "te": "శ్వేతైః",
+    "iast": "śvetaiḥ",
+    "meaning": "with white"
+   },
+   {
+    "te": "హయైః",
+    "iast": "hayaiḥ",
+    "meaning": "horses"
+   },
+   {
+    "te": "యుక్తే",
+    "iast": "yukte",
+    "meaning": "yoked; drawn by"
+   },
+   {
+    "te": "మహతి",
+    "iast": "mahati",
+    "meaning": "in the magnificent"
+   },
+   {
+    "te": "స్యందనే",
+    "iast": "syandane",
+    "meaning": "chariot"
+   },
+   {
+    "te": "స్థితౌ",
+    "iast": "sthitau",
+    "meaning": "the two seated"
+   },
+   {
+    "te": "మాధవః",
+    "iast": "mādhavaḥ",
+    "meaning": "Mādhava (Kṛṣṇa)"
+   },
+   {
+    "te": "పాండవః",
+    "iast": "pāṇḍavaḥ",
+    "meaning": "the son of Pāṇḍu (Arjuna)"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "also; indeed"
+   },
+   {
+    "te": "దివ్యౌ",
+    "iast": "divyau",
+    "meaning": "the two divine"
+   },
+   {
+    "te": "శంఖౌ",
+    "iast": "śaṅkhau",
+    "meaning": "conches"
+   },
+   {
+    "te": "ప్రదధ్మతుః",
+    "iast": "pradadhmatuḥ",
+    "meaning": "the two blew loudly"
+   }
+  ],
+  "summary": "Kṛṣṇa and Arjuna answer the Kaurava army from their chariot drawn by white horses. Their divine conches begin the Pāṇḍavas’ response, which the following verses describe in detail.",
+  "tatparyam": "తెల్లని గుర్రాలు లాగుతున్న గొప్ప రథంపై శ్రీకృష్ణుడు, అర్జునుడు ఉన్నారు. కౌరవుల శంఖనాదానికి బదులుగా వారిద్దరూ తమ దివ్య శంఖాలను ఊదారు.",
+  "note": "Mādhava is a name of Kṛṣṇa, traditionally explained as “the husband of Mā (Lakṣmī)” or as a descendant of Madhu. Pāṇḍava here refers to Arjuna, whose charioteer is Kṛṣṇa."
+ },
+ {
+  "id": "bg1-15",
+  "num": 15,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పాంచజన్యం హృషీకేశో దేవదత్తం ధనంజయః",
+    "iast": "pāñcajanyaṁ hṛṣīkeśo devadattaṁ dhanañjayaḥ",
+    "meaning": "Hṛṣīkeśa (Kṛṣṇa) blew Pāñcajanya, and Dhanañjaya (Arjuna) blew Devadatta."
+   },
+   {
+    "te": "పౌండ్రం దధ్మౌ మహాశంఖం భీమకర్మా వృకోదరః",
+    "iast": "pauṇḍraṁ dadhmau mahāśaṅkhaṁ bhīmakarmā vṛkodaraḥ",
+    "meaning": "Vṛkodara (Bhīma), doer of mighty deeds, blew his great conch Pauṇḍra."
+   }
+  ],
+  "words": [
+   {
+    "te": "పాంచజన్యమ్",
+    "iast": "pāñcajanyam",
+    "meaning": "Pāñcajanya, Kṛṣṇa’s conch"
+   },
+   {
+    "te": "హృషీకేశః",
+    "iast": "hṛṣīkeśaḥ",
+    "meaning": "the Lord of the senses (Kṛṣṇa)"
+   },
+   {
+    "te": "దేవదత్తమ్",
+    "iast": "devadattam",
+    "meaning": "Devadatta, Arjuna’s conch"
+   },
+   {
+    "te": "ధనంజయః",
+    "iast": "dhanañjayaḥ",
+    "meaning": "the winner of wealth (Arjuna)"
+   },
+   {
+    "te": "పౌండ్రమ్",
+    "iast": "pauṇḍram",
+    "meaning": "Pauṇḍra, Bhīma’s conch"
+   },
+   {
+    "te": "దధ్మౌ",
+    "iast": "dadhmau",
+    "meaning": "he blew"
+   },
+   {
+    "te": "మహా శంఖమ్",
+    "iast": "mahā-śaṅkham",
+    "meaning": "the great conch"
+   },
+   {
+    "te": "భీమ కర్మా",
+    "iast": "bhīma-karmā",
+    "meaning": "the doer of mighty deeds"
+   },
+   {
+    "te": "వృక ఉదరః",
+    "iast": "vṛka-udaraḥ",
+    "meaning": "wolf-bellied; an epithet of Bhīma"
+   }
+  ],
+  "summary": "The conches of Kṛṣṇa, Arjuna and Bhīma are named as each warrior sounds his own. Bhīma’s great conch and mighty deeds add to the force of the Pāṇḍava response.",
+  "tatparyam": "శ్రీకృష్ణుడు పాంచజన్యాన్ని, అర్జునుడు దేవదత్తాన్ని ఊదారు. గొప్ప పరాక్రమం చూపే భీముడు పౌండ్రం అనే పెద్ద శంఖాన్ని ఊదాడు.",
+  "note": "Pāñcajanya belongs to Kṛṣṇa, Devadatta to Arjuna, and Pauṇḍra to Bhīma. Hṛṣīkeśa means “Lord of the senses,” Dhanañjaya means “winner of wealth,” and Vṛkodara means “wolf-bellied,” referring to Bhīma’s appetite."
+ },
+ {
+  "id": "bg1-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనంతవిజయం రాజా కుంతీపుత్రో యుధిష్ఠిరః",
+    "iast": "anantavijayaṁ rājā kuntīputro yudhiṣṭhiraḥ",
+    "meaning": "King Yudhiṣṭhira, son of Kuntī, blew Anantavijaya."
+   },
+   {
+    "te": "నకులః సహదేవశ్చ సుఘోషమణిపుష్పకౌ",
+    "iast": "nakulaḥ sahadevaśca sughoṣamaṇipuṣpakau",
+    "meaning": "Nakula and Sahadeva blew Sughoṣa and Maṇipuṣpaka respectively."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనంత విజయమ్",
+    "iast": "ananta-vijayam",
+    "meaning": "Anantavijaya, Yudhiṣṭhira’s conch"
+   },
+   {
+    "te": "రాజా",
+    "iast": "rājā",
+    "meaning": "the king"
+   },
+   {
+    "te": "కుంతీ పుత్రః",
+    "iast": "kuntī-putraḥ",
+    "meaning": "the son of Kuntī"
+   },
+   {
+    "te": "యుధిష్ఠిరః",
+    "iast": "yudhiṣṭhiraḥ",
+    "meaning": "Yudhiṣṭhira, the eldest Pāṇḍava"
+   },
+   {
+    "te": "నకులః",
+    "iast": "nakulaḥ",
+    "meaning": "Nakula, one of the Pāṇḍavas"
+   },
+   {
+    "te": "సహదేవః",
+    "iast": "sahadevaḥ",
+    "meaning": "Sahadeva, one of the Pāṇḍavas"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సుఘోష మణిపుష్పకౌ",
+    "iast": "sughoṣa-maṇipuṣpakau",
+    "meaning": "the conches Sughoṣa and Maṇipuṣpaka"
+   }
+  ],
+  "summary": "Yudhiṣṭhira, Nakula and Sahadeva now sound their own conches. With Arjuna and Bhīma already named, all five Pāṇḍava brothers have joined the response.",
+  "tatparyam": "కుంతీదేవి కుమారుడైన యుధిష్ఠిరుడు అనంతవిజయం అనే శంఖాన్ని ఊదాడు. నకులుడు సుఘోషాన్ని, సహదేవుడు మణిపుష్పకాన్ని ఊదారు; ఇలా ఐదుగురు పాండవులూ శంఖనాదంలో చేరారు.",
+  "note": "Anantavijaya is Yudhiṣṭhira’s conch, Sughoṣa is Nakula’s, and Maṇipuṣpaka is Sahadeva’s. Nakula and Sahadeva are twins born to Mādrī, Pāṇḍu’s other wife; Kuntīputra in the first line describes Yudhiṣṭhira."
+ },
+ {
+  "id": "bg1-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కాశ్యశ్చ పరమేష్వాసః శిఖండీ చ మహారథః",
+    "iast": "kāśyaśca parameṣvāsaḥ śikhaṇḍī ca mahārathaḥ",
+    "meaning": "The king of Kāśī, a supreme archer, and Śikhaṇḍī, a great chariot warrior…"
+   },
+   {
+    "te": "ధృష్టద్యుమ్నో విరాటశ్చ సాత్యకిశ్చాపరాజితః",
+    "iast": "dhṛṣṭadyumno virāṭaśca sātyakiścāparājitaḥ",
+    "meaning": "…Dhṛṣṭadyumna, Virāṭa, and the unconquered Sātyaki…"
+   }
+  ],
+  "words": [
+   {
+    "te": "కాశ్యః",
+    "iast": "kāśyaḥ",
+    "meaning": "the king of Kāśī"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "పరమ ఇష్వాసః",
+    "iast": "parama-iṣvāsaḥ",
+    "meaning": "a supreme archer"
+   },
+   {
+    "te": "శిఖండీ",
+    "iast": "śikhaṇḍī",
+    "meaning": "Śikhaṇḍī, a child of Drupada"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మహా రథః",
+    "iast": "mahā-rathaḥ",
+    "meaning": "a great chariot warrior"
+   },
+   {
+    "te": "ధృష్టద్యుమ్నః",
+    "iast": "dhṛṣṭadyumnaḥ",
+    "meaning": "Dhṛṣṭadyumna, Drupada’s son"
+   },
+   {
+    "te": "విరాటః",
+    "iast": "virāṭaḥ",
+    "meaning": "Virāṭa, king of Matsya"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సాత్యకిః",
+    "iast": "sātyakiḥ",
+    "meaning": "Sātyaki, a Pāṇḍava ally"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అపరాజితః",
+    "iast": "aparājitaḥ",
+    "meaning": "unconquered; undefeated"
+   }
+  ],
+  "summary": "Sañjaya names more warriors standing with the Pāṇḍavas, including skilled archers and great chariot fighters. The list continues into the next verse, where they all sound their conches.",
+  "tatparyam": "పాండవుల పక్షంలోని మరికొందరు గొప్ప యోధులను సంజయుడు ఇక్కడ పేరుపేరునా చెబుతున్నాడు. కాశీరాజు, శిఖండి, ధృష్టద్యుమ్నుడు, విరాటుడు, సాత్యకి కూడా తమ శంఖాలను ఊదారు; ఈ వర్ణన తర్వాతి శ్లోకంలో కొనసాగుతుంది.",
+  "note": "Sātyaki is the Yuyudhāna named in 1.4. Śikhaṇḍī, a son of Drupada, later becomes the key to Bhīṣma’s fall, because Bhīṣma refuses to fight him."
+ },
+ {
+  "id": "bg1-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ద్రుపదో ద్రౌపదేయాశ్చ సర్వశః పృథివీపతే",
+    "iast": "drupado draupadeyāśca sarvaśaḥ pṛthivīpate",
+    "meaning": "…Drupada and the sons of Draupadī, from every side, O lord of the earth…"
+   },
+   {
+    "te": "సౌభద్రశ్చ మహాబాహుః శంఖాందధ్ముః పృథక్పృథక్",
+    "iast": "saubhadraśca mahābāhuḥ śaṅkhāndadhmuḥ pṛthakpṛthak",
+    "meaning": "…and the mighty-armed son of Subhadrā (Abhimanyu) all blew their conches, each his own."
+   }
+  ],
+  "words": [
+   {
+    "te": "ద్రుపదః",
+    "iast": "drupadaḥ",
+    "meaning": "Drupada, king of Pāñcāla"
+   },
+   {
+    "te": "ద్రౌపదేయాః",
+    "iast": "draupadeyāḥ",
+    "meaning": "the sons of Draupadī"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సర్వశః",
+    "iast": "sarvaśaḥ",
+    "meaning": "from every side"
+   },
+   {
+    "te": "పృథివీ పతే",
+    "iast": "pṛthivī-pate",
+    "meaning": "O lord of the earth (Dhṛtarāṣṭra)"
+   },
+   {
+    "te": "సౌభద్రః",
+    "iast": "saubhadraḥ",
+    "meaning": "the son of Subhadrā (Abhimanyu)"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మహా బాహుః",
+    "iast": "mahā-bāhuḥ",
+    "meaning": "the mighty-armed one"
+   },
+   {
+    "te": "శంఖాన్",
+    "iast": "śaṅkhān",
+    "meaning": "their conches"
+   },
+   {
+    "te": "దధ్ముః",
+    "iast": "dadhmuḥ",
+    "meaning": "they blew"
+   },
+   {
+    "te": "పృథక్ పృథక్",
+    "iast": "pṛthak-pṛthak",
+    "meaning": "each separately; each his own"
+   }
+  ],
+  "summary": "Drupada, Draupadī’s sons and Abhimanyu join the warriors listed in the preceding verse. Each blows his own conch, spreading the Pāṇḍava army’s response across the battlefield.",
+  "tatparyam": "ద్రుపదుడు, ద్రౌపదీ పుత్రులు, సుభద్ర కుమారుడైన అభిమన్యుడు కూడా శంఖాలను ఊదారు. ముందు శ్లోకంలో చెప్పిన యోధులతో కలిసి వీరంతా తమ తమ శంఖాలను మోగించడంతో అన్ని వైపులా నాదం వినిపించింది.",
+  "note": "Pṛthivīpate means “O lord of the earth” and is Sañjaya’s address to King Dhṛtarāṣṭra."
+ },
+ {
+  "id": "bg1-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "స ఘోషో ధార్తరాష్ట్రాణాం హృదయాని వ్యదారయత్",
+    "iast": "sa ghoṣo dhārtarāṣṭrāṇāṁ hṛdayāni vyadārayat",
+    "meaning": "That uproar pierced the hearts of Dhṛtarāṣṭra’s sons…"
+   },
+   {
+    "te": "నభశ్చ పృథివీం చైవ తుములో వ్యనునాదయన్",
+    "iast": "nabhaśca pṛthivīṁ caiva tumulo vyanunādayan",
+    "meaning": "…as its tremendous sound made the sky and the earth resound."
+   }
+  ],
+  "words": [
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that"
+   },
+   {
+    "te": "ఘోషః",
+    "iast": "ghoṣaḥ",
+    "meaning": "uproar; resounding noise"
+   },
+   {
+    "te": "ధార్తరాష్ట్రాణామ్",
+    "iast": "dhārtarāṣṭrāṇām",
+    "meaning": "of Dhṛtarāṣṭra’s sons"
+   },
+   {
+    "te": "హృదయాని",
+    "iast": "hṛdayāni",
+    "meaning": "the hearts"
+   },
+   {
+    "te": "వ్యదారయత్",
+    "iast": "vyadārayat",
+    "meaning": "pierced; tore apart"
+   },
+   {
+    "te": "నభః",
+    "iast": "nabhaḥ",
+    "meaning": "the sky"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "పృథివీమ్",
+    "iast": "pṛthivīm",
+    "meaning": "the earth"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; also"
+   },
+   {
+    "te": "తుములః",
+    "iast": "tumulaḥ",
+    "meaning": "tumultuous; tremendous"
+   },
+   {
+    "te": "వ్యనునాదయన్",
+    "iast": "vyanunādayan",
+    "meaning": "making resound; reverberating through"
+   }
+  ],
+  "summary": "The Pāṇḍavas’ conches send a tremendous sound through sky and earth. Sañjaya describes it as piercing the hearts of Dhṛtarāṣṭra’s sons, showing their fear as battle approaches.",
+  "tatparyam": "పాండవుల శంఖనాదం ఆకాశం, భూమి అంతటా మారుమోగింది. ఆ భీకరమైన ధ్వని ధృతరాష్ట్రుడి కుమారుల గుండెలను చీల్చినట్లు చేసి, వారిలో భయాన్ని కలిగించింది.",
+  "note": "Dhārtarāṣṭra means a son or descendant of Dhṛtarāṣṭra; the plural here refers to his sons. “Pierced their hearts” describes the fear caused by the conch blasts, as Śrīdhara’s commentary explains."
+ },
+ {
+  "id": "bg1-20",
+  "num": 20,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అథ వ్యవస్థితాందృష్ట్వా ధార్తరాష్ట్రాన్కపిధ్వజః",
+    "iast": "atha vyavasthitāndṛṣṭvā dhārtarāṣṭrānkapidhvajaḥ",
+    "meaning": "Then Arjuna, whose banner bears a monkey, saw Dhṛtarāṣṭra’s sons drawn up for battle…"
+   },
+   {
+    "te": "ప్రవృత్తే శస్త్రసంపాతే ధనురుద్యమ్య పాండవః",
+    "iast": "pravṛtte śastrasampāte dhanurudyamya pāṇḍavaḥ",
+    "meaning": "…and, as the clash of weapons was about to begin, the son of Pāṇḍu raised his bow…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "then; after that"
+   },
+   {
+    "te": "వ్యవస్థితాన్",
+    "iast": "vyavasthitān",
+    "meaning": "drawn up in position"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "ధార్తరాష్ట్రాన్",
+    "iast": "dhārtarāṣṭrān",
+    "meaning": "Dhṛtarāṣṭra’s sons"
+   },
+   {
+    "te": "కపి ధ్వజః",
+    "iast": "kapi-dhvajaḥ",
+    "meaning": "whose banner bears a monkey"
+   },
+   {
+    "te": "ప్రవృత్తే",
+    "iast": "pravṛtte",
+    "meaning": "as it was beginning"
+   },
+   {
+    "te": "శస్త్ర సంపాతే",
+    "iast": "śastra-sampāte",
+    "meaning": "the clash of weapons"
+   },
+   {
+    "te": "ధనుః",
+    "iast": "dhanuḥ",
+    "meaning": "his bow"
+   },
+   {
+    "te": "ఉద్యమ్య",
+    "iast": "udyamya",
+    "meaning": "having raised"
+   },
+   {
+    "te": "పాండవః",
+    "iast": "pāṇḍavaḥ",
+    "meaning": "Pāṇḍu’s son, Arjuna"
+   }
+  ],
+  "summary": "Arjuna sees Dhṛtarāṣṭra’s sons standing ready and raises his bow as battle is about to begin. He is still preparing to fight when he turns to speak to Kṛṣṇa in the next verse.",
+  "tatparyam": "ధృతరాష్ట్రుడి కుమారులు యుద్ధానికి సిద్ధంగా నిలబడటం చూసి అర్జునుడు తన విల్లు ఎత్తుకున్నాడు. ఆయుధాలు ప్రయోగించబోయే ఈ సమయంలో అతను శ్రీకృష్ణుడితో మాట్లాడటానికి సిద్ధమవుతున్నాడు.",
+  "note": "Kapi-dhvaja means “one whose banner bears a monkey,” identifying Arjuna by the emblem of Hanumān on his chariot flag. The sentence continues into the first line of 1.21."
+ },
+ {
+  "id": "bg1-21",
+  "num": 21,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "హృషీకేశం తదా వాక్యమిదమాహ మహీపతే",
+    "iast": "hṛṣīkeśaṁ tadā vākyamidamāha mahīpate",
+    "meaning": "…and then spoke these words to Hṛṣīkeśa (Kṛṣṇa), O king."
+   },
+   {
+    "speaker": "arjuna",
+    "te": "సేనయోరుభయోర్మధ్యే రథం స్థాపయ మేఽచ్యుత",
+    "iast": "senayorubhayormadhye rathaṁ sthāpaya me'cyuta",
+    "meaning": "O Acyuta (Kṛṣṇa), place my chariot between the two armies…"
+   }
+  ],
+  "words": [
+   {
+    "te": "హృషీక ఈశమ్",
+    "iast": "hṛṣīka-īśam",
+    "meaning": "to Kṛṣṇa, Lord of the senses"
+   },
+   {
+    "te": "తదా",
+    "iast": "tadā",
+    "meaning": "at that time"
+   },
+   {
+    "te": "వాక్యమ్",
+    "iast": "vākyam",
+    "meaning": "a statement; words"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this; the following"
+   },
+   {
+    "te": "ఆహ",
+    "iast": "āha",
+    "meaning": "he said"
+   },
+   {
+    "te": "మహీ పతే",
+    "iast": "mahī-pate",
+    "meaning": "O king, lord of the earth"
+   },
+   {
+    "te": "సేనయోః",
+    "iast": "senayoḥ",
+    "meaning": "of the armies"
+   },
+   {
+    "te": "ఉభయోః",
+    "iast": "ubhayoḥ",
+    "meaning": "of both"
+   },
+   {
+    "te": "మధ్యే",
+    "iast": "madhye",
+    "meaning": "in the middle"
+   },
+   {
+    "te": "రథమ్",
+    "iast": "ratham",
+    "meaning": "the chariot"
+   },
+   {
+    "te": "స్థాపయ",
+    "iast": "sthāpaya",
+    "meaning": "place; bring to a stop"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "for me; my"
+   },
+   {
+    "te": "అచ్యుత",
+    "iast": "acyuta",
+    "meaning": "O unfailing one, Kṛṣṇa"
+   }
+  ],
+  "summary": "Sañjaya completes his description of Arjuna turning to Kṛṣṇa. Arjuna then begins to speak, asking Kṛṣṇa to place his chariot between the armies so that he can inspect those gathered for battle.",
+  "tatparyam": "అర్జునుడు శ్రీకృష్ణుడితో మాట్లాడాడని మొదటి పంక్తిలో సంజయుడు ధృతరాష్ట్రుడికి చెబుతున్నాడు. రెండో పంక్తి నుంచి అర్జునుడి మాటలు మొదలవుతాయి: రెండు సైన్యాల మధ్య తన రథాన్ని నిలపమని అతను శ్రీకృష్ణుడిని అడుగుతున్నాడు.",
+  "note": "Sañjaya addresses Dhṛtarāṣṭra as mahīpate, “O king,” in the first line. Arjuna begins speaking in the second line, addressing Kṛṣṇa as Acyuta, “the unfailing one.”"
+ },
+ {
+  "id": "bg1-22",
+  "num": 22,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యావదేతాన్నిరీక్షేఽహం యోద్ధుకామానవస్థితాన్",
+    "iast": "yāvadetānnirīkṣe'haṁ yoddhukāmānavasthitān",
+    "meaning": "…so that I may look at these men, eager to fight and standing ready…"
+   },
+   {
+    "te": "కైర్మయా సహ యోద్ధవ్యమస్మిన్రణసముద్యమే",
+    "iast": "kairmayā saha yoddhavyamasminraṇasamudyame",
+    "meaning": "…and see with whom I must fight in this undertaking of war."
+   }
+  ],
+  "words": [
+   {
+    "te": "యావత్",
+    "iast": "yāvat",
+    "meaning": "until; so that"
+   },
+   {
+    "te": "ఏతాన్",
+    "iast": "etān",
+    "meaning": "these men"
+   },
+   {
+    "te": "నిరీక్షే",
+    "iast": "nirīkṣe",
+    "meaning": "may look closely"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I myself"
+   },
+   {
+    "te": "యోద్ధు కామాన్",
+    "iast": "yoddhu-kāmān",
+    "meaning": "those eager to fight"
+   },
+   {
+    "te": "అవస్థితాన్",
+    "iast": "avasthitān",
+    "meaning": "standing in position"
+   },
+   {
+    "te": "కైః",
+    "iast": "kaiḥ",
+    "meaning": "with whom"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "సహ",
+    "iast": "saha",
+    "meaning": "together with"
+   },
+   {
+    "te": "యోద్ధవ్యమ్",
+    "iast": "yoddhavyam",
+    "meaning": "must be fought"
+   },
+   {
+    "te": "అస్మిన్",
+    "iast": "asmin",
+    "meaning": "in this"
+   },
+   {
+    "te": "రణ సముద్యమే",
+    "iast": "raṇa-samudyame",
+    "meaning": "in this undertaking of war"
+   }
+  ],
+  "summary": "Arjuna explains why he wants the chariot moved between the armies. He wants a closer look at the warriors standing ready and to see whom he will have to fight.",
+  "tatparyam": "తన రథాన్ని రెండు సైన్యాల మధ్య ఎందుకు నిలపాలో అర్జునుడు వివరిస్తున్నాడు. యుద్ధానికి సిద్ధంగా ఉన్నవాళ్లను దగ్గరగా చూసి, తాను ఎవరితో పోరాడాల్సి ఉందో తెలుసుకోవాలని అతను కోరుకుంటున్నాడు.",
+  "note": "This verse continues Arjuna’s request from 1.21. In nirīkṣe’haṁ, the apostrophe marks the a of aham absorbed after e; do not add another syllable there when chanting."
+ },
+ {
+  "id": "bg1-23",
+  "num": 23,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యోత్స్యమానానవేక్షేఽహం య ఏతేఽత్ర సమాగతాః",
+    "iast": "yotsyamānānavekṣe'haṁ ya ete'tra samāgatāḥ",
+    "meaning": "I wish to see those who have gathered here, ready to fight…"
+   },
+   {
+    "te": "ధార్తరాష్ట్రస్య దుర్బుద్ధేర్యుద్ధే ప్రియచికీర్షవః",
+    "iast": "dhārtarāṣṭrasya durbuddheryuddhe priyacikīrṣavaḥ",
+    "meaning": "…wishing to please the evil-minded son of Dhṛtarāṣṭra in battle."
+   }
+  ],
+  "words": [
+   {
+    "te": "యోత్స్యమానాన్",
+    "iast": "yotsyamānān",
+    "meaning": "those about to fight"
+   },
+   {
+    "te": "అవేక్షే",
+    "iast": "avekṣe",
+    "meaning": "I wish to see"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I myself"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "ఏతే",
+    "iast": "ete",
+    "meaning": "these men"
+   },
+   {
+    "te": "అత్ర",
+    "iast": "atra",
+    "meaning": "here; in this place"
+   },
+   {
+    "te": "సమాగతాః",
+    "iast": "samāgatāḥ",
+    "meaning": "have gathered together"
+   },
+   {
+    "te": "ధార్తరాష్ట్రస్య",
+    "iast": "dhārtarāṣṭrasya",
+    "meaning": "of Dhṛtarāṣṭra’s son, Duryodhana"
+   },
+   {
+    "te": "దుర్ బుద్ధేః",
+    "iast": "dur-buddheḥ",
+    "meaning": "of the evil-minded one"
+   },
+   {
+    "te": "యుద్ధే",
+    "iast": "yuddhe",
+    "meaning": "in battle"
+   },
+   {
+    "te": "ప్రియ చికీర్షవః",
+    "iast": "priya-cikīrṣavaḥ",
+    "meaning": "wishing to do what pleases him"
+   }
+  ],
+  "summary": "Arjuna wants to see the men who have assembled to fight for Duryodhana. His words show that he still views them as supporters of a wrongful cause, before seeing his relatives among them changes his response.",
+  "tatparyam": "దుర్బుద్ధితో వ్యవహరిస్తున్న దుర్యోధనుడిని సంతోషపెట్టడానికి యుద్ధానికి వచ్చినవాళ్లను చూడాలని అర్జునుడు అంటున్నాడు. ఈ దశలో అతను వారిని ప్రత్యర్థులుగా చూస్తున్నాడు; వారిలో తన బంధువులను గుర్తించిన తర్వాత అతని మనసు మారుతుంది.",
+  "note": "Dhārtarāṣṭrasya is singular here and refers to Duryodhana, the son of Dhṛtarāṣṭra. The description “evil-minded” is part of Arjuna’s speech."
+ },
+ {
+  "id": "bg1-24",
+  "num": 24,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "sanjaya",
+    "te": "ఏవముక్తో హృషీకేశో గుడాకేశేన భారత",
+    "iast": "evamukto hṛṣīkeśo guḍākeśena bhārata",
+    "meaning": "Thus addressed by Guḍākeśa (Arjuna), Hṛṣīkeśa (Kṛṣṇa), O Bhārata (Dhṛtarāṣṭra)…"
+   },
+   {
+    "te": "సేనయోరుభయోర్మధ్యే స్థాపయిత్వా రథోత్తమమ్",
+    "iast": "senayorubhayormadhye sthāpayitvā rathottamam",
+    "meaning": "…having placed the excellent chariot between the two armies…"
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "ఉక్తః",
+    "iast": "uktaḥ",
+    "meaning": "having been addressed"
+   },
+   {
+    "te": "హృషీక ఈశః",
+    "iast": "hṛṣīka-īśaḥ",
+    "meaning": "Kṛṣṇa, Lord of the senses"
+   },
+   {
+    "te": "గుడాకా ఈశేన",
+    "iast": "guḍākā-īśena",
+    "meaning": "by Arjuna, conqueror of sleep"
+   },
+   {
+    "te": "భారత",
+    "iast": "bhārata",
+    "meaning": "O descendant of Bharata"
+   },
+   {
+    "te": "సేనయోః",
+    "iast": "senayoḥ",
+    "meaning": "of the armies"
+   },
+   {
+    "te": "ఉభయోః",
+    "iast": "ubhayoḥ",
+    "meaning": "of both"
+   },
+   {
+    "te": "మధ్యే",
+    "iast": "madhye",
+    "meaning": "in the middle"
+   },
+   {
+    "te": "స్థాపయిత్వా",
+    "iast": "sthāpayitvā",
+    "meaning": "having placed"
+   },
+   {
+    "te": "రథ ఉత్తమమ్",
+    "iast": "ratha-uttamam",
+    "meaning": "the excellent chariot"
+   }
+  ],
+  "summary": "Sañjaya resumes his narration and tells Dhṛtarāṣṭra that Kṛṣṇa acts on Arjuna’s request. Kṛṣṇa places their chariot between the armies, bringing Arjuna face to face with those he is about to fight.",
+  "tatparyam": "ఇక్కడ సంజయుడు మళ్లీ కథను చెబుతున్నాడు. అర్జునుడు అడిగినట్లుగా శ్రీకృష్ణుడు వారి రథాన్ని రెండు సైన్యాల మధ్యకు తీసుకెళ్లి నిలిపాడు; ఇప్పుడు ఎదురుగా ఉన్నవాళ్లను అర్జునుడు దగ్గరగా చూడగలడు.",
+  "note": "Guḍākeśa is traditionally explained as “conqueror of sleep,” a name for Arjuna. Bhārata here addresses Dhṛtarāṣṭra as a descendant of King Bharata; the sentence continues into 1.25."
+ },
+ {
+  "id": "bg1-25",
+  "num": 25,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "భీష్మద్రోణప్రముఖతః సర్వేషాం చ మహీక్షితామ్",
+    "iast": "bhīṣmadroṇapramukhataḥ sarveṣāṁ ca mahīkṣitām",
+    "meaning": "…in front of Bhīṣma, Droṇa, and all the kings…"
+   },
+   {
+    "te": "ఉవాచ పార్థ పశ్యైతాన్సమవేతాన్కురూనితి",
+    "iast": "uvāca pārtha paśyaitānsamavetānkurūniti",
+    "meaning": "…said, “O Pārtha (Arjuna), look at these Kurus gathered here.”"
+   }
+  ],
+  "words": [
+   {
+    "te": "భీష్మ ద్రోణ ప్రముఖతః",
+    "iast": "bhīṣma-droṇa-pramukhataḥ",
+    "meaning": "in front of Bhīṣma and Droṇa"
+   },
+   {
+    "te": "సర్వేషామ్",
+    "iast": "sarveṣām",
+    "meaning": "of all"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "మహీ క్షితామ్",
+    "iast": "mahī-kṣitām",
+    "meaning": "of the kings"
+   },
+   {
+    "te": "ఉవాచ",
+    "iast": "uvāca",
+    "meaning": "he said"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "look; behold"
+   },
+   {
+    "te": "ఏతాన్",
+    "iast": "etān",
+    "meaning": "these men"
+   },
+   {
+    "te": "సమవేతాన్",
+    "iast": "samavetān",
+    "meaning": "assembled together"
+   },
+   {
+    "te": "కురూన్",
+    "iast": "kurūn",
+    "meaning": "the descendants of Kuru"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marking the spoken words"
+   }
+  ],
+  "summary": "Kṛṣṇa stops in front of Bhīṣma, Droṇa, and the assembled kings, then asks Arjuna to look at the Kurus. Calling them “Kurus” brings the shared family ties of the two sides into focus.",
+  "tatparyam": "భీష్ముడు, ద్రోణాచార్యుడు, ఇతర రాజుల ఎదురుగా శ్రీకృష్ణుడు రథాన్ని నిలిపాడు. “పార్థా, ఇక్కడ చేరిన కురువంశీయులను చూడు” అని అర్జునుడితో అన్నాడు.",
+  "note": "Bhīṣma is the elder of the Kuru family, and Droṇa taught both the Pāṇḍavas and the Kauravas. Pārtha means “son of Pṛthā,” another name for Arjuna’s mother Kuntī."
+ },
+ {
+  "id": "bg1-26",
+  "num": 26,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తత్రాపశ్యత్స్థితాన్పార్థః పితౄనథ పితామహాన్",
+    "iast": "tatrāpaśyatsthitānpārthaḥ pitṝnatha pitāmahān",
+    "meaning": "There Pārtha (Arjuna) saw standing before him fatherly elders and grandfathers…"
+   },
+   {
+    "te": "ఆచార్యాన్మాతులాన్భ్రాతౄన్పుత్రాన్పౌత్రాన్సఖీంస్తథా",
+    "iast": "ācāryānmātulānbhrātṝnputrānpautrānsakhīṁstathā",
+    "meaning": "…teachers, maternal uncles, brothers, sons, grandsons, and friends as well…"
+   }
+  ],
+  "words": [
+   {
+    "te": "తత్ర",
+    "iast": "tatra",
+    "meaning": "there; on the battlefield"
+   },
+   {
+    "te": "అపశ్యత్",
+    "iast": "apaśyat",
+    "meaning": "he saw"
+   },
+   {
+    "te": "స్థితాన్",
+    "iast": "sthitān",
+    "meaning": "standing in position"
+   },
+   {
+    "te": "పార్థః",
+    "iast": "pārthaḥ",
+    "meaning": "Arjuna, son of Pṛthā"
+   },
+   {
+    "te": "పితౄన్",
+    "iast": "pitṝn",
+    "meaning": "fatherly elders; paternal uncles"
+   },
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "and then; also"
+   },
+   {
+    "te": "పితామహాన్",
+    "iast": "pitāmahān",
+    "meaning": "grandfathers; grandfathers’ generation"
+   },
+   {
+    "te": "ఆచార్యాన్",
+    "iast": "ācāryān",
+    "meaning": "his teachers"
+   },
+   {
+    "te": "మాతులాన్",
+    "iast": "mātulān",
+    "meaning": "maternal uncles"
+   },
+   {
+    "te": "భ్రాతౄన్",
+    "iast": "bhrātṝn",
+    "meaning": "brothers and cousins"
+   },
+   {
+    "te": "పుత్రాన్",
+    "iast": "putrān",
+    "meaning": "sons; the younger generation"
+   },
+   {
+    "te": "పౌత్రాన్",
+    "iast": "pautrān",
+    "meaning": "grandsons; their generation"
+   },
+   {
+    "te": "సఖీన్",
+    "iast": "sakhīn",
+    "meaning": "his companions"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "also; as well"
+   }
+  ],
+  "summary": "Arjuna now recognizes familiar people among the warriors: elders, teachers, relatives, and friends across several generations. His inspection of an opposing army becomes a sight of people with whom he has deep personal ties.",
+  "tatparyam": "యుద్ధభూమిలో అర్జునుడికి తండ్రుల్లాంటి పెద్దలు, తాతలు, గురువులు, మేనమామలు, సోదరులు, కుమారులు, మనవళ్లు, మిత్రులు కనిపించారు. యుద్ధానికి వచ్చిన సైనికులుగా మాత్రమే కాకుండా, తనకు అనుబంధం ఉన్న మనుషులుగా వాళ్లు అతనికి కనిపిస్తున్నారు.",
+  "note": "Pitṝn literally means “fathers”; here commentators explain it as paternal uncles and fatherly elders, since Arjuna’s father Pāṇḍu had already died. Keep the long vocalic ṝ in pitṝn and bhrātṝn, written ౄ in Telugu."
+ },
+ {
+  "id": "bg1-27",
+  "num": 27,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శ్వశురాన్సుహృదశ్చైవ సేనయోరుభయోరపి",
+    "iast": "śvaśurānsuhṛdaścaiva senayorubhayorapi",
+    "meaning": "…fathers-in-law and well-wishers too, in both armies."
+   },
+   {
+    "te": "తాన్సమీక్ష్య స కౌంతేయః సర్వాన్బంధూనవస్థితాన్",
+    "iast": "tānsamīkṣya sa kaunteyaḥ sarvānbandhūnavasthitān",
+    "meaning": "Seeing all those relatives standing there, the son of Kuntī…"
+   }
+  ],
+  "words": [
+   {
+    "te": "శ్వశురాన్",
+    "iast": "śvaśurān",
+    "meaning": "fathers-in-law; elders related by marriage"
+   },
+   {
+    "te": "సుహృదః",
+    "iast": "suhṛdaḥ",
+    "meaning": "well-wishers; affectionate friends"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; certainly"
+   },
+   {
+    "te": "సేనయోః",
+    "iast": "senayoḥ",
+    "meaning": "in the armies"
+   },
+   {
+    "te": "ఉభయోః",
+    "iast": "ubhayoḥ",
+    "meaning": "in both"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; too"
+   },
+   {
+    "te": "తాన్",
+    "iast": "tān",
+    "meaning": "those people"
+   },
+   {
+    "te": "సమీక్ష్య",
+    "iast": "samīkṣya",
+    "meaning": "having looked closely"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "he; that Arjuna"
+   },
+   {
+    "te": "కౌంతేయః",
+    "iast": "kaunteyaḥ",
+    "meaning": "the son of Kuntī, Arjuna"
+   },
+   {
+    "te": "సర్వాన్",
+    "iast": "sarvān",
+    "meaning": "all of them"
+   },
+   {
+    "te": "బంధూన్",
+    "iast": "bandhūn",
+    "meaning": "his relatives"
+   },
+   {
+    "te": "అవస్థితాన్",
+    "iast": "avasthitān",
+    "meaning": "standing in position"
+   }
+  ],
+  "summary": "The list of familiar faces extends to fathers-in-law and well-wishers in both armies. As Arjuna looks at all his relatives gathered there, the scene prepares for the compassion and sorrow described in the next verse.",
+  "tatparyam": "రెండు సైన్యాల్లోనూ అర్జునుడికి మామగార్లు, తన మేలు కోరేవాళ్లు కూడా కనిపించారు. అక్కడ నిలబడిన తన బంధువులందరినీ అతను చూశాడు. వారిని చూసి అతనికి కలిగిన జాలి, బాధను తరువాతి శ్లోకం చెబుతుంది.",
+  "note": "Kaunteya means “son of Kuntī,” another name for Arjuna. The first line completes the list begun in 1.26; the second begins a sentence that continues into 1.28."
+ },
+ {
+  "id": "bg1-28",
+  "num": 28,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కృపయా పరయావిష్టో విషీదన్నిదమబ్రవీత్",
+    "iast": "kṛpayā parayāviṣṭo viṣīdannidamabravīt",
+    "meaning": "…was overwhelmed by deep compassion and, sinking into sorrow, said this."
+   },
+   {
+    "speaker": "arjuna",
+    "te": "దృష్ట్వేమం స్వజనం కృష్ణ యుయుత్సుం సముపస్థితమ్",
+    "iast": "dṛṣṭvemaṁ svajanaṁ kṛṣṇa yuyutsuṁ samupasthitam",
+    "meaning": "O Kṛṣṇa, seeing my own people gathered here, eager to fight…"
+   }
+  ],
+  "words": [
+   {
+    "te": "కృపయా",
+    "iast": "kṛpayā",
+    "meaning": "with compassion"
+   },
+   {
+    "te": "పరయా",
+    "iast": "parayā",
+    "meaning": "very deep; overwhelming"
+   },
+   {
+    "te": "ఆవిష్టః",
+    "iast": "āviṣṭaḥ",
+    "meaning": "overcome; filled with"
+   },
+   {
+    "te": "విషీదన్",
+    "iast": "viṣīdan",
+    "meaning": "grieving; sinking into sorrow"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "these words"
+   },
+   {
+    "te": "అబ్రవీత్",
+    "iast": "abravīt",
+    "meaning": "he said"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "ఇమమ్",
+    "iast": "imam",
+    "meaning": "these here"
+   },
+   {
+    "te": "స్వ జనమ్",
+    "iast": "sva-janam",
+    "meaning": "my own people"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "యుయుత్సుమ్",
+    "iast": "yuyutsum",
+    "meaning": "eager to fight"
+   },
+   {
+    "te": "సముపస్థితమ్",
+    "iast": "samupasthitam",
+    "meaning": "assembled here"
+   }
+  ],
+  "summary": "Seeing his own relatives ready for battle, Arjuna is overcome with compassion and sorrow. He turns to Kṛṣṇa and begins to describe what this sight is doing to him.",
+  "tatparyam": "ఎదురుగా ఉన్నది తనవాళ్లేనని చూసి అర్జునుడికి ఎంతో జాలి, బాధ కలిగాయి. యుద్ధానికి సిద్ధంగా నిలిచిన వారిని చూస్తుంటే తనకు ఎలా అనిపిస్తోందో శ్రీకృష్ణుడికి చెప్పడం మొదలుపెట్టాడు.",
+  "note": "The first line continues Sañjaya’s account to Dhṛtarāṣṭra; Arjuna begins speaking at the second line. His sentence continues into the next verse, where he describes his physical distress."
+ },
+ {
+  "id": "bg1-29",
+  "num": 29,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సీదంతి మమ గాత్రాణి ముఖం చ పరిశుష్యతి",
+    "iast": "sīdanti mama gātrāṇi mukhaṁ ca pariśuṣyati",
+    "meaning": "…my limbs are giving way, and my mouth is drying up."
+   },
+   {
+    "te": "వేపథుశ్చ శరీరే మే రోమహర్షశ్చ జాయతే",
+    "iast": "vepathuśca śarīre me romaharṣaśca jāyate",
+    "meaning": "My body trembles, and my hair stands on end."
+   }
+  ],
+  "words": [
+   {
+    "te": "సీదంతి",
+    "iast": "sīdanti",
+    "meaning": "are giving way"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my own"
+   },
+   {
+    "te": "గాత్రాణి",
+    "iast": "gātrāṇi",
+    "meaning": "bodily limbs"
+   },
+   {
+    "te": "ముఖమ్",
+    "iast": "mukham",
+    "meaning": "the mouth"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "పరిశుష్యతి",
+    "iast": "pariśuṣyati",
+    "meaning": "is drying up"
+   },
+   {
+    "te": "వేపథుః",
+    "iast": "vepathuḥ",
+    "meaning": "bodily trembling"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "శరీరే",
+    "iast": "śarīre",
+    "meaning": "in the body"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my own"
+   },
+   {
+    "te": "రోమ హర్షః",
+    "iast": "roma-harṣaḥ",
+    "meaning": "hair standing on end"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "జాయతే",
+    "iast": "jāyate",
+    "meaning": "arises; comes about"
+   }
+  ],
+  "summary": "Arjuna’s sorrow affects his whole body: his limbs weaken, his mouth dries, and he begins to tremble. The warrior who had been ready to fight is struggling at the sight of his relatives.",
+  "tatparyam": "తనవాళ్లను చూసిన బాధతో కాళ్లూ చేతులూ బలహీనపడుతున్నాయని, నోరు ఎండిపోతోందని అర్జునుడు చెబుతున్నాడు. ఒళ్లు వణుకుతోంది, రోమాలు నిక్కబొడుచుకుంటున్నాయి; అతని మనసులోని కలవరం శరీరంలోనూ కనిపిస్తోంది.",
+  "note": "Roma-harṣa means the hair standing on end. Although the same expression can describe joy or wonder elsewhere, here it is part of Arjuna’s distress."
+ },
+ {
+  "id": "bg1-30",
+  "num": 30,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "గాండీవం స్రంసతే హస్తాత్త్వక్చైవ పరిదహ్యతే",
+    "iast": "gāṇḍīvaṁ sraṁsate hastāttvakcaiva paridahyate",
+    "meaning": "Gāṇḍīva slips from my hand, and my skin burns all over."
+   },
+   {
+    "te": "న చ శక్నోమ్యవస్థాతుం భ్రమతీవ చ మే మనః",
+    "iast": "na ca śaknomyavasthātuṁ bhramatīva ca me manaḥ",
+    "meaning": "I cannot remain standing, and my mind seems to whirl."
+   }
+  ],
+  "words": [
+   {
+    "te": "గాండీవమ్",
+    "iast": "gāṇḍīvam",
+    "meaning": "the bow Gāṇḍīva"
+   },
+   {
+    "te": "స్రంసతే",
+    "iast": "sraṁsate",
+    "meaning": "slips; is slipping"
+   },
+   {
+    "te": "హస్తాత్",
+    "iast": "hastāt",
+    "meaning": "from my hand"
+   },
+   {
+    "te": "త్వక్",
+    "iast": "tvak",
+    "meaning": "the skin"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; even"
+   },
+   {
+    "te": "పరిదహ్యతే",
+    "iast": "paridahyate",
+    "meaning": "burns all over"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; cannot"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "శక్నోమి",
+    "iast": "śaknomi",
+    "meaning": "I am able"
+   },
+   {
+    "te": "అవస్థాతుమ్",
+    "iast": "avasthātum",
+    "meaning": "to remain standing"
+   },
+   {
+    "te": "భ్రమతి",
+    "iast": "bhramati",
+    "meaning": "reels; whirls"
+   },
+   {
+    "te": "ఇవ",
+    "iast": "iva",
+    "meaning": "as if; seems"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my own"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "the mind"
+   }
+  ],
+  "summary": "Arjuna can no longer hold his bow firmly or stand steadily. As his mind reels, his readiness for battle gives way to confusion and grief.",
+  "tatparyam": "అర్జునుడి చేతిలో నుంచి గాండీవం జారిపోతోంది; ఒళ్లంతా మండుతున్నట్టు అనిపిస్తోంది. నిలబడలేకపోతున్నానని, మనసు గందరగోళంగా ఉందని శ్రీకృష్ణుడికి చెబుతున్నాడు.",
+  "note": "Gāṇḍīva is Arjuna’s bow, closely associated with his skill as an archer. Here he says it is slipping from his hand; Sañjaya describes him actually setting aside the bow and arrows in 1.47."
+ },
+ {
+  "id": "bg1-31",
+  "num": 31,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "నిమిత్తాని చ పశ్యామి విపరీతాని కేశవ",
+    "iast": "nimittāni ca paśyāmi viparītāni keśava",
+    "meaning": "I also see unfavorable omens, O Keśava (Kṛṣṇa)."
+   },
+   {
+    "te": "న చ శ్రేయోఽనుపశ్యామి హత్వా స్వజనమాహవే",
+    "iast": "na ca śreyo'nupaśyāmi hatvā svajanamāhave",
+    "meaning": "I see no good in killing my own people in battle."
+   }
+  ],
+  "words": [
+   {
+    "te": "నిమిత్తాని",
+    "iast": "nimittāni",
+    "meaning": "signs; omens"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "పశ్యామి",
+    "iast": "paśyāmi",
+    "meaning": "I see"
+   },
+   {
+    "te": "విపరీతాని",
+    "iast": "viparītāni",
+    "meaning": "unfavorable; adverse"
+   },
+   {
+    "te": "కేశవ",
+    "iast": "keśava",
+    "meaning": "O Keśava"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "శ్రేయః",
+    "iast": "śreyaḥ",
+    "meaning": "good; well-being"
+   },
+   {
+    "te": "అనుపశ్యామి",
+    "iast": "anupaśyāmi",
+    "meaning": "I see; I foresee"
+   },
+   {
+    "te": "హత్వా",
+    "iast": "hatvā",
+    "meaning": "having killed"
+   },
+   {
+    "te": "స్వ జనమ్",
+    "iast": "sva-janam",
+    "meaning": "my own people"
+   },
+   {
+    "te": "ఆహవే",
+    "iast": "āhave",
+    "meaning": "in battle"
+   }
+  ],
+  "summary": "Arjuna sees signs that he takes to be unfavorable and cannot imagine a good outcome from killing his relatives. His distress now becomes an argument against fighting.",
+  "tatparyam": "“కేశవా, నాకు అపశకునాలు కనిపిస్తున్నాయి” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు. యుద్ధంలో తనవాళ్లను చంపడం వల్ల ఏ మేలూ జరగదని అతనికి అనిపిస్తోంది.",
+  "note": "Keśava is traditionally explained as “one with beautiful hair”; it is also connected with Kṛṣṇa’s defeat of the demon Keśi. Arjuna does not specify which unfavorable omens he sees."
+ },
+ {
+  "id": "bg1-32",
+  "num": 32,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "న కాంక్షే విజయం కృష్ణ న చ రాజ్యం సుఖాని చ",
+    "iast": "na kāṅkṣe vijayaṁ kṛṣṇa na ca rājyaṁ sukhāni ca",
+    "meaning": "I do not desire victory, Kṛṣṇa, or a kingdom or pleasures."
+   },
+   {
+    "te": "కిం నో రాజ్యేన గోవింద కిం భోగైర్జీవితేన వా",
+    "iast": "kiṁ no rājyena govinda kiṁ bhogairjīvitena vā",
+    "meaning": "What use is a kingdom to us, Govinda (Kṛṣṇa), or enjoyments, or even life?"
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "కాంక్షే",
+    "iast": "kāṅkṣe",
+    "meaning": "I desire"
+   },
+   {
+    "te": "విజయమ్",
+    "iast": "vijayam",
+    "meaning": "victory in battle"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "రాజ్యమ్",
+    "iast": "rājyam",
+    "meaning": "a kingdom"
+   },
+   {
+    "te": "సుఖాని",
+    "iast": "sukhāni",
+    "meaning": "pleasures; comforts"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what use"
+   },
+   {
+    "te": "నః",
+    "iast": "naḥ",
+    "meaning": "to us"
+   },
+   {
+    "te": "రాజ్యేన",
+    "iast": "rājyena",
+    "meaning": "with a kingdom"
+   },
+   {
+    "te": "గోవింద",
+    "iast": "govinda",
+    "meaning": "O Govinda"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what use"
+   },
+   {
+    "te": "భోగైః",
+    "iast": "bhogaiḥ",
+    "meaning": "with enjoyments"
+   },
+   {
+    "te": "జీవితేన",
+    "iast": "jīvitena",
+    "meaning": "with life itself"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or else"
+   }
+  ],
+  "summary": "Arjuna says he no longer wants the victory, kingdom, or pleasures that the war might bring. He questions their value, preparing to explain that they matter only when shared with loved ones.",
+  "tatparyam": "“కృష్ణా, నాకు గెలుపూ వద్దు, రాజ్యమూ వద్దు, సుఖాలూ వద్దు” అని అర్జునుడు అంటున్నాడు. “గోవిందా, మనకు రాజ్యమెందుకు, భోగాలెందుకు, అసలు ఈ జీవితమే ఎందుకు?” అని శ్రీకృష్ణుడిని అడుగుతున్నాడు.",
+  "note": "Govinda is a name of Kṛṣṇa traditionally understood as “protector of cows,” recalling his life among the cowherds of Vraja. Arjuna addresses the same Kṛṣṇa first by his familiar name and then as Govinda."
+ },
+ {
+  "id": "bg1-33",
+  "num": 33,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యేషామర్థే కాంక్షితం నో రాజ్యం భోగాః సుఖాని చ",
+    "iast": "yeṣāmarthe kāṅkṣitaṁ no rājyaṁ bhogāḥ sukhāni ca",
+    "meaning": "Those for whose sake we have desired a kingdom, enjoyments, and pleasures…"
+   },
+   {
+    "te": "త ఇమేఽవస్థితా యుద్ధే ప్రాణాంస్త్యక్త్వా ధనాని చ",
+    "iast": "ta ime'vasthitā yuddhe prāṇāṁstyaktvā dhanāni ca",
+    "meaning": "…are standing here in battle, ready to give up their lives and wealth."
+   }
+  ],
+  "words": [
+   {
+    "te": "యేషామ్",
+    "iast": "yeṣām",
+    "meaning": "of those whom"
+   },
+   {
+    "te": "అర్థే",
+    "iast": "arthe",
+    "meaning": "for the sake"
+   },
+   {
+    "te": "కాంక్షితమ్",
+    "iast": "kāṅkṣitam",
+    "meaning": "desired; wished for"
+   },
+   {
+    "te": "నః",
+    "iast": "naḥ",
+    "meaning": "by us"
+   },
+   {
+    "te": "రాజ్యమ్",
+    "iast": "rājyam",
+    "meaning": "a kingdom"
+   },
+   {
+    "te": "భోగాః",
+    "iast": "bhogāḥ",
+    "meaning": "enjoyments; possessions"
+   },
+   {
+    "te": "సుఖాని",
+    "iast": "sukhāni",
+    "meaning": "pleasures; comforts"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "those very people"
+   },
+   {
+    "te": "ఇమే",
+    "iast": "ime",
+    "meaning": "these here"
+   },
+   {
+    "te": "అవస్థితాః",
+    "iast": "avasthitāḥ",
+    "meaning": "stand arrayed"
+   },
+   {
+    "te": "యుద్ధే",
+    "iast": "yuddhe",
+    "meaning": "in battle"
+   },
+   {
+    "te": "ప్రాణాన్",
+    "iast": "prāṇān",
+    "meaning": "their lives"
+   },
+   {
+    "te": "త్యక్త్వా",
+    "iast": "tyaktvā",
+    "meaning": "having given up"
+   },
+   {
+    "te": "ధనాని",
+    "iast": "dhanāni",
+    "meaning": "wealth; possessions"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   }
+  ],
+  "summary": "The people with whom Arjuna hoped to share prosperity are now on the battlefield, risking everything. He sees that the war could destroy the very relationships that gave those hopes meaning.",
+  "tatparyam": "ఎవరి కోసం రాజ్యమూ సుఖాలూ కోరుకున్నామో, వాళ్లే ఇప్పుడు యుద్ధంలో నిలబడి ఉన్నారని అర్జునుడు అంటున్నాడు. ప్రాణాలనూ సంపదనూ వదులుకోవడానికి సిద్ధపడిన ఆ బంధువులను చూస్తే, గెలుపులో ఆనందం ఏముంటుందని అతనికి అనిపిస్తోంది.",
+  "note": "Tyaktvā literally means “having given up”; here the relatives have put their lives and wealth at stake by joining the battle. The next verse names the family relationships Arjuna has in mind."
+ },
+ {
+  "id": "bg1-34",
+  "num": 34,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆచార్యాః పితరః పుత్రాస్తథైవ చ పితామహాః",
+    "iast": "ācāryāḥ pitaraḥ putrāstathaiva ca pitāmahāḥ",
+    "meaning": "Among them are teachers, fatherly elders, sons, and grandfathers…"
+   },
+   {
+    "te": "మాతులాః శ్వశురాః పౌత్రాః శ్యాలాః సంబంధినస్తథా",
+    "iast": "mātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinastathā",
+    "meaning": "…as well as maternal uncles, fathers-in-law, grandsons, brothers-in-law, and relatives by marriage."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆచార్యాః",
+    "iast": "ācāryāḥ",
+    "meaning": "teachers; spiritual guides"
+   },
+   {
+    "te": "పితరః",
+    "iast": "pitaraḥ",
+    "meaning": "fathers; paternal elders"
+   },
+   {
+    "te": "పుత్రాః",
+    "iast": "putrāḥ",
+    "meaning": "sons; children"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; as well"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; also"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "పితామహాః",
+    "iast": "pitāmahāḥ",
+    "meaning": "grandfathers; family elders"
+   },
+   {
+    "te": "మాతులాః",
+    "iast": "mātulāḥ",
+    "meaning": "maternal uncles"
+   },
+   {
+    "te": "శ్వశురాః",
+    "iast": "śvaśurāḥ",
+    "meaning": "fathers-in-law"
+   },
+   {
+    "te": "పౌత్రాః",
+    "iast": "pautrāḥ",
+    "meaning": "grandsons; grandchildren"
+   },
+   {
+    "te": "శ్యాలాః",
+    "iast": "śyālāḥ",
+    "meaning": "brothers-in-law; wives’ brothers"
+   },
+   {
+    "te": "సంబంధినః",
+    "iast": "sambandhinaḥ",
+    "meaning": "relatives by marriage"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; as well"
+   }
+  ],
+  "summary": "Arjuna names the teachers and relatives gathered for battle. These relationships make it impossible for him to see the opposing army simply as a collection of enemies.",
+  "tatparyam": "గురువులు, తండ్రుల్లాంటి పెద్దలు, కొడుకులు, తాతలు, మేనమామలు, మామగార్లు, మనవళ్లు, బావమరుదులు అక్కడ ఉన్నారని అర్జునుడు గుర్తుచేస్తున్నాడు. అతనికి వాళ్లు శత్రువులుగా కాకుండా తనకు దగ్గరైన మనుషులుగానే కనిపిస్తున్నారు.",
+  "note": "This list continues the thought of 1.33 and includes elders and relatives across the assembled armies. Śyālāḥ specifically refers to wives’ brothers, while sambandhinaḥ covers other relatives connected by marriage."
+ },
+ {
+  "id": "bg1-35",
+  "num": 35,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఏతాన్న హంతుమిచ్ఛామి ఘ్నతోఽపి మధుసూదన",
+    "iast": "etānna hantumicchāmi ghnato'pi madhusūdana",
+    "meaning": "I do not wish to kill them, even if they kill me, O Madhusūdana (Kṛṣṇa)…"
+   },
+   {
+    "te": "అపి త్రైలోక్యరాజ్యస్య హేతోః కిం ను మహీకృతే",
+    "iast": "api trailokyarājyasya hetoḥ kiṁ nu mahīkṛte",
+    "meaning": "…even for sovereignty over the three worlds, much less for this earth."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏతాన్",
+    "iast": "etān",
+    "meaning": "these people"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "హంతుమ్",
+    "iast": "hantum",
+    "meaning": "to kill"
+   },
+   {
+    "te": "ఇచ్ఛామి",
+    "iast": "icchāmi",
+    "meaning": "I wish"
+   },
+   {
+    "te": "ఘ్నతః",
+    "iast": "ghnataḥ",
+    "meaning": "even as they kill"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even; although"
+   },
+   {
+    "te": "మధు సూదన",
+    "iast": "madhu-sūdana",
+    "meaning": "O slayer of Madhu"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even; also"
+   },
+   {
+    "te": "త్రైలోక్య రాజ్యస్య",
+    "iast": "trailokya-rājyasya",
+    "meaning": "of sovereignty over three worlds"
+   },
+   {
+    "te": "హేతోః",
+    "iast": "hetoḥ",
+    "meaning": "for the sake"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "how much less"
+   },
+   {
+    "te": "ను",
+    "iast": "nu",
+    "meaning": "indeed; then"
+   },
+   {
+    "te": "మహీ కృతే",
+    "iast": "mahī-kṛte",
+    "meaning": "for the sake of earth"
+   }
+  ],
+  "summary": "Arjuna refuses to kill his relatives even if they attack him. He says that not even sovereignty over the three worlds could justify it, much less a kingdom on earth.",
+  "tatparyam": "“మధుసూదనా, వాళ్లు నన్ను చంపినా సరే, నేను మాత్రం వాళ్లను చంపాలనుకోవడం లేదు” అని అర్జునుడు అంటున్నాడు. “మూడు లోకాల రాజ్యం కోసం కూడా వారిని చంపను; ఇక ఈ భూమిపై రాజ్యం కోసం ఎలా చంపుతాను?” అని శ్రీకృష్ణుడిని అడుగుతున్నాడు.",
+  "note": "Madhusūdana means “slayer of Madhu,” a demon slain by Viṣṇu, with whom Kṛṣṇa is identified. The three worlds traditionally refer to heaven, earth, and the lower world."
+ },
+ {
+  "id": "bg1-36",
+  "num": 36,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "నిహత్య ధార్తరాష్ట్రాన్నః కా ప్రీతిః స్యాజ్జనార్దన",
+    "iast": "nihatya dhārtarāṣṭrānnaḥ kā prītiḥ syājjanārdana",
+    "meaning": "What joy could be ours after killing Dhṛtarāṣṭra’s sons, O Janārdana (Kṛṣṇa)?"
+   },
+   {
+    "te": "పాపమేవాశ్రయేదస్మాన్హత్వైతానాతతాయినః",
+    "iast": "pāpamevāśrayedasmānhatvaitānātatāyinaḥ",
+    "meaning": "Only sin would come upon us if we killed these aggressors."
+   }
+  ],
+  "words": [
+   {
+    "te": "నిహత్య",
+    "iast": "nihatya",
+    "meaning": "having killed"
+   },
+   {
+    "te": "ధార్తరాష్ట్రాన్",
+    "iast": "dhārtarāṣṭrān",
+    "meaning": "the sons of Dhṛtarāṣṭra"
+   },
+   {
+    "te": "నః",
+    "iast": "naḥ",
+    "meaning": "to us"
+   },
+   {
+    "te": "కా",
+    "iast": "kā",
+    "meaning": "what kind of"
+   },
+   {
+    "te": "ప్రీతిః",
+    "iast": "prītiḥ",
+    "meaning": "joy; satisfaction"
+   },
+   {
+    "te": "స్యాత్",
+    "iast": "syāt",
+    "meaning": "might there be"
+   },
+   {
+    "te": "జనార్దన",
+    "iast": "janārdana",
+    "meaning": "O Janārdana"
+   },
+   {
+    "te": "పాపమ్",
+    "iast": "pāpam",
+    "meaning": "sin; wrongdoing"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "only; indeed"
+   },
+   {
+    "te": "ఆశ్రయేత్",
+    "iast": "āśrayet",
+    "meaning": "would come upon"
+   },
+   {
+    "te": "అస్మాన్",
+    "iast": "asmān",
+    "meaning": "us; ourselves"
+   },
+   {
+    "te": "హత్వా",
+    "iast": "hatvā",
+    "meaning": "having killed"
+   },
+   {
+    "te": "ఏతాన్",
+    "iast": "etān",
+    "meaning": "these people"
+   },
+   {
+    "te": "ఆతతాయినః",
+    "iast": "ātatāyinaḥ",
+    "meaning": "violent aggressors"
+   }
+  ],
+  "summary": "Arjuna asks what happiness killing Dhṛtarāṣṭra’s sons could bring. Even while calling them aggressors, he fears that killing his relatives would burden the Pāṇḍavas with sin.",
+  "tatparyam": "“జనార్దనా, ధృతరాష్ట్రుడి కుమారులను చంపితే మనకు ఏ ఆనందం కలుగుతుంది?” అని అర్జునుడు శ్రీకృష్ణుడిని అడుగుతున్నాడు. వాళ్లు దాడికి తెగబడినవాళ్లే అయినా, వారిని చంపితే తమకు పాపమే చుట్టుకుంటుందని అతను భావిస్తున్నాడు.",
+  "note": "Janārdana is traditionally explained as “one whom people approach for help” or “destroyer of the wicked.” An ātatāyin is a grave aggressor, traditionally including an arsonist, poisoner, armed attacker, or someone who seizes another’s wealth, land, or wife. Arjuna acknowledges their aggression but still fears the sin of killing his kin."
+ },
+ {
+  "id": "bg1-37",
+  "num": 37,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తస్మాన్నార్హా వయం హంతుం ధార్తరాష్ట్రాన్స్వబాంధవాన్",
+    "iast": "tasmānnārhā vayaṁ hantuṁ dhārtarāṣṭrānsvabāndhavān",
+    "meaning": "Therefore we should not kill Dhṛtarāṣṭra’s sons, our own relatives."
+   },
+   {
+    "te": "స్వజనం హి కథం హత్వా సుఖినః స్యామ మాధవ",
+    "iast": "svajanaṁ hi kathaṁ hatvā sukhinaḥ syāma mādhava",
+    "meaning": "For how could we be happy after killing our own people, O Mādhava (Kṛṣṇa)?"
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore; for that reason"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "అర్హాః",
+    "iast": "arhāḥ",
+    "meaning": "fit; worthy"
+   },
+   {
+    "te": "వయమ్",
+    "iast": "vayam",
+    "meaning": "we; all of us"
+   },
+   {
+    "te": "హంతుమ్",
+    "iast": "hantum",
+    "meaning": "to kill"
+   },
+   {
+    "te": "ధార్తరాష్ట్రాన్",
+    "iast": "dhārtarāṣṭrān",
+    "meaning": "the sons of Dhṛtarāṣṭra"
+   },
+   {
+    "te": "స్వ బాంధవాన్",
+    "iast": "sva-bāndhavān",
+    "meaning": "our own relatives"
+   },
+   {
+    "te": "స్వ జనమ్",
+    "iast": "sva-janam",
+    "meaning": "our own people"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "కథమ్",
+    "iast": "katham",
+    "meaning": "how; in what way"
+   },
+   {
+    "te": "హత్వా",
+    "iast": "hatvā",
+    "meaning": "having killed"
+   },
+   {
+    "te": "సుఖినః",
+    "iast": "sukhinaḥ",
+    "meaning": "happy; at peace"
+   },
+   {
+    "te": "స్యామ",
+    "iast": "syāma",
+    "meaning": "could we be"
+   },
+   {
+    "te": "మాధవ",
+    "iast": "mādhava",
+    "meaning": "O Mādhava"
+   }
+  ],
+  "summary": "Arjuna concludes that they should not kill their own relatives, Dhṛtarāṣṭra’s sons. He cannot reconcile the hope of happiness with the destruction of his family.",
+  "tatparyam": "ధృతరాష్ట్రుడి కుమారులు తమ బంధువులే కాబట్టి, వారిని చంపడం తగదని అర్జునుడు అంటున్నాడు. “మాధవా, మనవాళ్లను చంపుకుని మనం ఎలా సుఖంగా ఉండగలం?” అని శ్రీకృష్ణుడిని అడుగుతున్నాడు.",
+  "note": "Mādhava means “descendant of Madhu,” an ancestor in Kṛṣṇa’s lineage; this Madhu is distinct from the demon named in Madhusūdana."
+ },
+ {
+  "id": "bg1-38",
+  "num": 38,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యద్యప్యేతే న పశ్యంతి లోభోపహతచేతసః",
+    "iast": "yadyapyete na paśyanti lobhopahatacetasaḥ",
+    "meaning": "Although these men, their minds clouded by greed, do not see…"
+   },
+   {
+    "te": "కులక్షయకృతం దోషం మిత్రద్రోహే చ పాతకమ్",
+    "iast": "kulakṣayakṛtaṁ doṣaṁ mitradrohe ca pātakam",
+    "meaning": "…the harm caused by destroying a family, or the sin in betraying friends…"
+   }
+  ],
+  "words": [
+   {
+    "te": "యది",
+    "iast": "yadi",
+    "meaning": "even if"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even; although"
+   },
+   {
+    "te": "ఏతే",
+    "iast": "ete",
+    "meaning": "these men"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "do not"
+   },
+   {
+    "te": "పశ్యంతి",
+    "iast": "paśyanti",
+    "meaning": "they see"
+   },
+   {
+    "te": "లోభ ఉపహత చేతసః",
+    "iast": "lobha-upahata-cetasaḥ",
+    "meaning": "whose minds are overcome by greed"
+   },
+   {
+    "te": "కుల క్షయ కృతమ్",
+    "iast": "kula-kṣaya-kṛtam",
+    "meaning": "caused by the destruction of a family"
+   },
+   {
+    "te": "దోషమ్",
+    "iast": "doṣam",
+    "meaning": "harm; wrongdoing"
+   },
+   {
+    "te": "మిత్ర ద్రోహే",
+    "iast": "mitra-drohe",
+    "meaning": "in betraying friends"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "పాతకమ్",
+    "iast": "pātakam",
+    "meaning": "sin; a grave wrong"
+   }
+  ],
+  "summary": "Arjuna says that greed has blinded the men on the other side to the harm of destroying their family and betraying friends. His thought continues into the next verse, where he asks why those who see the danger should join them.",
+  "tatparyam": "లోభం వల్ల అవతలి వాళ్లకు కుటుంబాలను నాశనం చేయడంలోని తప్పు కనిపించడం లేదని అర్జునుడు అంటున్నాడు. స్నేహితులకు ద్రోహం చేయడం పాపమనే సంగతి కూడా వాళ్లు గుర్తించడం లేదని చెబుతున్నాడు.",
+  "note": "Verses 1.38 and 1.39 form one connected argument. Arjuna distinguishes the others’ blindness to the consequences from his own awareness of them."
+ },
+ {
+  "id": "bg1-39",
+  "num": 39,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కథం న జ్ఞేయమస్మాభిః పాపాదస్మాన్నివర్తితుమ్",
+    "iast": "kathaṁ na jñeyamasmābhiḥ pāpādasmānnivartitum",
+    "meaning": "…why should we not know enough to turn away from this sin…"
+   },
+   {
+    "te": "కులక్షయకృతం దోషం ప్రపశ్యద్భిర్జనార్దన",
+    "iast": "kulakṣayakṛtaṁ doṣaṁ prapaśyadbhirjanārdana",
+    "meaning": "…when we clearly see the harm caused by destroying a family, O Janārdana (Kṛṣṇa)?"
+   }
+  ],
+  "words": [
+   {
+    "te": "కథమ్",
+    "iast": "katham",
+    "meaning": "how; why"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "జ్ఞేయమ్",
+    "iast": "jñeyam",
+    "meaning": "should be understood"
+   },
+   {
+    "te": "అస్మాభిః",
+    "iast": "asmābhiḥ",
+    "meaning": "by us"
+   },
+   {
+    "te": "పాపాత్",
+    "iast": "pāpāt",
+    "meaning": "from sin"
+   },
+   {
+    "te": "అస్మాత్",
+    "iast": "asmāt",
+    "meaning": "from this"
+   },
+   {
+    "te": "నివర్తితుమ్",
+    "iast": "nivartitum",
+    "meaning": "to turn away"
+   },
+   {
+    "te": "కుల క్షయ కృతమ్",
+    "iast": "kula-kṣaya-kṛtam",
+    "meaning": "caused by the destruction of a family"
+   },
+   {
+    "te": "దోషమ్",
+    "iast": "doṣam",
+    "meaning": "harm; wrongdoing"
+   },
+   {
+    "te": "ప్రపశ్యద్భిః",
+    "iast": "prapaśyadbhiḥ",
+    "meaning": "by those who clearly see"
+   },
+   {
+    "te": "జనార్దన",
+    "iast": "janārdana",
+    "meaning": "O Janārdana (Kṛṣṇa)"
+   }
+  ],
+  "summary": "Arjuna completes his question: if they understand the harm, why should they not refuse to take part? He sees awareness of the consequences as a reason to withdraw from the battle.",
+  "tatparyam": "కుటుంబాలు నాశనమైతే కలిగే అనర్థం మనకు స్పష్టంగా కనిపిస్తోంది కదా అని అర్జునుడు శ్రీకృష్ణుడిని అడుగుతున్నాడు. అది తెలిసిన మనం ఈ పాపం నుంచి తప్పుకోవాలి కదా అనేది అతని వాదన.",
+  "note": "In pāpādasmānnivartitum, sandhi joins pāpāt, asmāt and nivartitum. Here asmāt means “from this,” referring to the sin, rather than “us.”"
+ },
+ {
+  "id": "bg1-40",
+  "num": 40,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కులక్షయే ప్రణశ్యంతి కులధర్మాః సనాతనాః",
+    "iast": "kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ",
+    "meaning": "When a family is destroyed, its age-old duties and traditions perish."
+   },
+   {
+    "te": "ధర్మే నష్టే కులం కృత్స్నమధర్మోఽభిభవత్యుత",
+    "iast": "dharme naṣṭe kulaṁ kṛtsnamadharmo'bhibhavatyuta",
+    "meaning": "When those duties are lost, unrighteousness indeed overwhelms the whole family."
+   }
+  ],
+  "words": [
+   {
+    "te": "కుల క్షయే",
+    "iast": "kula-kṣaye",
+    "meaning": "when a family is destroyed"
+   },
+   {
+    "te": "ప్రణశ్యంతి",
+    "iast": "praṇaśyanti",
+    "meaning": "they perish"
+   },
+   {
+    "te": "కుల ధర్మాః",
+    "iast": "kula-dharmāḥ",
+    "meaning": "family duties and traditions"
+   },
+   {
+    "te": "సనాతనాః",
+    "iast": "sanātanāḥ",
+    "meaning": "age-old; handed down through generations"
+   },
+   {
+    "te": "ధర్మే",
+    "iast": "dharme",
+    "meaning": "when righteous duty"
+   },
+   {
+    "te": "నష్టే",
+    "iast": "naṣṭe",
+    "meaning": "has been lost"
+   },
+   {
+    "te": "కులమ్",
+    "iast": "kulam",
+    "meaning": "the family"
+   },
+   {
+    "te": "కృత్స్నమ్",
+    "iast": "kṛtsnam",
+    "meaning": "the whole; entire"
+   },
+   {
+    "te": "అధర్మః",
+    "iast": "adharmaḥ",
+    "meaning": "unrighteousness; conduct against duty"
+   },
+   {
+    "te": "అభిభవతి",
+    "iast": "abhibhavati",
+    "meaning": "overwhelms; gains the upper hand"
+   },
+   {
+    "te": "ఉత",
+    "iast": "uta",
+    "meaning": "indeed; also"
+   }
+  ],
+  "summary": "Arjuna fears that destroying a family will also destroy the duties and traditions passed down within it. He argues that their loss will allow wrongdoing to spread through the surviving family.",
+  "tatparyam": "కుటుంబం నాశనమైతే తరతరాలుగా వస్తున్న ఆచారాలు, బాధ్యతలు, అంటే కులధర్మాలు కూడా నశిస్తాయని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు. అవి నశిస్తే కుటుంబమంతటినీ అధర్మం కమ్మేస్తుందని దుఃఖంతో వాదిస్తున్నాడు.",
+  "note": "Kula-dharma refers here to duties and observances handed down within a family or lineage. Verses 1.40–1.44 present Arjuna’s arguments in grief, which Kṛṣṇa begins answering in Chapter 2."
+ },
+ {
+  "id": "bg1-41",
+  "num": 41,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అధర్మాభిభవాత్కృష్ణ ప్రదుష్యంతి కులస్త్రియః",
+    "iast": "adharmābhibhavātkṛṣṇa praduṣyanti kulastriyaḥ",
+    "meaning": "When unrighteousness prevails, O Kṛṣṇa, the women of the family become corrupted."
+   },
+   {
+    "te": "స్త్రీషు దుష్టాసు వార్ష్ణేయ జాయతే వర్ణసంకరః",
+    "iast": "strīṣu duṣṭāsu vārṣṇeya jāyate varṇasaṅkaraḥ",
+    "meaning": "When the women are corrupted, O Vārṣṇeya (Kṛṣṇa), intermixture of the hereditary social classes arises."
+   }
+  ],
+  "words": [
+   {
+    "te": "అధర్మ అభిభవాత్",
+    "iast": "adharma-abhibhavāt",
+    "meaning": "because unrighteousness prevails"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "ప్రదుష్యంతి",
+    "iast": "praduṣyanti",
+    "meaning": "they become corrupted"
+   },
+   {
+    "te": "కుల స్త్రియః",
+    "iast": "kula-striyaḥ",
+    "meaning": "women of the family"
+   },
+   {
+    "te": "స్త్రీషు",
+    "iast": "strīṣu",
+    "meaning": "when the women"
+   },
+   {
+    "te": "దుష్టాసు",
+    "iast": "duṣṭāsu",
+    "meaning": "have become corrupted"
+   },
+   {
+    "te": "వార్ష్ణేయ",
+    "iast": "vārṣṇeya",
+    "meaning": "O descendant of Vṛṣṇi (Kṛṣṇa)"
+   },
+   {
+    "te": "జాయతే",
+    "iast": "jāyate",
+    "meaning": "arises; comes into being"
+   },
+   {
+    "te": "వర్ణ సంకరః",
+    "iast": "varṇa-saṅkaraḥ",
+    "meaning": "intermixture of the social classes"
+   }
+  ],
+  "summary": "Arjuna extends his fear of family ruin to women’s conduct and the mixing of social classes. These concerns reflect the inherited social order on which he bases his argument against fighting.",
+  "tatparyam": "అధర్మం పెరిగితే కుటుంబంలోని స్త్రీల నడవడి చెడిపోతుందని అర్జునుడు దుఃఖంతో శ్రీకృష్ణుడికి చెబుతున్నాడు. దాని వల్ల వర్ణాల కలయిక, అంటే వర్ణసంకరం ఏర్పడుతుందని అతను వాదిస్తున్నాడు.",
+  "note": "Varṇa-saṅkara traditionally means the intermixture of the hereditary social classes. Vārṣṇeya means “descendant of Vṛṣṇi,” a name for Kṛṣṇa."
+ },
+ {
+  "id": "bg1-42",
+  "num": 42,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సంకరో నరకాయైవ కులఘ్నానాం కులస్య చ",
+    "iast": "saṅkaro narakāyaiva kulaghnānāṁ kulasya ca",
+    "meaning": "Such intermixture leads to hell for those who destroy the family and for the family itself."
+   },
+   {
+    "te": "పతంతి పితరో హ్యేషాం లుప్తపిండోదకక్రియాః",
+    "iast": "patanti pitaro hyeṣāṁ luptapiṇḍodakakriyāḥ",
+    "meaning": "For their ancestors fall, deprived of the rites of food and water offerings."
+   }
+  ],
+  "words": [
+   {
+    "te": "సంకరః",
+    "iast": "saṅkaraḥ",
+    "meaning": "intermixture of the social classes"
+   },
+   {
+    "te": "నరకాయ",
+    "iast": "narakāya",
+    "meaning": "leads to hell"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; certainly"
+   },
+   {
+    "te": "కుల ఘ్నానామ్",
+    "iast": "kula-ghnānām",
+    "meaning": "for those who destroy the family"
+   },
+   {
+    "te": "కులస్య",
+    "iast": "kulasya",
+    "meaning": "for the family"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "పతంతి",
+    "iast": "patanti",
+    "meaning": "they fall"
+   },
+   {
+    "te": "పితరః",
+    "iast": "pitaraḥ",
+    "meaning": "the departed ancestors"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "ఏషామ్",
+    "iast": "eṣām",
+    "meaning": "of these people"
+   },
+   {
+    "te": "లుప్త పిండ ఉదక క్రియాః",
+    "iast": "lupta-piṇḍa-udaka-kriyāḥ",
+    "meaning": "deprived of food and water offering rites"
+   }
+  ],
+  "summary": "Arjuna believes the harm would reach both the living family and its departed ancestors. He fears that the ancestral offerings would cease, causing the ancestors themselves to fall from their blessed state.",
+  "tatparyam": "వర్ణసంకరం వల్ల కుటుంబాన్ని నాశనం చేసినవారికీ, వారి కుటుంబానికీ నరకం తప్పదని అర్జునుడు దుఃఖంతో శ్రీకృష్ణుడికి చెబుతున్నాడు. పిండప్రదానం, జలతర్పణం వంటి క్రియలు నిలిచిపోతే వారి పూర్వీకులు కూడా అధోగతి పాలవుతారని అంటున్నాడు.",
+  "note": "Piṇḍa is a ball of food, commonly rice, and udaka is water offered to departed ancestors. Arjuna fears that destroying the family would interrupt these ancestral rites."
+ },
+ {
+  "id": "bg1-43",
+  "num": 43,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దోషైరేతైః కులఘ్నానాం వర్ణసంకరకారకైః",
+    "iast": "doṣairetaiḥ kulaghnānāṁ varṇasaṅkarakārakaiḥ",
+    "meaning": "Through these wrongs of those who destroy families, which cause intermixture of the social classes…"
+   },
+   {
+    "te": "ఉత్సాద్యంతే జాతిధర్మాః కులధర్మాశ్చ శాశ్వతాః",
+    "iast": "utsādyante jātidharmāḥ kuladharmāśca śāśvatāḥ",
+    "meaning": "…the enduring duties of hereditary communities and families are swept away."
+   }
+  ],
+  "words": [
+   {
+    "te": "దోషైః",
+    "iast": "doṣaiḥ",
+    "meaning": "through wrongs; through harmful acts"
+   },
+   {
+    "te": "ఏతైః",
+    "iast": "etaiḥ",
+    "meaning": "through these"
+   },
+   {
+    "te": "కుల ఘ్నానామ్",
+    "iast": "kula-ghnānām",
+    "meaning": "of those who destroy families"
+   },
+   {
+    "te": "వర్ణ సంకర కారకైః",
+    "iast": "varṇa-saṅkara-kārakaiḥ",
+    "meaning": "causing intermixture of the social classes"
+   },
+   {
+    "te": "ఉత్సాద్యంతే",
+    "iast": "utsādyante",
+    "meaning": "are destroyed; are swept away"
+   },
+   {
+    "te": "జాతి ధర్మాః",
+    "iast": "jāti-dharmāḥ",
+    "meaning": "duties of hereditary communities"
+   },
+   {
+    "te": "కుల ధర్మాః",
+    "iast": "kula-dharmāḥ",
+    "meaning": "family duties and traditions"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "శాశ్వతాః",
+    "iast": "śāśvatāḥ",
+    "meaning": "enduring; long established"
+   }
+  ],
+  "summary": "Arjuna brings his social concerns together: family destruction, he says, would undo the duties of both families and hereditary communities. He presents the war as a threat to the continuity of an entire way of life.",
+  "tatparyam": "కుటుంబాలను నాశనం చేసేవారి ఈ తప్పులు వర్ణసంకరానికి దారితీస్తాయని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు. వాటివల్ల తరతరాలుగా వస్తున్న జాతిధర్మాలు, కులధర్మాలు, అంటే ఆయా సామాజిక వర్గాల, కుటుంబాల ఆచారాలు, బాధ్యతలు నశిస్తాయని దుఃఖంతో వాదిస్తున్నాడు.",
+  "note": "Jāti-dharma concerns the duties of a hereditary community, while kula-dharma concerns a family or lineage."
+ },
+ {
+  "id": "bg1-44",
+  "num": 44,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఉత్సన్నకులధర్మాణాం మనుష్యాణాం జనార్దన",
+    "iast": "utsannakuladharmāṇāṁ manuṣyāṇāṁ janārdana",
+    "meaning": "For people whose family duties have been destroyed, O Janārdana (Kṛṣṇa)…"
+   },
+   {
+    "te": "నరకేఽనియతం వాసో భవతీత్యనుశుశ్రుమ",
+    "iast": "narake'niyataṁ vāso bhavatītyanuśuśruma",
+    "meaning": "…there is a stay in hell of indefinite duration, so we have heard."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఉత్సన్న కుల ధర్మాణామ్",
+    "iast": "utsanna-kula-dharmāṇām",
+    "meaning": "whose family duties have been destroyed"
+   },
+   {
+    "te": "మనుష్యాణామ్",
+    "iast": "manuṣyāṇām",
+    "meaning": "of such people"
+   },
+   {
+    "te": "జనార్దన",
+    "iast": "janārdana",
+    "meaning": "O Janārdana (Kṛṣṇa)"
+   },
+   {
+    "te": "నరకే",
+    "iast": "narake",
+    "meaning": "in hell"
+   },
+   {
+    "te": "అనియతమ్",
+    "iast": "aniyatam",
+    "meaning": "of indefinite duration"
+   },
+   {
+    "te": "వాసః",
+    "iast": "vāsaḥ",
+    "meaning": "a stay; dwelling"
+   },
+   {
+    "te": "భవతి",
+    "iast": "bhavati",
+    "meaning": "comes to be"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; that"
+   },
+   {
+    "te": "అనుశుశ్రుమ",
+    "iast": "anuśuśruma",
+    "meaning": "we have heard from tradition"
+   }
+  ],
+  "summary": "Arjuna appeals to what he has heard from tradition about the fate of people whose family duties are lost. The prospect of an indefinite stay in hell adds to his fear of taking part in the war.",
+  "tatparyam": "కులధర్మాలు నశించినవారు నరకంలో ఉంటారని పెద్దల నుంచి విన్నట్లు అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు. ఆ నరకవాసం ఎంతకాలం కొనసాగుతుందో చెప్పలేమని చెబుతున్నాడు. తమకూ అలాంటి గతి పట్టవచ్చనే భయంతో అతను దుఃఖిస్తున్నాడు.",
+  "note": "This text reads aniyatam, “of indefinite duration”; another reading, niyatam, means “certain” or “fixed.” Arjuna’s “we have heard” appeals to received tradition."
+ },
+ {
+  "id": "bg1-45",
+  "num": 45,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అహో బత మహత్పాపం కర్తుం వ్యవసితా వయమ్",
+    "iast": "aho bata mahatpāpaṁ kartuṁ vyavasitā vayam",
+    "meaning": "Alas, we have resolved to commit a terrible sin…"
+   },
+   {
+    "te": "యద్రాజ్యసుఖలోభేన హంతుం స్వజనముద్యతాః",
+    "iast": "yadrājyasukhalobhena hantuṁ svajanamudyatāḥ",
+    "meaning": "…since, driven by greed for the pleasures of kingship, we are ready to kill our own people."
+   }
+  ],
+  "words": [
+   {
+    "te": "అహో",
+    "iast": "aho",
+    "meaning": "alas; an exclamation of distress"
+   },
+   {
+    "te": "బత",
+    "iast": "bata",
+    "meaning": "alas; an expression of regret"
+   },
+   {
+    "te": "మహత్",
+    "iast": "mahat",
+    "meaning": "great; terrible"
+   },
+   {
+    "te": "పాపమ్",
+    "iast": "pāpam",
+    "meaning": "sin; wrongdoing"
+   },
+   {
+    "te": "కర్తుమ్",
+    "iast": "kartum",
+    "meaning": "to commit; to do"
+   },
+   {
+    "te": "వ్యవసితాః",
+    "iast": "vyavasitāḥ",
+    "meaning": "have resolved; have decided"
+   },
+   {
+    "te": "వయమ్",
+    "iast": "vayam",
+    "meaning": "we; all of us"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "since; in that"
+   },
+   {
+    "te": "రాజ్య సుఖ లోభేన",
+    "iast": "rājya-sukha-lobhena",
+    "meaning": "through greed for the pleasures of kingship"
+   },
+   {
+    "te": "హంతుమ్",
+    "iast": "hantum",
+    "meaning": "to kill"
+   },
+   {
+    "te": "స్వ జనమ్",
+    "iast": "sva-janam",
+    "meaning": "our own people; our kinsfolk"
+   },
+   {
+    "te": "ఉద్యతాః",
+    "iast": "udyatāḥ",
+    "meaning": "ready; prepared to act"
+   }
+  ],
+  "summary": "Arjuna turns his accusation inward, lamenting that they too are prepared to kill their relatives for royal pleasures. His reasoning gives way to an exclamation of distress and self-reproach.",
+  "tatparyam": "రాజ్యసుఖాలపై పేరాశతో తమ సొంతవాళ్లనే చంపడానికి సిద్ధపడ్డామని అర్జునుడు బాధపడుతున్నాడు. “అయ్యో, మనం ఎంత పెద్ద పాపం చేయడానికి సిద్ధపడ్డాం!” అని పశ్చాత్తాపంతో అంటున్నాడు.",
+  "note": "Aho bata combines two exclamations of sorrow and dismay. The word vayam, “we,” shows that Arjuna now includes his own side in his reproach."
+ },
+ {
+  "id": "bg1-46",
+  "num": 46,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యది మామప్రతీకారమశస్త్రం శస్త్రపాణయః",
+    "iast": "yadi māmapratīkāramaśastraṁ śastrapāṇayaḥ",
+    "meaning": "If, while I am unresisting and unarmed, the armed…"
+   },
+   {
+    "te": "ధార్తరాష్ట్రా రణే హన్యుస్తన్మే క్షేమతరం భవేత్",
+    "iast": "dhārtarāṣṭrā raṇe hanyustanme kṣemataraṁ bhavet",
+    "meaning": "…sons of Dhṛtarāṣṭra should kill me in battle, that would be better for me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యది",
+    "iast": "yadi",
+    "meaning": "if; should it happen"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; myself"
+   },
+   {
+    "te": "అప్రతీకారమ్",
+    "iast": "apratīkāram",
+    "meaning": "offering no resistance"
+   },
+   {
+    "te": "అశస్త్రమ్",
+    "iast": "aśastram",
+    "meaning": "unarmed; without weapons"
+   },
+   {
+    "te": "శస్త్ర పాణయః",
+    "iast": "śastra-pāṇayaḥ",
+    "meaning": "those with weapons in their hands"
+   },
+   {
+    "te": "ధార్తరాష్ట్రాః",
+    "iast": "dhārtarāṣṭrāḥ",
+    "meaning": "the sons of Dhṛtarāṣṭra"
+   },
+   {
+    "te": "రణే",
+    "iast": "raṇe",
+    "meaning": "in battle"
+   },
+   {
+    "te": "హన్యుః",
+    "iast": "hanyuḥ",
+    "meaning": "should kill; might slay"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that; such an outcome"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "for me"
+   },
+   {
+    "te": "క్షేమతరమ్",
+    "iast": "kṣemataram",
+    "meaning": "better; more conducive to well-being"
+   },
+   {
+    "te": "భవేత్",
+    "iast": "bhavet",
+    "meaning": "would be"
+   }
+  ],
+  "summary": "Arjuna says he would rather be killed unarmed and without resisting than fight his relatives. This is the final statement of his refusal before he puts down his bow.",
+  "tatparyam": "ఆయుధం పట్టకుండా, ఎదురు తిరగకుండా ఉన్న తనను ధృతరాష్ట్రుడి కుమారులు చంపినా పరవాలేదని అర్జునుడు అంటున్నాడు. బంధువులను చంపడం కంటే తనకు అలా జరగడమే మేలని అతనికి అనిపిస్తోంది.",
+  "note": "Apratīkāra means offering no resistance, while aśastra means being without weapons. Arjuna names both conditions to make the extent of his refusal clear."
+ },
+ {
+  "id": "bg1-47",
+  "num": 47,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "sanjaya",
+    "te": "ఏవముక్త్వార్జునః సంఖ్యే రథోపస్థ ఉపావిశత్",
+    "iast": "evamuktvārjunaḥ saṅkhye rathopastha upāviśat",
+    "meaning": "Having spoken thus on the battlefield, Arjuna sat down on the chariot…"
+   },
+   {
+    "te": "విసృజ్య సశరం చాపం శోకసంవిగ్నమానసః",
+    "iast": "visṛjya saśaraṁ cāpaṁ śokasaṁvignamānasaḥ",
+    "meaning": "…letting go of his bow and arrows, his mind overwhelmed with grief."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "ఉక్త్వా",
+    "iast": "uktvā",
+    "meaning": "having spoken"
+   },
+   {
+    "te": "అర్జునః",
+    "iast": "arjunaḥ",
+    "meaning": "Arjuna; the Pāṇḍava warrior"
+   },
+   {
+    "te": "సంఖ్యే",
+    "iast": "saṅkhye",
+    "meaning": "on the battlefield"
+   },
+   {
+    "te": "రథ ఉపస్థే",
+    "iast": "ratha-upasthe",
+    "meaning": "on the seat of the chariot"
+   },
+   {
+    "te": "ఉపావిశత్",
+    "iast": "upāviśat",
+    "meaning": "sat down"
+   },
+   {
+    "te": "విసృజ్య",
+    "iast": "visṛjya",
+    "meaning": "letting go; casting aside"
+   },
+   {
+    "te": "స శరమ్",
+    "iast": "sa-śaram",
+    "meaning": "together with arrows"
+   },
+   {
+    "te": "చాపమ్",
+    "iast": "cāpam",
+    "meaning": "the bow"
+   },
+   {
+    "te": "శోక సంవిగ్న మానసః",
+    "iast": "śoka-saṁvigna-mānasaḥ",
+    "meaning": "his mind overwhelmed with grief"
+   }
+  ],
+  "summary": "Sañjaya resumes his account as Arjuna lets go of his bow and arrows and sinks down on the chariot. His grief has brought his readiness for battle to a halt, setting the scene for Kṛṣṇa’s response.",
+  "tatparyam": "అర్జునుడు మాటలు ముగించి విల్లు, బాణాలు వదిలేసి రథంలో కూర్చున్నాడని సంజయుడు చెబుతున్నాడు. దుఃఖంతో అతని మనసు కలతపడిపోయింది; ఇప్పుడు అతని సందేహాలకు శ్రీకృష్ణుడు సమాధానం చెప్పే సందర్భం వచ్చింది.",
+  "note": "The chapter closes here with Arjuna’s dejection. Chapter 2 opens with Kṛṣṇa’s reply, introduced by Sañjaya’s brief narration in 2.1; Kṛṣṇa begins speaking in 2.2."
+ }
+]

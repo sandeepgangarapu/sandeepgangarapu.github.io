@@ -1,0 +1,131 @@
+{
+ "chapter": 11,
+ "app_title": "Gītā 11",
+ "title": "Bhagavad Gītā, Chapter 11: learn to chant and understand it",
+ "description": "Learn Chapter 11 of the Bhagavad Gita, Vishvarupa Darshana Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · విశ్వరూపదర్శనయోగః · Learn to chant and understand it",
+ "og_description": "All 55 verses of Chapter 11 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "ఏకాదశోఽధ్యాయః",
+ "title_te": "విశ్వరూపదర్శనయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 11: The Vision of the Cosmic Form",
+ "name_en": "The Vision of the Cosmic Form",
+ "intro": "Arjuna asks to see Kṛṣṇa’s divine form. Given divine sight, he sees the whole universe in one body, blazing like a thousand suns, and the warriors of both armies rushing into its mouths. Terrified, he praises Kṛṣṇa and begs to see his familiar form again. It has 55 verses in six scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Verses 15–50 are in the longer triṣṭubh meter, four quarters of eleven syllables, chanted to a slower, rolling tune; the rest are in the anuṣṭubh meter, two lines of sixteen syllables.",
+  "Know who is speaking. Sañjaya speaks in verses 9–14, 35 and 50; Kṛṣṇa speaks in verses 5–8, 32–34, 47–49 and 52–55; Arjuna speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Most verses here are in the long triṣṭubh meter. Learn them a quarter-line at a time, eleven syllables, and let the audio carry the rhythm.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 11 is the visionary heart of the Gītā. Kṛṣṇa gives Arjuna divine eyes, and Sañjaya describes the sight: countless faces, arms and eyes, the light of a thousand suns rising at once. Arjuna sees gods, sages and the warriors of both armies, and Kṛṣṇa declares himself Time, the destroyer of worlds, who has already slain them. Shaken, Arjuna praises him, asks forgiveness for having treated him as a friend, and is shown the gentle human form again."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde viśvarūpadarśanayogo nāma ekādaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the eleventh chapter, called the Yoga of the Vision of the Cosmic Form, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "request",
+   "from": 1,
+   "to": 8,
+   "te": "అర్జునుడి కోరిక",
+   "en": "Show Me",
+   "gist": "Arjuna asks to see"
+  },
+  {
+   "key": "vision",
+   "from": 9,
+   "to": 14,
+   "te": "విశ్వరూపం",
+   "en": "The Vision",
+   "gist": "A thousand suns"
+  },
+  {
+   "key": "sees",
+   "from": 15,
+   "to": 31,
+   "te": "అర్జునుడి దర్శనం",
+   "en": "What Arjuna Sees",
+   "gist": "Wonder and terror"
+  },
+  {
+   "key": "time",
+   "from": 32,
+   "to": 34,
+   "te": "కాలస్వరూపం",
+   "en": "I Am Time",
+   "gist": "Be the instrument"
+  },
+  {
+   "key": "praise",
+   "from": 35,
+   "to": 46,
+   "te": "అర్జునుడి స్తుతి",
+   "en": "Arjuna’s Praise",
+   "gist": "Forgive me"
+  },
+  {
+   "key": "gentle",
+   "from": 47,
+   "to": 55,
+   "te": "సౌమ్యరూపం",
+   "en": "The Gentle Form",
+   "gist": "Seen through devotion"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Arjuna asks"
+  ],
+  [
+   5,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   9,
+   "Sañjaya narrates"
+  ],
+  [
+   15,
+   "Arjuna sees"
+  ],
+  [
+   32,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   35,
+   "Sañjaya narrates"
+  ],
+  [
+   36,
+   "Arjuna praises"
+  ],
+  [
+   47,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   50,
+   "Sañjaya narrates"
+  ],
+  [
+   51,
+   "Arjuna, calmed"
+  ],
+  [
+   52,
+   "Kṛṣṇa teaches"
+  ]
+ ],
+ "scene": {
+  "glow": [
+   [
+    9,
+    49
+   ]
+  ]
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "chapter": 18,
+ "app_title": "Gītā 18",
+ "title": "Bhagavad Gītā, Chapter 18: learn to chant and understand it",
+ "description": "Learn Chapter 18 of the Bhagavad Gita, Moksha Sannyasa Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · మోక్షసన్న్యాసయోగః · Learn to chant and understand it",
+ "og_description": "All 78 verses of Chapter 18 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "అష్టాదశోఽధ్యాయః",
+ "title_te": "మోక్షసన్న్యాసయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 18: Liberation through Renunciation",
+ "name_en": "Liberation through Renunciation",
+ "intro": "In the longest chapter Kṛṣṇa draws the whole teaching together: true renunciation, the three guṇas in knowledge, action and the doer, duty according to one’s nature, and the final call to take refuge in him. Arjuna’s doubts are gone, and he takes up his bow. It has 78 verses in six scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Sañjaya speaks in verses 74–78; Arjuna speaks in verses 1 and 73; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "It is a long chapter; take it a scene at a time. Verses 20 to 39 compare things by the three guṇas, so learn them in their sets of three.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 18 sums up the Gītā. Kṛṣṇa explains that renunciation means giving up attachment and the fruits of action, not action itself; analyses knowledge, action, the doer, understanding, steadiness and happiness by the three guṇas; and teaches that one reaches perfection by worshipping the Lord through one’s own work. After his final word (18.66) he asks whether Arjuna has understood, and Arjuna replies that his delusion is gone. Sañjaya closes the dialogue: where Kṛṣṇa and Arjuna are, there are fortune, victory, prosperity and justice."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde mokṣasannyāsayogo nāma aṣṭādaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the eighteenth chapter, called the Yoga of Liberation through Renunciation, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "renounce",
+   "from": 1,
+   "to": 12,
+   "te": "త్యాగం, సన్న్యాసం",
+   "en": "Renunciation",
+   "gist": "Give up the fruits"
+  },
+  {
+   "key": "gunas",
+   "from": 13,
+   "to": 40,
+   "te": "కర్మ, గుణాలు",
+   "en": "Action and the Guṇas",
+   "gist": "Five causes; three kinds"
+  },
+  {
+   "key": "duty",
+   "from": 41,
+   "to": 48,
+   "te": "స్వభావ కర్మ",
+   "en": "Duty by Nature",
+   "gist": "Better one’s own path"
+  },
+  {
+   "key": "highest",
+   "from": 49,
+   "to": 62,
+   "te": "పరమ సిద్ధి",
+   "en": "The Highest Goal",
+   "gist": "How it is reached"
+  },
+  {
+   "key": "final",
+   "from": 63,
+   "to": 66,
+   "te": "చివరి ఉపదేశం",
+   "en": "The Final Word",
+   "gist": "Take refuge in me"
+  },
+  {
+   "key": "resolve",
+   "from": 67,
+   "to": 78,
+   "te": "అర్జునుడి నిశ్చయం",
+   "en": "Arjuna Resolves",
+   "gist": "My delusion is gone"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Arjuna asks"
+  ],
+  [
+   2,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   73,
+   "Arjuna answers"
+  ],
+  [
+   74,
+   "Sañjaya narrates"
+  ]
+ ],
+ "scene": {
+  "chariot": [
+   [
+    0,
+    "50%",
+    "down"
+   ],
+   [
+    73,
+    "50%",
+    "raised"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "chapter": 10,
+ "app_title": "Gītā 10",
+ "title": "Bhagavad Gītā, Chapter 10: learn to chant and understand it",
+ "description": "Learn Chapter 10 of the Bhagavad Gita, Vibhuti Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · విభూతియోగః · Learn to chant and understand it",
+ "og_description": "All 42 verses of Chapter 10 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "దశమోఽధ్యాయః",
+ "title_te": "విభూతియోగః",
+ "title_en": "Bhagavad Gītā, Chapter 10: Divine Glories",
+ "name_en": "Divine Glories",
+ "intro": "Kṛṣṇa tells Arjuna that he is the source of everything. Arjuna, moved, asks him to describe his glories, and Kṛṣṇa names the best of every kind: among lights the sun, among rivers the Gaṅgā, among letters the a. It has 42 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verses 12–18; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "From verse 20 on, each line names a few of Kṛṣṇa’s glories. Read the glossary as you go; many of the names are gods, sages and heroes worth knowing.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 10 grows out of the devotion of chapter 9. Kṛṣṇa explains that he is the origin of the gods and sages and of every state of mind, and that he lights the lamp of knowledge in those devoted to him. When Arjuna asks how to think of him, he lists his outstanding manifestations, and ends by saying that all of them are only a spark of his splendour: he holds up the whole universe with a single fraction of himself."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde vibhūtiyogo nāma daśamo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the tenth chapter, called the Yoga of Divine Glories, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "source",
+   "from": 1,
+   "to": 7,
+   "te": "సర్వానికి మూలం",
+   "en": "Source of All",
+   "gist": "Even the gods don’t know"
+  },
+  {
+   "key": "lamp",
+   "from": 8,
+   "to": 11,
+   "te": "జ్ఞాన దీపం",
+   "en": "The Lamp of Knowledge",
+   "gist": "I light it within"
+  },
+  {
+   "key": "request",
+   "from": 12,
+   "to": 18,
+   "te": "అర్జునుడి ప్రార్థన",
+   "en": "Arjuna’s Request",
+   "gist": "Tell me your glories"
+  },
+  {
+   "key": "glories",
+   "from": 19,
+   "to": 30,
+   "te": "విభూతులు",
+   "en": "My Glories",
+   "gist": "Among gods and sages"
+  },
+  {
+   "key": "endless",
+   "from": 31,
+   "to": 42,
+   "te": "అనంత విభూతి",
+   "en": "Without End",
+   "gist": "A spark of my splendour"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   12,
+   "Arjuna praises and asks"
+  ],
+  [
+   19,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

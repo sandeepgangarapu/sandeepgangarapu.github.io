@@ -1,0 +1,67 @@
+{
+ "chapter": 7,
+ "app_title": "Gītā 7",
+ "title": "Bhagavad Gītā, Chapter 7: learn to chant and understand it",
+ "description": "Learn Chapter 7 of the Bhagavad Gita, Jnana Vijnana Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · జ్ఞానవిజ్ఞానయోగః · Learn to chant and understand it",
+ "og_description": "All 30 verses of Chapter 7 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "సప్తమోఽధ్యాయః",
+ "title_te": "జ్ఞానవిజ్ఞానయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 7: Knowledge and Realization",
+ "name_en": "Knowledge and Realization",
+ "intro": "Kṛṣṇa begins to speak about himself: his lower and higher natures, how he runs through everything like a thread through a string of pearls, why most people miss him, and the four kinds of people who turn to him. It has 30 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Kṛṣṇa speaks the whole chapter. The gold label on the first line, <i>śrībhagavānuvāca</i>, means “the Lord said”; chant it as part of that line.",
+  "Verses 8 to 11 are a list of “I am…” sayings. Learn them as a set; each line names one thing and its essence.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 7 opens the middle six chapters, which turn to the nature of the Lord. Kṛṣṇa promises to teach knowledge together with its realization. He describes his eightfold lower nature and his higher nature, which is life itself; says he is the essence of everything, the taste of water and the light of the sun and moon; and explains how the three guṇas of māyā hide him. Of the four kinds of people who worship him, he holds the one who knows him dearest."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde jñānavijñānayogo nāma saptamo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the seventh chapter, called the Yoga of Knowledge and Realization, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "natures",
+   "from": 1,
+   "to": 7,
+   "te": "రెండు ప్రకృతులు",
+   "en": "Two Natures",
+   "gist": "A thread through pearls"
+  },
+  {
+   "key": "essence",
+   "from": 8,
+   "to": 12,
+   "te": "అన్నిటిలో సారం",
+   "en": "The Essence of All",
+   "gist": "Taste in water, light in the sun"
+  },
+  {
+   "key": "devotees",
+   "from": 13,
+   "to": 19,
+   "te": "నాలుగు రకాల భక్తులు",
+   "en": "Who Turns to Me",
+   "gist": "Māyā and four kinds of devotees"
+  },
+  {
+   "key": "fully",
+   "from": 20,
+   "to": 30,
+   "te": "సమగ్ర జ్ఞానం",
+   "en": "Knowing Me Fully",
+   "gist": "Other gods; the deluded"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

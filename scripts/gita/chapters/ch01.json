@@ -1,0 +1,174 @@
+{
+ "chapter": 1,
+ "app_title": "Gītā 1",
+ "title": "Bhagavad Gītā, Chapter 1: learn to chant and understand it",
+ "description": "Learn Chapter 1 of the Bhagavad Gita, Arjuna Vishada Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · అర్జునవిషాదయోగః · Learn to chant and understand it",
+ "og_description": "All 47 verses of Chapter 1 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "ప్రథమోఽధ్యాయః",
+ "title_te": "అర్జునవిషాదయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 1: Arjuna’s Despair",
+ "name_en": "Arjuna’s Despair",
+ "intro": "The Gītā opens on the battlefield of Kurukṣetra. Sañjaya tells the blind king Dhṛtarāṣṭra what he sees: the two armies, the conches, and Arjuna, who looks across at his own family and puts down his bow. It has 47 verses in four scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the same anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Sañjaya narrates to the blind king, Duryodhana speaks to his teacher Droṇa in verses 3 to 11, and Arjuna speaks to Kṛṣṇa from verse 28 on. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>arjuna uvāca</i> means “Arjuna said.”",
+  "Read the meaning before you memorize. The story will carry you through the long lists of warriors and conches.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "This first chapter sets the scene. The armies line up, the conches sound, and Arjuna asks Kṛṣṇa to drive his chariot between them. Seeing his grandfather, teachers and cousins on the other side, he is overcome with grief and sits down, his bow set aside. Kṛṣṇa’s teaching begins in Chapter 2. Every verse here is in the anuṣṭubh meter: two lines of sixteen syllables each."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde arjunaviṣādayogo nāma prathamo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the first chapter, called the Yoga of Arjuna’s Despair, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "armies",
+   "from": 1,
+   "to": 11,
+   "te": "రెండు సేనలు",
+   "en": "The Armies",
+   "gist": "Duryodhana surveys the field"
+  },
+  {
+   "key": "conches",
+   "from": 12,
+   "to": 19,
+   "te": "శంఖనాదం",
+   "en": "The Conches",
+   "gist": "The battle cry"
+  },
+  {
+   "key": "between",
+   "from": 20,
+   "to": 27,
+   "te": "సేనల మధ్య",
+   "en": "Between the Armies",
+   "gist": "Arjuna looks"
+  },
+  {
+   "key": "grief",
+   "from": 28,
+   "to": 47,
+   "te": "అర్జున విషాదం",
+   "en": "Arjuna’s Grief",
+   "gist": "Despair"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Dhṛtarāṣṭra asks"
+  ],
+  [
+   2,
+   "Sañjaya narrates"
+  ],
+  [
+   3,
+   "Duryodhana, to Droṇa"
+  ],
+  [
+   12,
+   "Sañjaya narrates"
+  ],
+  [
+   21,
+   "Sañjaya, then Arjuna"
+  ],
+  [
+   22,
+   "Arjuna, to Kṛṣṇa"
+  ],
+  [
+   24,
+   "Sañjaya narrates"
+  ],
+  [
+   28,
+   "Sañjaya, then Arjuna"
+  ],
+  [
+   29,
+   "Arjuna, to Kṛṣṇa"
+  ],
+  [
+   47,
+   "Sañjaya narrates"
+  ]
+ ],
+ "scene": {
+  "comment": "The sky follows the chapter: dawn over the armies, bright as Arjuna's chariot rolls out, darkening as his grief deepens.",
+  "sky": [
+   [
+    0,
+    "#1f2a5e",
+    "#c77d57",
+    "#ff9f4a"
+   ],
+   [
+    0.42,
+    "#2c4f8e",
+    "#e9b27c",
+    "#ffd37a"
+   ],
+   [
+    0.6,
+    "#34497c",
+    "#c4957a",
+    "#ffc670"
+   ],
+   [
+    1,
+    "#262640",
+    "#6e5866",
+    "#d08a62"
+   ]
+  ],
+  "span": [
+   0,
+   1
+  ],
+  "sun": [
+   [
+    0,
+    6
+   ],
+   [
+    0.42,
+    70
+   ],
+   [
+    1,
+    -14
+   ]
+  ],
+  "chariot": [
+   [
+    0,
+    "73%",
+    "rest"
+   ],
+   [
+    20,
+    "73%",
+    "raised"
+   ],
+   [
+    24,
+    "50%",
+    "raised"
+   ],
+   [
+    47,
+    "50%",
+    "down"
+   ]
+  ],
+  "glow": []
+ },
+ "store_key": "gita-1-learning-v1"
+}

@@ -1,0 +1,63 @@
+{
+ "chapter": 12,
+ "app_title": "Gītā 12",
+ "title": "Bhagavad Gītā, Chapter 12: learn to chant and understand it",
+ "description": "Learn Chapter 12 of the Bhagavad Gita, Bhakti Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · భక్తియోగః · Learn to chant and understand it",
+ "og_description": "All 20 verses of Chapter 12 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "ద్వాదశోఽధ్యాయః",
+ "title_te": "భక్తియోగః",
+ "title_en": "Bhagavad Gītā, Chapter 12: The Yoga of Devotion",
+ "name_en": "The Yoga of Devotion",
+ "intro": "Arjuna asks who knows yoga best: those who worship Kṛṣṇa in form, or those who meditate on the formless. Kṛṣṇa answers, offers a ladder of practices for every temperament, and ends with the qualities of the devotee who is dear to him. It has 20 verses in three scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verse 1; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Verses 14 to 20 each end with a refrain like “that devotee is dear to me”. Notice it as you learn them; it marks where each verse ends.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 12 is the shortest chapter and one of the most loved. Kṛṣṇa says that those who fix their minds on him with faith are the most devoted, while the path of the unmanifest is harder for embodied beings. He then gives a graded series of practices, from fixing the mind on him to giving up the fruits of action, and closes with eight verses on the devotee who is dear to him: free of hatred, friendly, compassionate, the same in honour and dishonour."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde bhaktiyogo nāma dvādaśo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the twelfth chapter, called the Yoga of Devotion, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "which",
+   "from": 1,
+   "to": 7,
+   "te": "సాకారమా, నిరాకారమా",
+   "en": "Form or Formless?",
+   "gist": "Which way is better"
+  },
+  {
+   "key": "steps",
+   "from": 8,
+   "to": 12,
+   "te": "సాధనా క్రమం",
+   "en": "Steps of Practice",
+   "gist": "If you cannot, then…"
+  },
+  {
+   "key": "dear",
+   "from": 13,
+   "to": 20,
+   "te": "ప్రియ భక్తుడు",
+   "en": "Dear to Me",
+   "gist": "Marks of the devotee"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Arjuna asks"
+  ],
+  [
+   2,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

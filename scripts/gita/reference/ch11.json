@@ -1,0 +1,677 @@
+{
+ "chapter": 11,
+ "verses": [
+  {
+   "num": 1,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "madanugrahāya paramaṁ guhyamadhyātmasañjñitam",
+     "speaker": "arjuna"
+    },
+    {
+     "iast": "yattvayoktaṁ vacastena moho'yaṁ vigato mama"
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "bhavāpyayau hi bhūtānāṁ śrutau vistaraśo mayā"
+    },
+    {
+     "iast": "tvattaḥ kamalapatrākṣa māhātmyamapi cāvyayam"
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "evametadyathāttha tvamātmānaṁ parameśvara"
+    },
+    {
+     "iast": "draṣṭumicchāmi te rūpamaiśvaraṁ puruṣottama"
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "manyase yadi tacchakyaṁ mayā draṣṭumiti prabho"
+    },
+    {
+     "iast": "yogeśvara tato me tvaṁ darśayātmānamavyayam"
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "paśya me pārtha rūpāṇi śataśo'tha sahasraśaḥ",
+     "speaker": "bhagavan"
+    },
+    {
+     "iast": "nānāvidhāni divyāni nānāvarṇākṛtīni ca"
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "paśyādityānvasūnrudrānaśvinau marutastathā"
+    },
+    {
+     "iast": "bahūnyadṛṣṭapūrvāṇi paśyāścaryāṇi bhārata"
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "ihaikasthaṁ jagatkṛtsnaṁ paśyādya sacarācaram"
+    },
+    {
+     "iast": "mama dehe guḍākeśa yaccānyaddraṣṭumicchasi"
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "na tu māṁ śakyase draṣṭumanenaiva svacakṣuṣā"
+    },
+    {
+     "iast": "divyaṁ dadāmi te cakṣuḥ paśya me yogamaiśvaram"
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "evamuktvā tato rājanmahāyogeśvaro hariḥ",
+     "speaker": "sanjaya"
+    },
+    {
+     "iast": "darśayāmāsa pārthāya paramaṁ rūpamaiśvaram"
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "anekavaktranayanamanekādbhutadarśanam"
+    },
+    {
+     "iast": "anekadivyābharaṇaṁ divyānekodyatāyudham"
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "divyamālyāmbaradharaṁ divyagandhānulepanam"
+    },
+    {
+     "iast": "sarvāścaryamayaṁ devamanantaṁ viśvatomukham"
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "divi sūryasahasrasya bhavedyugapadutthitā"
+    },
+    {
+     "iast": "yadi bhāḥ sadṛśī sā syādbhāsastasya mahātmanaḥ"
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "tatraikasthaṁ jagatkṛtsnaṁ pravibhaktamanekadhā"
+    },
+    {
+     "iast": "apaśyaddevadevasya śarīre pāṇḍavastadā"
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "tataḥ sa vismayāviṣṭo hṛṣṭaromā dhanañjayaḥ"
+    },
+    {
+     "iast": "praṇamya śirasā devaṁ kṛtāñjalirabhāṣata"
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "paśyāmi devāṁstava deva dehe sarvāṁstathā bhūtaviśeṣasaṅghān",
+     "speaker": "arjuna"
+    },
+    {
+     "iast": "brahmāṇamīśaṁ kamalāsanasthamṛṣīṁśca sarvānuragāṁśca divyān"
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "anekabāhūdaravaktranetraṁ paśyāmi tvāṁ sarvato'nantarūpam"
+    },
+    {
+     "iast": "nāntaṁ na madhyaṁ na punastavādiṁ paśyāmi viśveśvara viśvarūpa"
+    }
+   ]
+  },
+  {
+   "num": 17,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "kirīṭinaṁ gadinaṁ cakriṇaṁ ca tejorāśiṁ sarvatodīptimantam"
+    },
+    {
+     "iast": "paśyāmi tvāṁ durnirīkṣyaṁ samantāddīptānalārkadyutimaprameyam"
+    }
+   ]
+  },
+  {
+   "num": 18,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "tvamakṣaraṁ paramaṁ veditavyaṁ tvamasya viśvasya paraṁ nidhānam"
+    },
+    {
+     "iast": "tvamavyayaḥ śāśvatadharmagoptā sanātanastvaṁ puruṣo mato me"
+    }
+   ]
+  },
+  {
+   "num": 19,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "anādimadhyāntamanantavīryamanantabāhuṁ śaśisūryanetram"
+    },
+    {
+     "iast": "paśyāmi tvāṁ dīptahutāśavaktram svatejasā viśvamidaṁ tapantam"
+    }
+   ]
+  },
+  {
+   "num": 20,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "dyāvāpṛthivyoridamantaraṁ hi vyāptaṁ tvayaikena diśaśca sarvāḥ"
+    },
+    {
+     "iast": "dṛṣṭvādbhutaṁ rūpamugraṁ tavedaṁ lokatrayaṁ pravyathitaṁ mahātman"
+    }
+   ]
+  },
+  {
+   "num": 21,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "amī hi tvāṁ surasaṅghā viśanti kecidbhītāḥ prāñjalayo gṛṇanti"
+    },
+    {
+     "iast": "svastītyuktvā maharṣisiddhasaṅghāḥ stuvanti tvāṁ stutibhiḥ puṣkalābhiḥ"
+    }
+   ]
+  },
+  {
+   "num": 22,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "rudrādityā vasavo ye ca sādhyā viśve'śvinau marutaścoṣmapāśca"
+    },
+    {
+     "iast": "gandharvayakṣāsurasiddhasaṅghā vīkṣante tvāṁ vismitāścaiva sarve"
+    }
+   ]
+  },
+  {
+   "num": 23,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "rūpaṁ mahatte bahuvaktranetraṁ mahābāho bahubāhūrupādam"
+    },
+    {
+     "iast": "bahūdaraṁ bahudaṁṣṭrākarālaṁ dṛṣṭvā lokāḥ pravyathitāstathāham"
+    }
+   ]
+  },
+  {
+   "num": 24,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "nabhaḥspṛśaṁ dīptamanekavarṇaṁ vyāttānanaṁ dīptaviśālanetram"
+    },
+    {
+     "iast": "dṛṣṭvā hi tvāṁ pravyathitāntarātmā dhṛtiṁ na vindāmi śamaṁ ca viṣṇo"
+    }
+   ]
+  },
+  {
+   "num": 25,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "daṁṣṭrākarālāni ca te mukhāni dṛṣṭvaiva kālānalasannibhāni"
+    },
+    {
+     "iast": "diśo na jāne na labhe ca śarma prasīda deveśa jagannivāsa"
+    }
+   ]
+  },
+  {
+   "num": 26,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "amī ca tvāṁ dhṛtarāṣṭrasya putrāḥ sarve sahaivāvanipālasaṅghaiḥ"
+    },
+    {
+     "iast": "bhīṣmo droṇaḥ sūtaputrastathāsau sahāsmadīyairapi yodhamukhyaiḥ"
+    }
+   ]
+  },
+  {
+   "num": 27,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "vaktrāṇi te tvaramāṇā viśanti daṁṣṭrākarālāni bhayānakāni"
+    },
+    {
+     "iast": "kecidvilagnā daśanāntareṣu sandṛśyante cūrṇitairuttamāṅgaiḥ"
+    }
+   ]
+  },
+  {
+   "num": 28,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "yathā nadīnāṁ bahavo'mbuvegāḥ samudramevābhimukhā dravanti"
+    },
+    {
+     "iast": "tathā tavāmī naralokavīrā viśanti vaktrāṇyabhivijvalanti"
+    }
+   ]
+  },
+  {
+   "num": 29,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "yathā pradīptaṁ jvalanaṁ pataṅgā viśanti nāśāya samṛddhavegāḥ"
+    },
+    {
+     "iast": "tathaiva nāśāya viśanti lokāstavāpi vaktrāṇi samṛddhavegāḥ"
+    }
+   ]
+  },
+  {
+   "num": 30,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "lelihyase grasamānaḥ samantāllokānsamagrānvadanairjvaladbhiḥ"
+    },
+    {
+     "iast": "tejobhirāpūrya jagatsamagraṁ bhāsastavogrāḥ pratapanti viṣṇo"
+    }
+   ]
+  },
+  {
+   "num": 31,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "ākhyāhi me ko bhavānugrarūpo namo'stu te devavara prasīda"
+    },
+    {
+     "iast": "vijñātumicchāmi bhavantamādyaṁ na hi prajānāmi tava pravṛttim"
+    }
+   ]
+  },
+  {
+   "num": 32,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "kālo'smi lokakṣayakṛtpravṛddho lokānsamāhartumiha pravṛttaḥ",
+     "speaker": "bhagavan"
+    },
+    {
+     "iast": "ṛte'pi tvāṁ na bhaviṣyanti sarve ye'vasthitāḥ pratyanīkeṣu yodhāḥ"
+    }
+   ]
+  },
+  {
+   "num": 33,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "tasmāttvamuttiṣṭha yaśo labhasva jitvā śatrūn bhuṅkṣva rājyaṁ samṛddham"
+    },
+    {
+     "iast": "mayaivaite nihatāḥ pūrvameva nimittamātraṁ bhava savyasācin"
+    }
+   ]
+  },
+  {
+   "num": 34,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "droṇaṁ ca bhīṣmaṁ ca jayadrathaṁ ca karṇaṁ tathānyānapi yodhavīrān"
+    },
+    {
+     "iast": "mayā hatāṁstvaṁ jahi mā vyathiṣṭhā yudhyasva jetāsi raṇe sapatnān"
+    }
+   ]
+  },
+  {
+   "num": 35,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "etacchrutvā vacanaṁ keśavasya kṛtāñjalirvepamānaḥ kirīṭī",
+     "speaker": "sanjaya"
+    },
+    {
+     "iast": "namaskṛtvā bhūya evāha kṛṣṇaṁ sagadgadaṁ bhītabhītaḥ praṇamya"
+    }
+   ]
+  },
+  {
+   "num": 36,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "sthāne hṛṣīkeśa tava prakīrtyā jagat prahṛṣyatyanurajyate ca",
+     "speaker": "arjuna"
+    },
+    {
+     "iast": "rakṣāṁsi bhītāni diśo dravanti sarve namasyanti ca siddhasaṅghāḥ"
+    }
+   ]
+  },
+  {
+   "num": 37,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "kasmācca te na nameranmahātman garīyase brahmaṇo'pyādikartre"
+    },
+    {
+     "iast": "ananta deveśa jagannivāsa tvamakṣaraṁ sadasattatparaṁ yat"
+    }
+   ]
+  },
+  {
+   "num": 38,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "tvamādidevaḥ puruṣaḥ purāṇastvamasya viśvasya paraṁ nidhānam"
+    },
+    {
+     "iast": "vettāsi vedyaṁ ca paraṁ ca dhāma tvayā tataṁ viśvamanantarūpa"
+    }
+   ]
+  },
+  {
+   "num": 39,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "vāyuryamo'gnirvaruṇaḥ śaśāṅkaḥ prajāpatistvaṁ prapitāmahaśca"
+    },
+    {
+     "iast": "namo namaste'stu sahasrakṛtvaḥ punaśca bhūyo'pi namo namaste"
+    }
+   ]
+  },
+  {
+   "num": 40,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "namaḥ purastādatha pṛṣṭhataste namo'stu te sarvata eva sarva"
+    },
+    {
+     "iast": "anantavīryāmitavikramastvaṁ sarvaṁ samāpnoṣi tato'si sarvaḥ"
+    }
+   ]
+  },
+  {
+   "num": 41,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "sakheti matvā prasabhaṁ yaduktaṁ he kṛṣṇa he yādava he sakheti"
+    },
+    {
+     "iast": "ajānatā mahimānaṁ tavedaṁ mayā pramādātpraṇayena vāpi"
+    }
+   ]
+  },
+  {
+   "num": 42,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "yaccāvahāsārthamasatkṛto'si vihāraśayyāsanabhojaneṣu"
+    },
+    {
+     "iast": "eko'thavāpyacyuta tatsamakṣaṁ tatkṣāmaye tvāmahamaprameyam"
+    }
+   ]
+  },
+  {
+   "num": 43,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "pitāsi lokasya carācarasya tvamasya pūjyaśca gururgarīyān"
+    },
+    {
+     "iast": "na tvatsamo'styabhyadhikaḥ kuto'nyo lokatraye'pyapratimaprabhāva"
+    }
+   ]
+  },
+  {
+   "num": 44,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "tasmātpraṇamya praṇidhāya kāyaṁ prasādaye tvāmahamīśamīḍyam"
+    },
+    {
+     "iast": "piteva putrasya sakheva sakhyuḥ priyaḥ priyāyārhasi deva soḍhum"
+    }
+   ]
+  },
+  {
+   "num": 45,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "adṛṣṭapūrvaṁ hṛṣito'smi dṛṣṭvā bhayena ca pravyathitaṁ mano me"
+    },
+    {
+     "iast": "tadeva me darśaya deva rūpaṁ prasīda deveśa jagannivāsa"
+    }
+   ]
+  },
+  {
+   "num": 46,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "kirīṭinaṁ gadinaṁ cakrahastamicchāmi tvāṁ draṣṭumahaṁ tathaiva"
+    },
+    {
+     "iast": "tenaiva rūpeṇa caturbhujena sahasrabāho bhava viśvamūrte"
+    }
+   ]
+  },
+  {
+   "num": 47,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "mayā prasannena tavārjunedaṁ rūpaṁ paraṁ darśitamātmayogāt",
+     "speaker": "bhagavan"
+    },
+    {
+     "iast": "tejomayaṁ viśvamanantamādyaṁ yanme tvadanyena na dṛṣṭapūrvam"
+    }
+   ]
+  },
+  {
+   "num": 48,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "na vedayajñādhyayanairna dānairna ca kriyābhirna tapobhirugraiḥ"
+    },
+    {
+     "iast": "evaṁrūpaḥ śakya ahaṁ nṛloke draṣṭuṁ tvadanyena kurupravīra"
+    }
+   ]
+  },
+  {
+   "num": 49,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "mā te vyathā mā ca vimūḍhabhāvo dṛṣṭvā rūpaṁ ghoramīdṛṅmamedam"
+    },
+    {
+     "iast": "vyapetabhīḥ prītamanāḥ punastvaṁ tadeva me rūpamidaṁ prapaśya"
+    }
+   ]
+  },
+  {
+   "num": 50,
+   "meter": "triṣṭubh",
+   "lines": [
+    {
+     "iast": "ityarjunaṁ vāsudevastathoktvā svakaṁ rūpaṁ darśayāmāsa bhūyaḥ",
+     "speaker": "sanjaya"
+    },
+    {
+     "iast": "āśvāsayāmāsa ca bhītamenaṁ bhūtvā punaḥ saumyavapurmahātmā"
+    }
+   ]
+  },
+  {
+   "num": 51,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "dṛṣṭvedaṁ mānuṣaṁ rūpaṁ tavasaumyaṁ janārdana",
+     "speaker": "arjuna"
+    },
+    {
+     "iast": "idānīmasmi saṁvṛttaḥ sacetāḥ prakṛtiṁ gataḥ"
+    }
+   ]
+  },
+  {
+   "num": 52,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "sudurdarśamidaṁ rūpaṁ dṛṣṭavānasi yanmama",
+     "speaker": "bhagavan"
+    },
+    {
+     "iast": "devā apyasya rūpasya nityaṁ darśanakāṅkṣiṇaḥ"
+    }
+   ]
+  },
+  {
+   "num": 53,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "nāhaṁ vedairna tapasā na dānena na cejyayā"
+    },
+    {
+     "iast": "śakya evaṁvidho draṣṭuṁ dṛṣṭavānasi māṁ yathā"
+    }
+   ]
+  },
+  {
+   "num": 54,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "bhaktyā tvananyayā śakya ahamevaṁvidho'rjuna"
+    },
+    {
+     "iast": "jñātuṁ draṣṭuṁ ca tattvena praveṣṭuṁ ca parantapa"
+    }
+   ]
+  },
+  {
+   "num": 55,
+   "meter": "anuṣṭubh",
+   "lines": [
+    {
+     "iast": "matkarmakṛnmatparamo madbhaktaḥ saṅgavarjitaḥ"
+    },
+    {
+     "iast": "nirvairaḥ sarvabhūteṣu yaḥ sa māmeti pāṇḍava"
+    }
+   ]
+  }
+ ],
+ "colophon": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde viśvarūpadarśanayogo nāma ekādaśo'dhyāyaḥ"
+}

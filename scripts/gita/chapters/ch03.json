@@ -1,0 +1,87 @@
+{
+ "chapter": 3,
+ "app_title": "Gītā 3",
+ "title": "Bhagavad Gītā, Chapter 3: learn to chant and understand it",
+ "description": "Learn Chapter 3 of the Bhagavad Gita, Karma Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.",
+ "og_title": "శ్రీమద్భగవద్గీత · కర్మయోగః · Learn to chant and understand it",
+ "og_description": "All 43 verses of Chapter 3 with Telugu script, transliteration, meanings, audio and practice modes.",
+ "ordinal_te": "తృతీయోఽధ్యాయః",
+ "title_te": "కర్మయోగః",
+ "title_en": "Bhagavad Gītā, Chapter 3: The Yoga of Action",
+ "name_en": "The Yoga of Action",
+ "intro": "Arjuna asks why, if understanding is higher than action, Kṛṣṇa urges him into a terrible deed. Kṛṣṇa explains that no one can stop acting, and that action done as an offering, for the good of the world, does not bind. The chapter ends with desire, the enemy within. It has 43 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.",
+ "guide": [
+  "Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.",
+  "Know who is speaking. Arjuna speaks in verses 1–2 and 36; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”",
+  "Follow the argument. Kṛṣṇa answers the question Arjuna asks in verses 1 and 2 step by step, and Arjuna’s second question, in verse 36, opens the last scene.",
+  "Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.",
+  "Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others."
+ ],
+ "about": [
+  "Chapter 3 takes up Arjuna’s confusion from the end of chapter 2: if steady understanding is the goal, why act at all? Kṛṣṇa’s answer is karma-yoga. Everyone acts, driven by nature; what binds is selfish action, so act as an offering (yajña) and for the good of the world, as King Janaka did and as Kṛṣṇa himself does. Arjuna then asks what drives people to do wrong, and Kṛṣṇa names desire and anger."
+ ],
+ "colophon": {
+  "iast": "oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde karmayogo nāma tṛtīyo'dhyāyaḥ",
+  "meaning": "Oṁ tat sat. So ends the third chapter, called the Yoga of Action, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna."
+ },
+ "parts": [
+  {
+   "key": "why",
+   "from": 1,
+   "to": 8,
+   "te": "అర్జునుడి సందేహం",
+   "en": "Why Act?",
+   "gist": "No one can stay idle"
+  },
+  {
+   "key": "yajna",
+   "from": 9,
+   "to": 16,
+   "te": "యజ్ఞం",
+   "en": "Action as Offering",
+   "gist": "The wheel of yajña"
+  },
+  {
+   "key": "world",
+   "from": 17,
+   "to": 26,
+   "te": "లోకసంగ్రహం",
+   "en": "Acting for the World",
+   "gist": "Set an example"
+  },
+  {
+   "key": "nature",
+   "from": 27,
+   "to": 35,
+   "te": "ప్రకృతి, స్వధర్మం",
+   "en": "Nature and Duty",
+   "gist": "Better one’s own path"
+  },
+  {
+   "key": "desire",
+   "from": 36,
+   "to": 43,
+   "te": "కామం అనే శత్రువు",
+   "en": "Desire, the Enemy",
+   "gist": "Conquer it"
+  }
+ ],
+ "voices": [
+  [
+   1,
+   "Arjuna asks"
+  ],
+  [
+   3,
+   "Kṛṣṇa teaches"
+  ],
+  [
+   36,
+   "Arjuna asks"
+  ],
+  [
+   37,
+   "Kṛṣṇa teaches"
+  ]
+ ]
+}

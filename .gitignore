@@ -17,3 +17,4 @@ Thumbs.db
 # Python
 scripts/__pycache__/
 *.pyc
+__pycache__/

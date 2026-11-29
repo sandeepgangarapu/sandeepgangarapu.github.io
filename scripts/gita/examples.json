@@ -1,0 +1,430 @@
+[
+ {
+  "id": "bg1-21",
+  "num": 21,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "హృషీకేశం తదా వాక్యమిదమాహ మహీపతే",
+    "iast": "hṛṣīkeśaṁ tadā vākyamidamāha mahīpate",
+    "meaning": "…and then spoke these words to Hṛṣīkeśa (Kṛṣṇa), O king."
+   },
+   {
+    "speaker": "arjuna",
+    "te": "సేనయోరుభయోర్మధ్యే రథం స్థాపయ మేఽచ్యుత",
+    "iast": "senayorubhayormadhye rathaṁ sthāpaya me'cyuta",
+    "meaning": "O Acyuta (Kṛṣṇa), place my chariot between the two armies…"
+   }
+  ],
+  "words": [
+   {
+    "te": "హృషీక ఈశమ్",
+    "iast": "hṛṣīka-īśam",
+    "meaning": "to Kṛṣṇa, Lord of the senses"
+   },
+   {
+    "te": "తదా",
+    "iast": "tadā",
+    "meaning": "at that time"
+   },
+   {
+    "te": "వాక్యమ్",
+    "iast": "vākyam",
+    "meaning": "a statement; words"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this; the following"
+   },
+   {
+    "te": "ఆహ",
+    "iast": "āha",
+    "meaning": "he said"
+   },
+   {
+    "te": "మహీ పతే",
+    "iast": "mahī-pate",
+    "meaning": "O king, lord of the earth"
+   },
+   {
+    "te": "సేనయోః",
+    "iast": "senayoḥ",
+    "meaning": "of the armies"
+   },
+   {
+    "te": "ఉభయోః",
+    "iast": "ubhayoḥ",
+    "meaning": "of both"
+   },
+   {
+    "te": "మధ్యే",
+    "iast": "madhye",
+    "meaning": "in the middle"
+   },
+   {
+    "te": "రథమ్",
+    "iast": "ratham",
+    "meaning": "the chariot"
+   },
+   {
+    "te": "స్థాపయ",
+    "iast": "sthāpaya",
+    "meaning": "place; bring to a stop"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "for me; my"
+   },
+   {
+    "te": "అచ్యుత",
+    "iast": "acyuta",
+    "meaning": "O unfailing one, Kṛṣṇa"
+   }
+  ],
+  "summary": "Sañjaya completes his description of Arjuna turning to Kṛṣṇa. Arjuna then begins to speak, asking Kṛṣṇa to place his chariot between the armies so that he can inspect those gathered for battle.",
+  "tatparyam": "అర్జునుడు శ్రీకృష్ణుడితో మాట్లాడాడని మొదటి పంక్తిలో సంజయుడు ధృతరాష్ట్రుడికి చెబుతున్నాడు. రెండో పంక్తి నుంచి అర్జునుడి మాటలు మొదలవుతాయి: రెండు సైన్యాల మధ్య తన రథాన్ని నిలపమని అతను శ్రీకృష్ణుడిని అడుగుతున్నాడు.",
+  "note": "Sañjaya addresses Dhṛtarāṣṭra as mahīpate, “O king,” in the first line. Arjuna begins speaking in the second line, addressing Kṛṣṇa as Acyuta, “the unfailing one.”"
+ },
+ {
+  "id": "bg1-28",
+  "num": 28,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కృపయా పరయావిష్టో విషీదన్నిదమబ్రవీత్",
+    "iast": "kṛpayā parayāviṣṭo viṣīdannidamabravīt",
+    "meaning": "…was overwhelmed by deep compassion and, sinking into sorrow, said this."
+   },
+   {
+    "speaker": "arjuna",
+    "te": "దృష్ట్వేమం స్వజనం కృష్ణ యుయుత్సుం సముపస్థితమ్",
+    "iast": "dṛṣṭvemaṁ svajanaṁ kṛṣṇa yuyutsuṁ samupasthitam",
+    "meaning": "O Kṛṣṇa, seeing my own people gathered here, eager to fight…"
+   }
+  ],
+  "words": [
+   {
+    "te": "కృపయా",
+    "iast": "kṛpayā",
+    "meaning": "with compassion"
+   },
+   {
+    "te": "పరయా",
+    "iast": "parayā",
+    "meaning": "very deep; overwhelming"
+   },
+   {
+    "te": "ఆవిష్టః",
+    "iast": "āviṣṭaḥ",
+    "meaning": "overcome; filled with"
+   },
+   {
+    "te": "విషీదన్",
+    "iast": "viṣīdan",
+    "meaning": "grieving; sinking into sorrow"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "these words"
+   },
+   {
+    "te": "అబ్రవీత్",
+    "iast": "abravīt",
+    "meaning": "he said"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "ఇమమ్",
+    "iast": "imam",
+    "meaning": "these here"
+   },
+   {
+    "te": "స్వ జనమ్",
+    "iast": "sva-janam",
+    "meaning": "my own people"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "యుయుత్సుమ్",
+    "iast": "yuyutsum",
+    "meaning": "eager to fight"
+   },
+   {
+    "te": "సముపస్థితమ్",
+    "iast": "samupasthitam",
+    "meaning": "assembled here"
+   }
+  ],
+  "summary": "Seeing his own relatives ready for battle, Arjuna is overcome with compassion and sorrow. He turns to Kṛṣṇa and begins to describe what this sight is doing to him.",
+  "tatparyam": "ఎదురుగా ఉన్నది తనవాళ్లేనని చూసి అర్జునుడికి ఎంతో జాలి, బాధ కలిగాయి. యుద్ధానికి సిద్ధంగా నిలిచిన వారిని చూస్తుంటే తనకు ఎలా అనిపిస్తోందో శ్రీకృష్ణుడికి చెప్పడం మొదలుపెట్టాడు.",
+  "note": "The first line continues Sañjaya’s account to Dhṛtarāṣṭra; Arjuna begins speaking at the second line. His sentence continues into the next verse, where he describes his physical distress."
+ },
+ {
+  "id": "bg1-32",
+  "num": 32,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "న కాంక్షే విజయం కృష్ణ న చ రాజ్యం సుఖాని చ",
+    "iast": "na kāṅkṣe vijayaṁ kṛṣṇa na ca rājyaṁ sukhāni ca",
+    "meaning": "I do not desire victory, Kṛṣṇa, or a kingdom or pleasures."
+   },
+   {
+    "te": "కిం నో రాజ్యేన గోవింద కిం భోగైర్జీవితేన వా",
+    "iast": "kiṁ no rājyena govinda kiṁ bhogairjīvitena vā",
+    "meaning": "What use is a kingdom to us, Govinda (Kṛṣṇa), or enjoyments, or even life?"
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "కాంక్షే",
+    "iast": "kāṅkṣe",
+    "meaning": "I desire"
+   },
+   {
+    "te": "విజయమ్",
+    "iast": "vijayam",
+    "meaning": "victory in battle"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; no"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "రాజ్యమ్",
+    "iast": "rājyam",
+    "meaning": "a kingdom"
+   },
+   {
+    "te": "సుఖాని",
+    "iast": "sukhāni",
+    "meaning": "pleasures; comforts"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and also"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what use"
+   },
+   {
+    "te": "నః",
+    "iast": "naḥ",
+    "meaning": "to us"
+   },
+   {
+    "te": "రాజ్యేన",
+    "iast": "rājyena",
+    "meaning": "with a kingdom"
+   },
+   {
+    "te": "గోవింద",
+    "iast": "govinda",
+    "meaning": "O Govinda"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what use"
+   },
+   {
+    "te": "భోగైః",
+    "iast": "bhogaiḥ",
+    "meaning": "with enjoyments"
+   },
+   {
+    "te": "జీవితేన",
+    "iast": "jīvitena",
+    "meaning": "with life itself"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or else"
+   }
+  ],
+  "summary": "Arjuna says he no longer wants the victory, kingdom, or pleasures that the war might bring. He questions their value, preparing to explain that they matter only when shared with loved ones.",
+  "tatparyam": "“కృష్ణా, నాకు గెలుపూ వద్దు, రాజ్యమూ వద్దు, సుఖాలూ వద్దు” అని అర్జునుడు అంటున్నాడు. “గోవిందా, మనకు రాజ్యమెందుకు, భోగాలెందుకు, అసలు ఈ జీవితమే ఎందుకు?” అని శ్రీకృష్ణుడిని అడుగుతున్నాడు.",
+  "note": "Govinda is a name of Kṛṣṇa traditionally understood as “protector of cows,” recalling his life among the cowherds of Vraja. Arjuna addresses the same Kṛṣṇa first by his familiar name and then as Govinda."
+ },
+ {
+  "id": "bg1-40",
+  "num": 40,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కులక్షయే ప్రణశ్యంతి కులధర్మాః సనాతనాః",
+    "iast": "kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ",
+    "meaning": "When a family is destroyed, its age-old duties and traditions perish."
+   },
+   {
+    "te": "ధర్మే నష్టే కులం కృత్స్నమధర్మోఽభిభవత్యుత",
+    "iast": "dharme naṣṭe kulaṁ kṛtsnamadharmo'bhibhavatyuta",
+    "meaning": "When those duties are lost, unrighteousness indeed overwhelms the whole family."
+   }
+  ],
+  "words": [
+   {
+    "te": "కుల క్షయే",
+    "iast": "kula-kṣaye",
+    "meaning": "when a family is destroyed"
+   },
+   {
+    "te": "ప్రణశ్యంతి",
+    "iast": "praṇaśyanti",
+    "meaning": "they perish"
+   },
+   {
+    "te": "కుల ధర్మాః",
+    "iast": "kula-dharmāḥ",
+    "meaning": "family duties and traditions"
+   },
+   {
+    "te": "సనాతనాః",
+    "iast": "sanātanāḥ",
+    "meaning": "age-old; handed down through generations"
+   },
+   {
+    "te": "ధర్మే",
+    "iast": "dharme",
+    "meaning": "when righteous duty"
+   },
+   {
+    "te": "నష్టే",
+    "iast": "naṣṭe",
+    "meaning": "has been lost"
+   },
+   {
+    "te": "కులమ్",
+    "iast": "kulam",
+    "meaning": "the family"
+   },
+   {
+    "te": "కృత్స్నమ్",
+    "iast": "kṛtsnam",
+    "meaning": "the whole; entire"
+   },
+   {
+    "te": "అధర్మః",
+    "iast": "adharmaḥ",
+    "meaning": "unrighteousness; conduct against duty"
+   },
+   {
+    "te": "అభిభవతి",
+    "iast": "abhibhavati",
+    "meaning": "overwhelms; gains the upper hand"
+   },
+   {
+    "te": "ఉత",
+    "iast": "uta",
+    "meaning": "indeed; also"
+   }
+  ],
+  "summary": "Arjuna fears that destroying a family will also destroy the duties and traditions passed down within it. He argues that their loss will allow wrongdoing to spread through the surviving family.",
+  "tatparyam": "కుటుంబం నాశనమైతే తరతరాలుగా వస్తున్న ఆచారాలు, బాధ్యతలు, అంటే కులధర్మాలు కూడా నశిస్తాయని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు. అవి నశిస్తే కుటుంబమంతటినీ అధర్మం కమ్మేస్తుందని దుఃఖంతో వాదిస్తున్నాడు.",
+  "note": "Kula-dharma refers here to duties and observances handed down within a family or lineage. Verses 1.40–1.44 present Arjuna’s arguments in grief, which Kṛṣṇa begins answering in Chapter 2."
+ },
+ {
+  "id": "bg1-47",
+  "num": 47,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "sanjaya",
+    "te": "ఏవముక్త్వార్జునః సంఖ్యే రథోపస్థ ఉపావిశత్",
+    "iast": "evamuktvārjunaḥ saṅkhye rathopastha upāviśat",
+    "meaning": "Having spoken thus on the battlefield, Arjuna sat down on the chariot…"
+   },
+   {
+    "te": "విసృజ్య సశరం చాపం శోకసంవిగ్నమానసః",
+    "iast": "visṛjya saśaraṁ cāpaṁ śokasaṁvignamānasaḥ",
+    "meaning": "…letting go of his bow and arrows, his mind overwhelmed with grief."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "ఉక్త్వా",
+    "iast": "uktvā",
+    "meaning": "having spoken"
+   },
+   {
+    "te": "అర్జునః",
+    "iast": "arjunaḥ",
+    "meaning": "Arjuna; the Pāṇḍava warrior"
+   },
+   {
+    "te": "సంఖ్యే",
+    "iast": "saṅkhye",
+    "meaning": "on the battlefield"
+   },
+   {
+    "te": "రథ ఉపస్థే",
+    "iast": "ratha-upasthe",
+    "meaning": "on the seat of the chariot"
+   },
+   {
+    "te": "ఉపావిశత్",
+    "iast": "upāviśat",
+    "meaning": "sat down"
+   },
+   {
+    "te": "విసృజ్య",
+    "iast": "visṛjya",
+    "meaning": "letting go; casting aside"
+   },
+   {
+    "te": "స శరమ్",
+    "iast": "sa-śaram",
+    "meaning": "together with arrows"
+   },
+   {
+    "te": "చాపమ్",
+    "iast": "cāpam",
+    "meaning": "the bow"
+   },
+   {
+    "te": "శోక సంవిగ్న మానసః",
+    "iast": "śoka-saṁvigna-mānasaḥ",
+    "meaning": "his mind overwhelmed with grief"
+   }
+  ],
+  "summary": "Sañjaya resumes his account as Arjuna lets go of his bow and arrows and sinks down on the chariot. His grief has brought his readiness for battle to a halt, setting the scene for Kṛṣṇa’s response.",
+  "tatparyam": "అర్జునుడు మాటలు ముగించి విల్లు, బాణాలు వదిలేసి రథంలో కూర్చున్నాడని సంజయుడు చెబుతున్నాడు. దుఃఖంతో అతని మనసు కలతపడిపోయింది; ఇప్పుడు అతని సందేహాలకు శ్రీకృష్ణుడు సమాధానం చెప్పే సందర్భం వచ్చింది.",
+  "note": "The chapter closes here with Arjuna’s dejection. Chapter 2 opens with Kṛṣṇa’s reply, introduced by Sañjaya’s brief narration in 2.1; Kṛṣṇa begins speaking in 2.2."
+ }
+]
