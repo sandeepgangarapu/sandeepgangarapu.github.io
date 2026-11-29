@@ -1,0 +1,2520 @@
+[
+ {
+  "id": "bg8-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "కిం తద్బ్రహ్మ కిమధ్యాత్మం కిం కర్మ పురుషోత్తమ",
+    "iast": "kiṁ tadbrahma kimadhyātmaṁ kiṁ karma puruṣottama",
+    "meaning": "O Puruṣottama (Kṛṣṇa), what is that brahman? What is adhyātma, and what is karma?"
+   },
+   {
+    "te": "అధిభూతం చ కిం ప్రోక్తమధిదైవం కిముచ్యతే",
+    "iast": "adhibhūtaṁ ca kiṁ proktamadhidaivaṁ kimucyate",
+    "meaning": "What is called adhibhūta, and what is meant by adhidaiva?"
+   }
+  ],
+  "words": [
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "బ్రహ్మ",
+    "iast": "brahma",
+    "meaning": "brahman"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what"
+   },
+   {
+    "te": "అధి ఆత్మమ్",
+    "iast": "adhi-ātmam",
+    "meaning": "what concerns the Self"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what"
+   },
+   {
+    "te": "కర్మ",
+    "iast": "karma",
+    "meaning": "action"
+   },
+   {
+    "te": "పురుష ఉత్తమ",
+    "iast": "puruṣa-uttama",
+    "meaning": "O highest Person, Kṛṣṇa"
+   },
+   {
+    "te": "అధి భూతమ్",
+    "iast": "adhi-bhūtam",
+    "meaning": "what concerns the physical world"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what"
+   },
+   {
+    "te": "ప్రోక్తమ్",
+    "iast": "proktam",
+    "meaning": "called; described"
+   },
+   {
+    "te": "అధి దైవమ్",
+    "iast": "adhi-daivam",
+    "meaning": "what concerns the divine powers"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   }
+  ],
+  "summary": "Arjuna opens the chapter with five questions about terms Kṛṣṇa used at the end of Chapter 7. These are the first of seven questions that shape the opening exchange.",
+  "tatparyam": "“కృష్ణా, నువ్వు చెప్పిన బ్రహ్మం, అధ్యాత్మం, కర్మ అంటే ఏమిటి? అధిభూతం, అధిదైవం అని వేటిని అంటారు?” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "Tat, “that,” points back to the brahman mentioned in 7.29. Kṛṣṇa defines the five terms in the order Arjuna asks about them in 8.3–8.4."
+ },
+ {
+  "id": "bg8-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అధియజ్ఞః కథం కోఽత్ర దేహేఽస్మిన్మధుసూదన",
+    "iast": "adhiyajñaḥ kathaṁ ko'tra dehe'sminmadhusūdana",
+    "meaning": "O Madhusūdana (Kṛṣṇa), who is adhiyajña here in this body, and how is he present?"
+   },
+   {
+    "te": "ప్రయాణకాలే చ కథం జ్ఞేయోఽసి నియతాత్మభిః",
+    "iast": "prayāṇakāle ca kathaṁ jñeyo'si niyatātmabhiḥ",
+    "meaning": "And how are you to be known at the time of death by those who have mastered themselves?"
+   }
+  ],
+  "words": [
+   {
+    "te": "అధి యజ్ఞః",
+    "iast": "adhi-yajñaḥ",
+    "meaning": "the one who presides over sacrifice"
+   },
+   {
+    "te": "కథమ్",
+    "iast": "katham",
+    "meaning": "how"
+   },
+   {
+    "te": "కః",
+    "iast": "kaḥ",
+    "meaning": "who"
+   },
+   {
+    "te": "అత్ర",
+    "iast": "atra",
+    "meaning": "here"
+   },
+   {
+    "te": "దేహే",
+    "iast": "dehe",
+    "meaning": "in the body"
+   },
+   {
+    "te": "అస్మిన్",
+    "iast": "asmin",
+    "meaning": "in this"
+   },
+   {
+    "te": "మధు సూదన",
+    "iast": "madhu-sūdana",
+    "meaning": "O slayer of Madhu, Kṛṣṇa"
+   },
+   {
+    "te": "ప్రయాణ కాలే",
+    "iast": "prayāṇa-kāle",
+    "meaning": "at the time of departure; at death"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "కథమ్",
+    "iast": "katham",
+    "meaning": "how"
+   },
+   {
+    "te": "జ్ఞేయః",
+    "iast": "jñeyaḥ",
+    "meaning": "to be known"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "నియత ఆత్మభిః",
+    "iast": "niyata-ātmabhiḥ",
+    "meaning": "by those who have mastered themselves"
+   }
+  ],
+  "summary": "Arjuna asks who presides over sacrifice within the body and how that presence is to be understood. His final question shifts the discussion to how a disciplined person can know Kṛṣṇa at death.",
+  "tatparyam": "“కృష్ణా, ఈ శరీరంలో అధియజ్ఞుడు ఎవరు? ఆయన ఇందులో ఎలా ఉంటాడు? తమను తాము అదుపులో ఉంచుకున్నవారు మరణ సమయంలో నిన్ను ఎలా తెలుసుకోగలరు?” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "Kṛṣṇa answers the question about sacrifice in 8.4 and begins answering the question about death in 8.5. Madhusūdana means “slayer of Madhu.”"
+ },
+ {
+  "id": "bg8-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "అక్షరం బ్రహ్మ పరమం స్వభావోఽధ్యాత్మముచ్యతే",
+    "iast": "akṣaraṁ brahma paramaṁ svabhāvo'dhyātmamucyate",
+    "meaning": "Brahman is the supreme imperishable. One’s own nature is called adhyātma."
+   },
+   {
+    "te": "భూతభావోద్భవకరో విసర్గః కర్మసంజ్ఞితః",
+    "iast": "bhūtabhāvodbhavakaro visargaḥ karmasañjñitaḥ",
+    "meaning": "The release that brings beings into existence is called karma."
+   }
+  ],
+  "words": [
+   {
+    "te": "అక్షరమ్",
+    "iast": "akṣaram",
+    "meaning": "imperishable"
+   },
+   {
+    "te": "బ్రహ్మ",
+    "iast": "brahma",
+    "meaning": "brahman"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "supreme"
+   },
+   {
+    "te": "స్వ భావః",
+    "iast": "sva-bhāvaḥ",
+    "meaning": "one’s own nature"
+   },
+   {
+    "te": "అధి ఆత్మమ్",
+    "iast": "adhi-ātmam",
+    "meaning": "what concerns the Self"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   },
+   {
+    "te": "భూత భావ ఉద్భవ కరః",
+    "iast": "bhūta-bhāva-udbhava-karaḥ",
+    "meaning": "bringing beings into existence"
+   },
+   {
+    "te": "విసర్గః",
+    "iast": "visargaḥ",
+    "meaning": "release; emission; offering"
+   },
+   {
+    "te": "కర్మ సంజ్ఞితః",
+    "iast": "karma-sañjñitaḥ",
+    "meaning": "called karma"
+   }
+  ],
+  "summary": "Kṛṣṇa answers the first three questions. He describes brahman as imperishable, gives one’s own nature as the meaning of adhyātma, and links karma to the coming into being of creatures.",
+  "tatparyam": "నశించని పరమ తత్త్వమే బ్రహ్మం అని శ్రీకృష్ణుడు చెబుతున్నాడు. జీవి స్వభావాన్నే అధ్యాత్మం అంటారు. జీవుల పుట్టుకకు కారణమయ్యే విసర్గమే కర్మ.",
+  "note": "Śaṅkara reads visarga as a sacrificial offering that leads to the birth of beings. Rāmānuja links it to the act of procreation."
+ },
+ {
+  "id": "bg8-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అధిభూతం క్షరో భావః పురుషశ్చాధిదైవతమ్",
+    "iast": "adhibhūtaṁ kṣaro bhāvaḥ puruṣaścādhidaivatam",
+    "meaning": "Adhibhūta is perishable existence, and the puruṣa is adhidaivata."
+   },
+   {
+    "te": "అధియజ్ఞోఽహమేవాత్ర దేహే దేహభృతాం వర",
+    "iast": "adhiyajño'hamevātra dehe dehabhṛtāṁ vara",
+    "meaning": "O best of embodied beings (Arjuna), I myself am adhiyajña here in the body."
+   }
+  ],
+  "words": [
+   {
+    "te": "అధి భూతమ్",
+    "iast": "adhi-bhūtam",
+    "meaning": "the perishable physical realm"
+   },
+   {
+    "te": "క్షరః",
+    "iast": "kṣaraḥ",
+    "meaning": "perishable"
+   },
+   {
+    "te": "భావః",
+    "iast": "bhāvaḥ",
+    "meaning": "existence; a state of being"
+   },
+   {
+    "te": "పురుషః",
+    "iast": "puruṣaḥ",
+    "meaning": "the person; the conscious being"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అధి దైవతమ్",
+    "iast": "adhi-daivatam",
+    "meaning": "the principle governing the divine powers"
+   },
+   {
+    "te": "అధి యజ్ఞః",
+    "iast": "adhi-yajñaḥ",
+    "meaning": "the one who presides over sacrifice"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I; Kṛṣṇa as the speaker"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "myself; indeed"
+   },
+   {
+    "te": "అత్ర",
+    "iast": "atra",
+    "meaning": "here"
+   },
+   {
+    "te": "దేహే",
+    "iast": "dehe",
+    "meaning": "in the body"
+   },
+   {
+    "te": "దేహ భృతామ్",
+    "iast": "deha-bhṛtām",
+    "meaning": "of embodied beings"
+   },
+   {
+    "te": "వర",
+    "iast": "vara",
+    "meaning": "O best"
+   }
+  ],
+  "summary": "Kṛṣṇa identifies adhibhūta with perishable existence and adhidaivata with the puruṣa. He identifies himself as adhiyajña, the one who presides over sacrifice here in the body.",
+  "tatparyam": "నశించే స్వభావం ఉన్నదంతా అధిభూతం. పురుషుడే అధిదైవం. “అర్జునా, ఈ శరీరంలో అధియజ్ఞుడిగా, అంటే యజ్ఞానికి అధిపతిగా, ఉన్నది నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Śaṅkara takes the puruṣa here to be Hiraṇyagarbha, who sustains the senses. Rāmānuja understands it as the individual self in a state of enjoyment surpassing that of the gods."
+ },
+ {
+  "id": "bg8-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అంతకాలే చ మామేవ స్మరన్ముక్త్వా కలేవరమ్",
+    "iast": "antakāle ca māmeva smaranmuktvā kalevaram",
+    "meaning": "And at the final moment, remembering me alone and leaving the body…"
+   },
+   {
+    "te": "యః ప్రయాతి స మద్భావం యాతి నాస్త్యత్ర సంశయః",
+    "iast": "yaḥ prayāti sa madbhāvaṁ yāti nāstyatra saṁśayaḥ",
+    "meaning": "…whoever departs attains my state. There is no doubt about this."
+   }
+  ],
+  "words": [
+   {
+    "te": "అంత కాలే",
+    "iast": "anta-kāle",
+    "meaning": "at the final moment; at death"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone"
+   },
+   {
+    "te": "స్మరన్",
+    "iast": "smaran",
+    "meaning": "remembering"
+   },
+   {
+    "te": "ముక్త్వా",
+    "iast": "muktvā",
+    "meaning": "having left"
+   },
+   {
+    "te": "కలేవరమ్",
+    "iast": "kalevaram",
+    "meaning": "the body"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "ప్రయాతి",
+    "iast": "prayāti",
+    "meaning": "departs"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "మద్ భావమ్",
+    "iast": "mad-bhāvam",
+    "meaning": "my state; my nature"
+   },
+   {
+    "te": "యాతి",
+    "iast": "yāti",
+    "meaning": "attains"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "అస్తి",
+    "iast": "asti",
+    "meaning": "there is"
+   },
+   {
+    "te": "అత్ర",
+    "iast": "atra",
+    "meaning": "here; in this matter"
+   },
+   {
+    "te": "సంశయః",
+    "iast": "saṁśayaḥ",
+    "meaning": "doubt"
+   }
+  ],
+  "summary": "Kṛṣṇa begins answering the last of Arjuna’s seven questions. He says that whoever leaves the body remembering him alone attains his state.",
+  "tatparyam": "చివరి క్షణంలో శ్రీకృష్ణుడినే తలచుకుంటూ శరీరాన్ని విడిచినవారు ఆయన స్థితిని పొందుతారు. ఈ విషయంలో సందేహం లేదని ఆయన అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Mad-bhāva means “my state” or “my nature.” Kṛṣṇa uses the same expression in 4.10 when speaking of those who take refuge in him."
+ },
+ {
+  "id": "bg8-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యం యం వాపి స్మరన్భావం త్యజత్యంతే కలేవరమ్",
+    "iast": "yaṁ yaṁ vāpi smaranbhāvaṁ tyajatyante kalevaram",
+    "meaning": "Whatever state one remembers while leaving the body at the end…"
+   },
+   {
+    "te": "తం తమేవైతి కౌంతేయ సదా తద్భావభావితః",
+    "iast": "taṁ tamevaiti kaunteya sadā tadbhāvabhāvitaḥ",
+    "meaning": "…that very state one attains, O Kaunteya (Arjuna), having dwelt on it continually."
+   }
+  ],
+  "words": [
+   {
+    "te": "యమ్",
+    "iast": "yam",
+    "meaning": "whichever"
+   },
+   {
+    "te": "యమ్",
+    "iast": "yam",
+    "meaning": "with the first yam, whatever"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even; any at all"
+   },
+   {
+    "te": "స్మరన్",
+    "iast": "smaran",
+    "meaning": "remembering"
+   },
+   {
+    "te": "భావమ్",
+    "iast": "bhāvam",
+    "meaning": "state of being"
+   },
+   {
+    "te": "త్యజతి",
+    "iast": "tyajati",
+    "meaning": "leaves"
+   },
+   {
+    "te": "అంతే",
+    "iast": "ante",
+    "meaning": "at the end"
+   },
+   {
+    "te": "కలేవరమ్",
+    "iast": "kalevaram",
+    "meaning": "the body"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "that"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "with the first tam, that very one"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "precisely; just"
+   },
+   {
+    "te": "ఏతి",
+    "iast": "eti",
+    "meaning": "reaches"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī, Arjuna"
+   },
+   {
+    "te": "సదా",
+    "iast": "sadā",
+    "meaning": "always"
+   },
+   {
+    "te": "తద్ భావ భావితః",
+    "iast": "tad-bhāva-bhāvitaḥ",
+    "meaning": "shaped by dwelling on that state"
+   }
+  ],
+  "summary": "Kṛṣṇa widens the claim of 8.5 to whatever state a person remembers at death. What comes to mind then is linked to what the person has dwelt on throughout life.",
+  "tatparyam": "శరీరాన్ని విడిచే చివరి క్షణంలో ఎవరు ఏ స్థితిని తలచుకుంటారో వారు ఆ స్థితినే పొందుతారు. ఎప్పుడూ దాన్నే తలచుకుంటూ ఉండటం వల్లే అలా జరుగుతుంది.",
+  "note": "The repeated pairs yam yam and tam tam mean “whatever” and “that very thing.” They connect the state remembered in the first line with the state attained in the second."
+ },
+ {
+  "id": "bg8-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తస్మాత్సర్వేషు కాలేషు మామనుస్మర యుధ్య చ",
+    "iast": "tasmātsarveṣu kāleṣu māmanusmara yudhya ca",
+    "meaning": "Therefore, remember me at all times and fight."
+   },
+   {
+    "te": "మయ్యర్పితమనోబుద్ధిర్మామేవైష్యస్యసంశయమ్",
+    "iast": "mayyarpitamanobuddhirmāmevaiṣyasyasaṁśayam",
+    "meaning": "With your mind and understanding offered to me, you will surely come to me alone."
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore"
+   },
+   {
+    "te": "సర్వేషు",
+    "iast": "sarveṣu",
+    "meaning": "at all"
+   },
+   {
+    "te": "కాలేషు",
+    "iast": "kāleṣu",
+    "meaning": "times"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "అనుస్మర",
+    "iast": "anusmara",
+    "meaning": "keep remembering"
+   },
+   {
+    "te": "యుధ్య",
+    "iast": "yudhya",
+    "meaning": "fight"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "to me"
+   },
+   {
+    "te": "అర్పిత మనో బుద్ధిః",
+    "iast": "arpita-mano-buddhiḥ",
+    "meaning": "with mind and understanding offered"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone"
+   },
+   {
+    "te": "ఏష్యసి",
+    "iast": "eṣyasi",
+    "meaning": "you will reach"
+   },
+   {
+    "te": "అసంశయమ్",
+    "iast": "asaṁśayam",
+    "meaning": "without doubt"
+   }
+  ],
+  "summary": "Kṛṣṇa tells Arjuna to remember him at all times and to fight. With his mind and understanding offered to Kṛṣṇa, Arjuna will surely reach him alone.",
+  "tatparyam": "“అందుకే ఎప్పుడూ నన్ను తలచుకుంటూ యుద్ధం చేయి. నీ మనస్సునూ బుద్ధినీ నాకు అర్పిస్తే నువ్వు తప్పకుండా నన్నే చేరుకుంటావు” అని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.",
+  "note": "The two imperatives, anusmara and yudhya, give Arjuna two things to do together. Verse 3.30 likewise pairs offering one’s actions to Kṛṣṇa with fighting."
+ },
+ {
+  "id": "bg8-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అభ్యాసయోగయుక్తేన చేతసా నాన్యగామినా",
+    "iast": "abhyāsayogayuktena cetasā nānyagāminā",
+    "meaning": "With a mind steadied by repeated practice and turning nowhere else…"
+   },
+   {
+    "te": "పరమం పురుషం దివ్యం యాతి పార్థానుచింతయన్",
+    "iast": "paramaṁ puruṣaṁ divyaṁ yāti pārthānucintayan",
+    "meaning": "…one reaches the divine, supreme puruṣa, O Pārtha (Arjuna), by keeping him in mind."
+   }
+  ],
+  "words": [
+   {
+    "te": "అభ్యాస యోగ యుక్తేన",
+    "iast": "abhyāsa-yoga-yuktena",
+    "meaning": "steadied by the discipline of practice"
+   },
+   {
+    "te": "చేతసా",
+    "iast": "cetasā",
+    "meaning": "with the mind"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "అన్య గామినా",
+    "iast": "anya-gāminā",
+    "meaning": "going elsewhere"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "supreme"
+   },
+   {
+    "te": "పురుషమ్",
+    "iast": "puruṣam",
+    "meaning": "the person; the conscious being"
+   },
+   {
+    "te": "దివ్యమ్",
+    "iast": "divyam",
+    "meaning": "divine"
+   },
+   {
+    "te": "యాతి",
+    "iast": "yāti",
+    "meaning": "reaches"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "అనుచింతయన్",
+    "iast": "anucintayan",
+    "meaning": "keeping in mind"
+   }
+  ],
+  "summary": "Kṛṣṇa explains how sustained practice makes undistracted remembrance possible. A person who keeps the mind steadily on the supreme puruṣa reaches him.",
+  "tatparyam": "మళ్లీ మళ్లీ సాధన చేయడంతో మనస్సు మరో వైపుకు వెళ్లకుండా నిలుస్తుంది. అలాంటి మనస్సుతో దివ్యుడైన పరమ పురుషుడినే తలచుకుంటూ ఉండేవారు ఆయనను చేరుకుంటారని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Abhyāsa is repeated practice. In 6.26, that practice takes the form of drawing the mind back whenever it wanders."
+ },
+ {
+  "id": "bg8-09",
+  "num": 9,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "కవిం పురాణమనుశాసితారమణోరణీయాంసమనుస్మరేద్యః",
+    "iast": "kaviṁ purāṇamanuśāsitāramaṇoraṇīyāṁsamanusmaredyaḥ",
+    "meaning": "Whoever remembers the seer, the ancient one, the ruler, subtler than the smallest…"
+   },
+   {
+    "te": "సర్వస్య ధాతారమచింత్యరూపమాదిత్యవర్ణం తమసః పరస్తాత్",
+    "iast": "sarvasya dhātāramacintyarūpamādityavarṇaṁ tamasaḥ parastāt",
+    "meaning": "…the sustainer of all, whose form is beyond thought, radiant as the sun and beyond darkness…"
+   }
+  ],
+  "words": [
+   {
+    "te": "కవిమ్",
+    "iast": "kavim",
+    "meaning": "the seer; the one who sees all"
+   },
+   {
+    "te": "పురాణమ్",
+    "iast": "purāṇam",
+    "meaning": "the ancient one"
+   },
+   {
+    "te": "అనుశాసితారమ్",
+    "iast": "anuśāsitāram",
+    "meaning": "the ruler; the one who directs all"
+   },
+   {
+    "te": "అణోః",
+    "iast": "aṇoḥ",
+    "meaning": "than the smallest particle"
+   },
+   {
+    "te": "అణీయాంసమ్",
+    "iast": "aṇīyāṁsam",
+    "meaning": "subtler; smaller"
+   },
+   {
+    "te": "అనుస్మరేత్",
+    "iast": "anusmaret",
+    "meaning": "should remember; should keep in mind"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "సర్వస్య",
+    "iast": "sarvasya",
+    "meaning": "of all"
+   },
+   {
+    "te": "ధాతారమ్",
+    "iast": "dhātāram",
+    "meaning": "the sustainer"
+   },
+   {
+    "te": "అచింత్య రూపమ్",
+    "iast": "acintya-rūpam",
+    "meaning": "whose form is beyond thought"
+   },
+   {
+    "te": "ఆదిత్య వర్ణమ్",
+    "iast": "āditya-varṇam",
+    "meaning": "radiant as the sun"
+   },
+   {
+    "te": "తమసః",
+    "iast": "tamasaḥ",
+    "meaning": "of darkness"
+   },
+   {
+    "te": "పరస్తాత్",
+    "iast": "parastāt",
+    "meaning": "beyond"
+   }
+  ],
+  "summary": "Kṛṣṇa describes the one to be remembered through a series of images and qualities, from his subtlety to his radiance. The sentence continues in 8.10 with what happens to the person who remembers him.",
+  "tatparyam": "అన్నీ తెలిసినవాడూ, ఆదినుంచీ ఉన్నవాడూ, అన్నిటినీ నడిపించేవాడూ అయిన పరమ పురుషుడిని తలచుకోవడం గురించి శ్రీకృష్ణుడు చెబుతున్నాడు. ఆయన అతి సూక్ష్మమైనదానికంటే సూక్ష్మమైనవాడు, అన్నిటికీ ఆధారం, ఊహకు అందని రూపం ఉన్నవాడు. ఆయన సూర్యుడిలా ప్రకాశిస్తాడు, చీకటికి ఆవల ఉంటాడు.",
+  "note": "Kavi here means a seer, someone with far-reaching insight. The first Triṣṭubh verse of the chapter extends its description across both printed lines and into 8.10."
+ },
+ {
+  "id": "bg8-10",
+  "num": 10,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "ప్రయాణకాలే మనసాచలేన భక్త్యా యుక్తో యోగబలేన చైవ",
+    "iast": "prayāṇakāle manasācalena bhaktyā yukto yogabalena caiva",
+    "meaning": "…at the time of death, with a steady mind, filled with devotion and with the strength of yoga…"
+   },
+   {
+    "te": "భ్రువోర్మధ్యే ప్రాణమావేశ్య సమ్యక్ స తం పరం పురుషముపైతి దివ్యమ్",
+    "iast": "bhruvormadhye prāṇamāveśya samyak sa taṁ paraṁ puruṣamupaiti divyam",
+    "meaning": "…having properly placed the vital breath between the eyebrows, reaches that divine, supreme puruṣa."
+   }
+  ],
+  "words": [
+   {
+    "te": "ప్రయాణ కాలే",
+    "iast": "prayāṇa-kāle",
+    "meaning": "at the time of departure; at death"
+   },
+   {
+    "te": "మనసా",
+    "iast": "manasā",
+    "meaning": "with the mind"
+   },
+   {
+    "te": "అచలేన",
+    "iast": "acalena",
+    "meaning": "unmoving; steady"
+   },
+   {
+    "te": "భక్త్యా",
+    "iast": "bhaktyā",
+    "meaning": "with devotion"
+   },
+   {
+    "te": "యుక్తః",
+    "iast": "yuktaḥ",
+    "meaning": "endowed; joined"
+   },
+   {
+    "te": "యోగ బలేన",
+    "iast": "yoga-balena",
+    "meaning": "with the strength of yoga"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; as well"
+   },
+   {
+    "te": "భ్రువోః",
+    "iast": "bhruvoḥ",
+    "meaning": "of the two eyebrows"
+   },
+   {
+    "te": "మధ్యే",
+    "iast": "madhye",
+    "meaning": "between"
+   },
+   {
+    "te": "ప్రాణమ్",
+    "iast": "prāṇam",
+    "meaning": "the vital breath"
+   },
+   {
+    "te": "ఆవేశ్య",
+    "iast": "āveśya",
+    "meaning": "having directed; having placed"
+   },
+   {
+    "te": "సమ్యక్",
+    "iast": "samyak",
+    "meaning": "properly"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "that"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "supreme"
+   },
+   {
+    "te": "పురుషమ్",
+    "iast": "puruṣam",
+    "meaning": "the person; the conscious being"
+   },
+   {
+    "te": "ఉపైతి",
+    "iast": "upaiti",
+    "meaning": "reaches"
+   },
+   {
+    "te": "దివ్యమ్",
+    "iast": "divyam",
+    "meaning": "divine"
+   }
+  ],
+  "summary": "The sentence begun in 8.9 concludes with the attainment of the supreme puruṣa. Kṛṣṇa describes devotion, a steady mind, and the placing of the vital breath between the eyebrows at death.",
+  "tatparyam": "మరణ సమయంలో ఎవరు మనస్సును స్థిరంగా ఉంచి, భక్తితో ఆయనను తలచుకుంటూ, యోగ సాధన బలంతో ప్రాణాన్ని కనుబొమ్మల మధ్య సరిగా నిలుపుతారో, వారు ఆ దివ్యుడైన పరమ పురుషుడిని చేరుకుంటారు.",
+  "note": "The final quarter, beginning sa taṁ, has twelve syllables. The other three quarters of this Triṣṭubh stanza each have eleven."
+ },
+ {
+  "id": "bg8-11",
+  "num": 11,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "యదక్షరం వేదవిదో వదంతి విశంతి యద్యతయో వీతరాగాః",
+    "iast": "yadakṣaraṁ vedavido vadanti viśanti yadyatayo vītarāgāḥ",
+    "meaning": "What the knowers of the Vedas call imperishable, what ascetics free of attachment enter…"
+   },
+   {
+    "te": "యదిచ్ఛంతో బ్రహ్మచర్యం చరంతి తత్తే పదం సంగ్రహేణ ప్రవక్ష్యే",
+    "iast": "yadicchanto brahmacaryaṁ caranti tatte padaṁ saṅgraheṇa pravakṣye",
+    "meaning": "…and what seekers live a life of brahmacarya to attain, that goal I will explain to you briefly."
+   }
+  ],
+  "words": [
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "what; that which"
+   },
+   {
+    "te": "అక్షరమ్",
+    "iast": "akṣaram",
+    "meaning": "imperishable"
+   },
+   {
+    "te": "వేద విదః",
+    "iast": "veda-vidaḥ",
+    "meaning": "knowers of the Vedas"
+   },
+   {
+    "te": "వదంతి",
+    "iast": "vadanti",
+    "meaning": "call; speak of"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "enter"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "what; that which"
+   },
+   {
+    "te": "యతయః",
+    "iast": "yatayaḥ",
+    "meaning": "ascetics; disciplined seekers"
+   },
+   {
+    "te": "వీత రాగాః",
+    "iast": "vīta-rāgāḥ",
+    "meaning": "free from attachment"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "what; that which"
+   },
+   {
+    "te": "ఇచ్ఛంతః",
+    "iast": "icchantaḥ",
+    "meaning": "desiring"
+   },
+   {
+    "te": "బ్రహ్మ చర్యమ్",
+    "iast": "brahma-caryam",
+    "meaning": "a disciplined life of celibacy"
+   },
+   {
+    "te": "చరంతి",
+    "iast": "caranti",
+    "meaning": "practise; live"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "పదమ్",
+    "iast": "padam",
+    "meaning": "goal; state"
+   },
+   {
+    "te": "సంగ్రహేణ",
+    "iast": "saṅgraheṇa",
+    "meaning": "briefly; in outline"
+   },
+   {
+    "te": "ప్రవక్ష్యే",
+    "iast": "pravakṣye",
+    "meaning": "I will explain"
+   }
+  ],
+  "summary": "Kṛṣṇa introduces the imperishable as a goal named by Vedic scholars, entered by ascetics free of attachment, and sought through brahmacarya. He then promises to describe it briefly.",
+  "tatparyam": "వేదాలు తెలిసినవారు నశించనిదని చెప్పే గమ్యాన్ని కోరికలు వదులుకున్న తపస్వులు చేరుకుంటారు. ఆ గమ్యాన్ని చేరుకోవాలని కొందరు బ్రహ్మచర్యం పాటిస్తారు. దాని గురించి క్లుప్తంగా చెబుతానని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.",
+  "note": "Brahmacarya is a disciplined way of life that includes celibacy. In 6.14, the same term appears as a commitment kept by the person practising meditation."
+ },
+ {
+  "id": "bg8-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సర్వద్వారాణి సంయమ్య మనో హృది నిరుధ్య చ",
+    "iast": "sarvadvārāṇi saṁyamya mano hṛdi nirudhya ca",
+    "meaning": "Having closed all the gates and held the mind in the heart…"
+   },
+   {
+    "te": "మూర్ధ్న్యాధాయాత్మనః ప్రాణమాస్థితో యోగధారణామ్",
+    "iast": "mūrdhnyādhāyātmanaḥ prāṇamāsthito yogadhāraṇām",
+    "meaning": "…having placed one’s vital breath at the crown of the head and settled into yogic concentration…"
+   }
+  ],
+  "words": [
+   {
+    "te": "సర్వ ద్వారాణి",
+    "iast": "sarva-dvārāṇi",
+    "meaning": "all the gates; all the sensory openings"
+   },
+   {
+    "te": "సంయమ్య",
+    "iast": "saṁyamya",
+    "meaning": "having restrained; having closed"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "the mind"
+   },
+   {
+    "te": "హృది",
+    "iast": "hṛdi",
+    "meaning": "in the heart"
+   },
+   {
+    "te": "నిరుధ్య",
+    "iast": "nirudhya",
+    "meaning": "having held in place"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మూర్ధ్ని",
+    "iast": "mūrdhni",
+    "meaning": "at the crown of the head"
+   },
+   {
+    "te": "ఆధాయ",
+    "iast": "ādhāya",
+    "meaning": "having placed"
+   },
+   {
+    "te": "ఆత్మనః",
+    "iast": "ātmanaḥ",
+    "meaning": "one’s own"
+   },
+   {
+    "te": "ప్రాణమ్",
+    "iast": "prāṇam",
+    "meaning": "the vital breath"
+   },
+   {
+    "te": "ఆస్థితః",
+    "iast": "āsthitaḥ",
+    "meaning": "having settled into"
+   },
+   {
+    "te": "యోగ ధారణామ్",
+    "iast": "yoga-dhāraṇām",
+    "meaning": "steadiness in yogic concentration"
+   }
+  ],
+  "summary": "Kṛṣṇa describes drawing in the senses, holding the mind in the heart, and placing the vital breath at the crown of the head. The account of this concentration continues in 8.13.",
+  "tatparyam": "ఇంద్రియాల ద్వారాలన్నీ మూసుకుని, మనస్సును హృదయంలో నిలిపి, ప్రాణాన్ని తల పైభాగంలో ఉంచి యోగంలో ఏకాగ్రంగా ఉన్నవారి గురించి శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The “gates” are the openings through which the senses engage with the world. Verse 5.13 also depicts the body as a place with gates, calling it a nine-gated city."
+ },
+ {
+  "id": "bg8-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఓమిత్యేకాక్షరం బ్రహ్మ వ్యాహరన్మామనుస్మరన్",
+    "iast": "omityekākṣaraṁ brahma vyāharanmāmanusmaran",
+    "meaning": "…uttering oṁ, the single syllable that stands for brahman, and remembering me…"
+   },
+   {
+    "te": "యః ప్రయాతి త్యజందేహం స యాతి పరమాం గతిమ్",
+    "iast": "yaḥ prayāti tyajandehaṁ sa yāti paramāṁ gatim",
+    "meaning": "…whoever departs, leaving the body, reaches the highest goal."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఓమ్",
+    "iast": "om",
+    "meaning": "the sacred sound oṁ"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marks the sound just quoted"
+   },
+   {
+    "te": "ఏక అక్షరమ్",
+    "iast": "eka-akṣaram",
+    "meaning": "the single syllable"
+   },
+   {
+    "te": "బ్రహ్మ",
+    "iast": "brahma",
+    "meaning": "brahman"
+   },
+   {
+    "te": "వ్యాహరన్",
+    "iast": "vyāharan",
+    "meaning": "uttering"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "అనుస్మరన్",
+    "iast": "anusmaran",
+    "meaning": "remembering"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "ప్రయాతి",
+    "iast": "prayāti",
+    "meaning": "departs"
+   },
+   {
+    "te": "త్యజన్",
+    "iast": "tyajan",
+    "meaning": "leaving"
+   },
+   {
+    "te": "దేహమ్",
+    "iast": "deham",
+    "meaning": "the body"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "యాతి",
+    "iast": "yāti",
+    "meaning": "reaches"
+   },
+   {
+    "te": "పరమామ్",
+    "iast": "paramām",
+    "meaning": "highest"
+   },
+   {
+    "te": "గతిమ్",
+    "iast": "gatim",
+    "meaning": "goal; destination"
+   }
+  ],
+  "summary": "Kṛṣṇa completes the description begun in 8.12. One who leaves the body while uttering oṁ and remembering him reaches the highest goal.",
+  "tatparyam": "బ్రహ్మాన్ని సూచించే ఒకే అక్షరం ఓంకారం. మరణ సమయంలో ఓంకారాన్ని ఉచ్చరిస్తూ శ్రీకృష్ణుడిని తలచుకుంటూ శరీరాన్ని విడిచేవారు పరమ గమ్యాన్ని చేరుకుంటారు.",
+  "note": "Akṣara can mean both “syllable” and “imperishable.” In ekākṣaram it counts oṁ as a single syllable. In 8.11 the same word describes what endures."
+ },
+ {
+  "id": "bg8-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనన్యచేతాః సతతం యో మాం స్మరతి నిత్యశః",
+    "iast": "ananyacetāḥ satataṁ yo māṁ smarati nityaśaḥ",
+    "meaning": "Whoever remembers me constantly, day after day, with a mind turned to me alone…"
+   },
+   {
+    "te": "తస్యాహం సులభః పార్థ నిత్యయుక్తస్య యోగినః",
+    "iast": "tasyāhaṁ sulabhaḥ pārtha nityayuktasya yoginaḥ",
+    "meaning": "…for that ever-steadfast yogin, O Pārtha (Arjuna), I am easy to reach."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనన్య చేతాః",
+    "iast": "ananya-cetāḥ",
+    "meaning": "whose mind is fixed on one alone"
+   },
+   {
+    "te": "సతతమ్",
+    "iast": "satatam",
+    "meaning": "continually"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "స్మరతి",
+    "iast": "smarati",
+    "meaning": "remembers"
+   },
+   {
+    "te": "నిత్యశః",
+    "iast": "nityaśaḥ",
+    "meaning": "always; day after day"
+   },
+   {
+    "te": "తస్య",
+    "iast": "tasya",
+    "meaning": "for that person"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I; Kṛṣṇa as the speaker"
+   },
+   {
+    "te": "సులభః",
+    "iast": "sulabhaḥ",
+    "meaning": "easy to reach"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "నిత్య యుక్తస్య",
+    "iast": "nitya-yuktasya",
+    "meaning": "who is always steadfast"
+   },
+   {
+    "te": "యోగినః",
+    "iast": "yoginaḥ",
+    "meaning": "for the yogin"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from the final moment to the daily practice of remembrance. He says he is easy to reach for the yogin who keeps the mind steadily on him.",
+  "tatparyam": "“మనస్సు వేరే దేనిమీదా పెట్టకుండా ఎప్పుడూ నన్నే తలచుకుంటూ ఉండే యోగి నన్ను సులభంగా చేరుకుంటాడు” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Satatam and nityaśaḥ both express continuity. Their repetition puts emphasis on steady remembrance and echoes the instruction to remember Kṛṣṇa at all times in 8.7."
+ },
+ {
+  "id": "bg8-15",
+  "num": 15,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మాముపేత్య పునర్జన్మ దుఃఖాలయమశాశ్వతమ్",
+    "iast": "māmupetya punarjanma duḥkhālayamaśāśvatam",
+    "meaning": "After they reach me, rebirth, a fleeting abode of suffering…"
+   },
+   {
+    "te": "నాప్నువంతి మహాత్మానః సంసిద్ధిం పరమాం గతాః",
+    "iast": "nāpnuvanti mahātmānaḥ saṁsiddhiṁ paramāṁ gatāḥ",
+    "meaning": "…no longer comes to those great souls who have attained the highest perfection."
+   }
+  ],
+  "words": [
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఉపేత్య",
+    "iast": "upetya",
+    "meaning": "having reached"
+   },
+   {
+    "te": "పునర్ జన్మ",
+    "iast": "punar-janma",
+    "meaning": "rebirth"
+   },
+   {
+    "te": "దుఃఖ ఆలయమ్",
+    "iast": "duḥkha-ālayam",
+    "meaning": "an abode of suffering"
+   },
+   {
+    "te": "అశాశ్వతమ్",
+    "iast": "aśāśvatam",
+    "meaning": "impermanent"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ఆప్నువంతి",
+    "iast": "āpnuvanti",
+    "meaning": "they come to; they undergo"
+   },
+   {
+    "te": "మహా ఆత్మానః",
+    "iast": "mahā-ātmānaḥ",
+    "meaning": "great souls"
+   },
+   {
+    "te": "సంసిద్ధిమ్",
+    "iast": "saṁsiddhim",
+    "meaning": "perfection; fulfilment"
+   },
+   {
+    "te": "పరమామ్",
+    "iast": "paramām",
+    "meaning": "highest"
+   },
+   {
+    "te": "గతాః",
+    "iast": "gatāḥ",
+    "meaning": "having attained"
+   }
+  ],
+  "summary": "Kṛṣṇa explains what reaching him means for the yogin described in 8.14. Those who attain the highest perfection are free from rebirth, which he describes as impermanent and bound up with suffering.",
+  "tatparyam": "“నన్ను చేరి పరమ సిద్ధిని పొందిన మహాత్ములకు పునర్జన్మ ఉండదు. దుఃఖానికి నిలయమైన ఆ పునర్జన్మ శాశ్వతం కాదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Punar-janma means “birth again.” Verses 8.23–8.26 take up the same idea through the language of return and no return."
+ },
+ {
+  "id": "bg8-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆబ్రహ్మభువనాల్లోకాః పునరావర్తినోఽర్జున",
+    "iast": "ābrahmabhuvanāllokāḥ punarāvartino'rjuna",
+    "meaning": "O Arjuna, from all worlds, up to and including Brahmā’s world, there is return."
+   },
+   {
+    "te": "మాముపేత్య తు కౌంతేయ పునర్జన్మ న విద్యతే",
+    "iast": "māmupetya tu kaunteya punarjanma na vidyate",
+    "meaning": "But on reaching me, O Kaunteya (Arjuna), there is no rebirth."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆ",
+    "iast": "ā",
+    "meaning": "up to and including"
+   },
+   {
+    "te": "బ్రహ్మ భువనాత్",
+    "iast": "brahma-bhuvanāt",
+    "meaning": "from the world of Brahmā"
+   },
+   {
+    "te": "లోకాః",
+    "iast": "lokāḥ",
+    "meaning": "worlds; realms"
+   },
+   {
+    "te": "పునర్ ఆవర్తినః",
+    "iast": "punar-āvartinaḥ",
+    "meaning": "from which one returns again"
+   },
+   {
+    "te": "అర్జున",
+    "iast": "arjuna",
+    "meaning": "O Arjuna"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఉపేత్య",
+    "iast": "upetya",
+    "meaning": "having reached"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī, Arjuna"
+   },
+   {
+    "te": "పునర్ జన్మ",
+    "iast": "punar-janma",
+    "meaning": "rebirth"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "విద్యతే",
+    "iast": "vidyate",
+    "meaning": "there is; occurs"
+   }
+  ],
+  "summary": "Kṛṣṇa extends the question of rebirth to all worlds, including the world of Brahmā. Even that world is subject to return, while reaching Kṛṣṇa ends rebirth.",
+  "tatparyam": "బ్రహ్మదేవుడి లోకంతో సహా ఏ లోకానికి వెళ్లినా అక్కడి నుంచి తిరిగి రావాల్సిందే. “అర్జునా, నన్ను చేరినవారికి మాత్రం పునర్జన్మ ఉండదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Brahmā is the creator whose world is named here. Brahman is the imperishable reality spoken of in 8.3. The next verse describes Brahmā’s day and night."
+ },
+ {
+  "id": "bg8-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సహస్రయుగపర్యంతమహర్యద్బ్రహ్మణో విదుః",
+    "iast": "sahasrayugaparyantamaharyadbrahmaṇo viduḥ",
+    "meaning": "Those who know that a day of Brahmā lasts for a thousand yuga cycles…"
+   },
+   {
+    "te": "రాత్రిం యుగసహస్రాంతాం తేఽహోరాత్రవిదో జనాః",
+    "iast": "rātriṁ yugasahasrāntāṁ te'horātravido janāḥ",
+    "meaning": "…and that his night lasts for a thousand yuga cycles, understand day and night."
+   }
+  ],
+  "words": [
+   {
+    "te": "సహస్ర యుగ పర్యంతమ్",
+    "iast": "sahasra-yuga-paryantam",
+    "meaning": "lasting a thousand yuga cycles"
+   },
+   {
+    "te": "అహః",
+    "iast": "ahaḥ",
+    "meaning": "a day; daytime"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "that which"
+   },
+   {
+    "te": "బ్రహ్మణః",
+    "iast": "brahmaṇaḥ",
+    "meaning": "of Brahmā"
+   },
+   {
+    "te": "విదుః",
+    "iast": "viduḥ",
+    "meaning": "they know"
+   },
+   {
+    "te": "రాత్రిమ్",
+    "iast": "rātrim",
+    "meaning": "night"
+   },
+   {
+    "te": "యుగ సహస్ర అంతామ్",
+    "iast": "yuga-sahasra-antām",
+    "meaning": "lasting a thousand yuga cycles"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "those"
+   },
+   {
+    "te": "అహో రాత్ర విదః",
+    "iast": "aho-rātra-vidaḥ",
+    "meaning": "knowers of day and night"
+   },
+   {
+    "te": "జనాః",
+    "iast": "janāḥ",
+    "meaning": "people"
+   }
+  ],
+  "summary": "Kṛṣṇa measures the day and night of Brahmā in cosmic cycles. Each lasts a thousand yuga cycles, setting the scale for the emergence and dissolution described next.",
+  "tatparyam": "బ్రహ్మదేవుడి పగలు వెయ్యి యుగచక్రాల పాటు ఉంటుంది. ఆయన రాత్రి కూడా అంతే. ఈ లెక్క తెలిసినవారే పగలూ రాత్రీ తెలిసినవారని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "In the traditional reckoning, the yuga counted here is a cycle of four ages. A thousand such cycles make one day of Brahmā, and his night is equally long."
+ },
+ {
+  "id": "bg8-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అవ్యక్తాద్వ్యక్తయః సర్వాః ప్రభవంత్యహరాగమే",
+    "iast": "avyaktādvyaktayaḥ sarvāḥ prabhavantyaharāgame",
+    "meaning": "At the coming of day, all manifest forms arise from the unmanifest."
+   },
+   {
+    "te": "రాత్ర్యాగమే ప్రలీయంతే తత్రైవావ్యక్తసంజ్ఞకే",
+    "iast": "rātryāgame pralīyante tatraivāvyaktasañjñake",
+    "meaning": "At the coming of night, they dissolve into that very state called the unmanifest."
+   }
+  ],
+  "words": [
+   {
+    "te": "అవ్యక్తాత్",
+    "iast": "avyaktāt",
+    "meaning": "from the unmanifest"
+   },
+   {
+    "te": "వ్యక్తయః",
+    "iast": "vyaktayaḥ",
+    "meaning": "manifest forms"
+   },
+   {
+    "te": "సర్వాః",
+    "iast": "sarvāḥ",
+    "meaning": "all"
+   },
+   {
+    "te": "ప్రభవంతి",
+    "iast": "prabhavanti",
+    "meaning": "arise; come into being"
+   },
+   {
+    "te": "అహర్ ఆగమే",
+    "iast": "ahar-āgame",
+    "meaning": "at the coming of day"
+   },
+   {
+    "te": "రాత్రి ఆగమే",
+    "iast": "rātri-āgame",
+    "meaning": "at the coming of night"
+   },
+   {
+    "te": "ప్రలీయంతే",
+    "iast": "pralīyante",
+    "meaning": "they dissolve"
+   },
+   {
+    "te": "తత్ర",
+    "iast": "tatra",
+    "meaning": "into that"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "very; precisely"
+   },
+   {
+    "te": "అవ్యక్త సంజ్ఞకే",
+    "iast": "avyakta-sañjñake",
+    "meaning": "called the unmanifest"
+   }
+  ],
+  "summary": "Kṛṣṇa describes what happens when Brahmā’s day and night begin. Manifest forms emerge at daybreak and dissolve back into the same unmanifest state at nightfall.",
+  "tatparyam": "బ్రహ్మదేవుడి పగలు మొదలవగానే అన్ని రూపాలూ అవ్యక్త స్థితి నుంచి వెలువడతాయి. రాత్రి మొదలవగానే అవన్నీ తిరిగి అదే అవ్యక్త స్థితిలో కలిసిపోతాయి.",
+  "note": "Vyakta refers to what has taken manifest form, and avyakta to what is unmanifest. Verse 8.20 uses avyakta again for an eternal reality beyond the source described here."
+ },
+ {
+  "id": "bg8-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "భూతగ్రామః స ఏవాయం భూత్వా భూత్వా ప్రలీయతే",
+    "iast": "bhūtagrāmaḥ sa evāyaṁ bhūtvā bhūtvā pralīyate",
+    "meaning": "This very same multitude of beings comes into existence over and over and dissolves…"
+   },
+   {
+    "te": "రాత్ర్యాగమేఽవశః పార్థ ప్రభవత్యహరాగమే",
+    "iast": "rātryāgame'vaśaḥ pārtha prabhavatyaharāgame",
+    "meaning": "…at nightfall and comes forth at daybreak, O Pārtha (Arjuna), with no control over either."
+   }
+  ],
+  "words": [
+   {
+    "te": "భూత గ్రామః",
+    "iast": "bhūta-grāmaḥ",
+    "meaning": "the multitude of beings"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "very; same"
+   },
+   {
+    "te": "అయమ్",
+    "iast": "ayam",
+    "meaning": "this"
+   },
+   {
+    "te": "భూత్వా",
+    "iast": "bhūtvā",
+    "meaning": "having come into being"
+   },
+   {
+    "te": "భూత్వా",
+    "iast": "bhūtvā",
+    "meaning": "with the first bhūtvā, again and again"
+   },
+   {
+    "te": "ప్రలీయతే",
+    "iast": "pralīyate",
+    "meaning": "dissolves"
+   },
+   {
+    "te": "రాత్రి ఆగమే",
+    "iast": "rātri-āgame",
+    "meaning": "at the coming of night"
+   },
+   {
+    "te": "అవశః",
+    "iast": "avaśaḥ",
+    "meaning": "powerless; beyond its own control"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "ప్రభవతి",
+    "iast": "prabhavati",
+    "meaning": "arises; comes into being"
+   },
+   {
+    "te": "అహర్ ఆగమే",
+    "iast": "ahar-āgame",
+    "meaning": "at the coming of day"
+   }
+  ],
+  "summary": "The same multitude of beings emerges and dissolves repeatedly with Brahmā’s day and night. Kṛṣṇa describes the beings as subject to this cycle beyond their own control.",
+  "tatparyam": "అవే జీవరాశులు పగలు రాగానే మళ్లీ మళ్లీ పుట్టుకొస్తాయి. రాత్రి రాగానే అవి లయమవుతాయి. “అర్జునా, ఇలా పుట్టడమూ లయమవడమూ వాటి చేతుల్లో లేదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The repeated bhūtvā bhūtvā gives the rhythm of a process that keeps happening. Bhūta-grāma is a whole multitude of beings, including those that move and those that stay rooted."
+ },
+ {
+  "id": "bg8-20",
+  "num": 20,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పరస్తస్మాత్తు భావోఽన్యోఽవ్యక్తోఽవ్యక్తాత్సనాతనః",
+    "iast": "parastasmāttu bhāvo'nyo'vyakto'vyaktātsanātanaḥ",
+    "meaning": "Beyond that unmanifest is another reality, itself unmanifest and eternal…"
+   },
+   {
+    "te": "యః స సర్వేషు భూతేషు నశ్యత్సు న వినశ్యతి",
+    "iast": "yaḥ sa sarveṣu bhūteṣu naśyatsu na vinaśyati",
+    "meaning": "…which does not perish when all beings perish."
+   }
+  ],
+  "words": [
+   {
+    "te": "పరః",
+    "iast": "paraḥ",
+    "meaning": "beyond; higher"
+   },
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "than that"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but"
+   },
+   {
+    "te": "భావః",
+    "iast": "bhāvaḥ",
+    "meaning": "reality; state of being"
+   },
+   {
+    "te": "అన్యః",
+    "iast": "anyaḥ",
+    "meaning": "another"
+   },
+   {
+    "te": "అవ్యక్తః",
+    "iast": "avyaktaḥ",
+    "meaning": "unmanifest"
+   },
+   {
+    "te": "అవ్యక్తాత్",
+    "iast": "avyaktāt",
+    "meaning": "than the unmanifest"
+   },
+   {
+    "te": "సనాతనః",
+    "iast": "sanātanaḥ",
+    "meaning": "eternal"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "which"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that one"
+   },
+   {
+    "te": "సర్వేషు",
+    "iast": "sarveṣu",
+    "meaning": "in all; with all"
+   },
+   {
+    "te": "భూతేషు",
+    "iast": "bhūteṣu",
+    "meaning": "beings"
+   },
+   {
+    "te": "నశ్యత్సు",
+    "iast": "naśyatsu",
+    "meaning": "when they perish"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "వినశ్యతి",
+    "iast": "vinaśyati",
+    "meaning": "perishes"
+   }
+  ],
+  "summary": "After describing the emergence and dissolution of beings, Kṛṣṇa speaks of another unmanifest reality beyond their source. It remains even when all beings perish.",
+  "tatparyam": "జీవరాశులు పుట్టి మళ్లీ కలిసిపోయే ఆ అవ్యక్త స్థితికి అవతల ఇంకొక అవ్యక్త తత్త్వం ఉంది. అది శాశ్వతం. జీవులన్నీ నశించినా అది నశించదని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Paraḥ, “beyond,” connects to avyaktāt, “than the unmanifest.” The other occurrence, avyaktaḥ, describes the reality that remains through dissolution."
+ },
+ {
+  "id": "bg8-21",
+  "num": 21,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అవ్యక్తోఽక్షర ఇత్యుక్తస్తమాహుః పరమాం గతిమ్",
+    "iast": "avyakto'kṣara ityuktastamāhuḥ paramāṁ gatim",
+    "meaning": "The unmanifest is called “imperishable.” They call it the highest goal…"
+   },
+   {
+    "te": "యం ప్రాప్య న నివర్తంతే తద్ధామ పరమం మమ",
+    "iast": "yaṁ prāpya na nivartante taddhāma paramaṁ mama",
+    "meaning": "…and those who reach it do not return. That is my highest abode."
+   }
+  ],
+  "words": [
+   {
+    "te": "అవ్యక్తః",
+    "iast": "avyaktaḥ",
+    "meaning": "unmanifest"
+   },
+   {
+    "te": "అక్షరః",
+    "iast": "akṣaraḥ",
+    "meaning": "imperishable"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marks the terms just used"
+   },
+   {
+    "te": "ఉక్తః",
+    "iast": "uktaḥ",
+    "meaning": "called; spoken of"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "it; that"
+   },
+   {
+    "te": "ఆహుః",
+    "iast": "āhuḥ",
+    "meaning": "they call; they say"
+   },
+   {
+    "te": "పరమామ్",
+    "iast": "paramām",
+    "meaning": "highest"
+   },
+   {
+    "te": "గతిమ్",
+    "iast": "gatim",
+    "meaning": "goal; destination"
+   },
+   {
+    "te": "యమ్",
+    "iast": "yam",
+    "meaning": "which"
+   },
+   {
+    "te": "ప్రాప్య",
+    "iast": "prāpya",
+    "meaning": "having reached"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "నివర్తంతే",
+    "iast": "nivartante",
+    "meaning": "they return"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "ధామ",
+    "iast": "dhāma",
+    "meaning": "abode"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "highest"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my"
+   }
+  ],
+  "summary": "Kṛṣṇa calls the eternal unmanifest the imperishable goal and identifies it as his highest abode. Reaching it ends the return to birth described earlier.",
+  "tatparyam": "“అవ్యక్తమనీ, అక్షరమనీ పిలిచే ఆ నశించని తత్త్వమే పరమ గమ్యం. దాన్ని చేరినవారు తిరిగి రారు. అదే నా పరమ స్థానం” అని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.",
+  "note": "Śaṅkara identifies the imperishable of 8.20–8.21 with supreme brahman, and Madhva identifies it here with Viṣṇu. Rāmānuja understands it as the individual Self in its liberated state."
+ },
+ {
+  "id": "bg8-22",
+  "num": 22,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పురుషః స పరః పార్థ భక్త్యా లభ్యస్త్వనన్యయా",
+    "iast": "puruṣaḥ sa paraḥ pārtha bhaktyā labhyastvananyayā",
+    "meaning": "But, O Pārtha (Arjuna), that supreme puruṣa can be reached through devotion to him alone…"
+   },
+   {
+    "te": "యస్యాంతఃస్థాని భూతాని యేన సర్వమిదం తతమ్",
+    "iast": "yasyāntaḥsthāni bhūtāni yena sarvamidaṁ tatam",
+    "meaning": "…the one in whom all beings dwell and who pervades all this."
+   }
+  ],
+  "words": [
+   {
+    "te": "పురుషః",
+    "iast": "puruṣaḥ",
+    "meaning": "the person; the conscious being"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that"
+   },
+   {
+    "te": "పరః",
+    "iast": "paraḥ",
+    "meaning": "supreme"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "భక్త్యా",
+    "iast": "bhaktyā",
+    "meaning": "through devotion"
+   },
+   {
+    "te": "లభ్యః",
+    "iast": "labhyaḥ",
+    "meaning": "attainable; to be reached"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; indeed"
+   },
+   {
+    "te": "అనన్యయా",
+    "iast": "ananyayā",
+    "meaning": "directed to him alone"
+   },
+   {
+    "te": "యస్య",
+    "iast": "yasya",
+    "meaning": "whose; of whom"
+   },
+   {
+    "te": "అంతః స్థాని",
+    "iast": "antaḥ-sthāni",
+    "meaning": "dwelling within"
+   },
+   {
+    "te": "భూతాని",
+    "iast": "bhūtāni",
+    "meaning": "beings"
+   },
+   {
+    "te": "యేన",
+    "iast": "yena",
+    "meaning": "by whom"
+   },
+   {
+    "te": "సర్వమ్",
+    "iast": "sarvam",
+    "meaning": "all"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "తతమ్",
+    "iast": "tatam",
+    "meaning": "pervaded; filled"
+   }
+  ],
+  "summary": "Kṛṣṇa presents single-minded devotion as the way to reach the supreme puruṣa. All beings dwell in him, and he pervades all that exists.",
+  "tatparyam": "“అర్జునా, ఆ పరమ పురుషుడిపైనే భక్తి ఉంచితే ఆయనను చేరుకోవచ్చు. జీవులన్నీ ఆయనలోనే ఉన్నాయి. ఆయన అంతటా వ్యాపించి ఉన్నాడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Ananyayā qualifies bhakti as devotion directed to one alone. It echoes ananya-cetāḥ in 8.14, where the yogin’s mind stays with Kṛṣṇa."
+ },
+ {
+  "id": "bg8-23",
+  "num": 23,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యత్ర కాలే త్వనావృత్తిమావృత్తిం చైవ యోగినః",
+    "iast": "yatra kāle tvanāvṛttimāvṛttiṁ caiva yoginaḥ",
+    "meaning": "There are times associated with no return and with return for yogins…"
+   },
+   {
+    "te": "ప్రయాతా యాంతి తం కాలం వక్ష్యామి భరతర్షభ",
+    "iast": "prayātā yānti taṁ kālaṁ vakṣyāmi bharatarṣabha",
+    "meaning": "…who depart and reach these outcomes. I will describe those times, O Bharatarṣabha (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "యత్ర",
+    "iast": "yatra",
+    "meaning": "at which; in which"
+   },
+   {
+    "te": "కాలే",
+    "iast": "kāle",
+    "meaning": "at the time"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "now; but"
+   },
+   {
+    "te": "అనావృత్తిమ్",
+    "iast": "anāvṛttim",
+    "meaning": "no return; freedom from rebirth"
+   },
+   {
+    "te": "ఆవృత్తిమ్",
+    "iast": "āvṛttim",
+    "meaning": "return; rebirth"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; as well"
+   },
+   {
+    "te": "యోగినః",
+    "iast": "yoginaḥ",
+    "meaning": "yogins"
+   },
+   {
+    "te": "ప్రయాతాః",
+    "iast": "prayātāḥ",
+    "meaning": "having departed"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they reach; they come to"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "that"
+   },
+   {
+    "te": "కాలమ్",
+    "iast": "kālam",
+    "meaning": "time"
+   },
+   {
+    "te": "వక్ష్యామి",
+    "iast": "vakṣyāmi",
+    "meaning": "I will describe"
+   },
+   {
+    "te": "భరత ఋషభ",
+    "iast": "bharata-ṛṣabha",
+    "meaning": "O foremost of the Bharatas, Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa introduces two courses that follow a yogin’s departure from the body. He prepares to describe the one associated with no return and the one that leads back to birth.",
+  "tatparyam": "“అర్జునా, యోగులు శరీరాన్ని విడిచాక ఒక మార్గంలో వెళ్తే తిరిగి రారు. మరో మార్గంలో వెళ్తే తిరిగి వస్తారు. ఆ రెండు మార్గాలను సూచించే కాలాల గురించి చెబుతాను” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "Kāla literally means “time.” Verses 8.24–8.26 describe the two courses using signs of time such as day, night, and the two halves of the lunar month."
+ },
+ {
+  "id": "bg8-24",
+  "num": 24,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అగ్నిర్జ్యోతిరహః శుక్లః షణ్మాసా ఉత్తరాయణమ్",
+    "iast": "agnirjyotirahaḥ śuklaḥ ṣaṇmāsā uttarāyaṇam",
+    "meaning": "Fire, light, day, the bright fortnight, the six months of the sun’s northward course…"
+   },
+   {
+    "te": "తత్ర ప్రయాతా గచ్ఛంతి బ్రహ్మ బ్రహ్మవిదో జనాః",
+    "iast": "tatra prayātā gacchanti brahma brahmavido janāḥ",
+    "meaning": "…by this route, those who depart knowing brahman reach brahman."
+   }
+  ],
+  "words": [
+   {
+    "te": "అగ్నిః",
+    "iast": "agniḥ",
+    "meaning": "fire"
+   },
+   {
+    "te": "జ్యోతిః",
+    "iast": "jyotiḥ",
+    "meaning": "light"
+   },
+   {
+    "te": "అహః",
+    "iast": "ahaḥ",
+    "meaning": "day; daylight"
+   },
+   {
+    "te": "శుక్లః",
+    "iast": "śuklaḥ",
+    "meaning": "the bright fortnight; the waxing moon"
+   },
+   {
+    "te": "షణ్ మాసాః",
+    "iast": "ṣaṇ-māsāḥ",
+    "meaning": "six months"
+   },
+   {
+    "te": "ఉత్తర అయనమ్",
+    "iast": "uttara-ayanam",
+    "meaning": "the sun’s northward course"
+   },
+   {
+    "te": "తత్ర",
+    "iast": "tatra",
+    "meaning": "there; by that path"
+   },
+   {
+    "te": "ప్రయాతాః",
+    "iast": "prayātāḥ",
+    "meaning": "having departed"
+   },
+   {
+    "te": "గచ్ఛంతి",
+    "iast": "gacchanti",
+    "meaning": "they go to; reach"
+   },
+   {
+    "te": "బ్రహ్మ",
+    "iast": "brahma",
+    "meaning": "brahman"
+   },
+   {
+    "te": "బ్రహ్మ విదః",
+    "iast": "brahma-vidaḥ",
+    "meaning": "knowers of brahman"
+   },
+   {
+    "te": "జనాః",
+    "iast": "janāḥ",
+    "meaning": "people"
+   }
+  ],
+  "summary": "Kṛṣṇa gives the signs of the bright path, from fire and daylight to the sun’s northward course. He says that those who depart on this path knowing brahman reach brahman.",
+  "tatparyam": "అగ్ని, వెలుగు, పగలు, శుక్లపక్షం, ఉత్తరాయణంలోని ఆరు నెలలు ఈ మార్గానికి గుర్తులు. బ్రహ్మం తెలిసినవారు శరీరాన్ని విడిచి ఈ మార్గంలో వెళ్తే బ్రహ్మాన్ని చేరుకుంటారు.",
+  "note": "The Chāndogya Upaniṣad 5.10.1–2 describes a parallel route through flame, day, the waxing fortnight, and the sun’s northward course. In a traditional reading of the Gītā, the signs name deities who preside over stages of the journey."
+ },
+ {
+  "id": "bg8-25",
+  "num": 25,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ధూమో రాత్రిస్తథా కృష్ణః షణ్మాసా దక్షిణాయనమ్",
+    "iast": "dhūmo rātristathā kṛṣṇaḥ ṣaṇmāsā dakṣiṇāyanam",
+    "meaning": "Smoke, night, the dark fortnight, the six months of the sun’s southward course…"
+   },
+   {
+    "te": "తత్ర చాంద్రమసం జ్యోతిర్యోగీ ప్రాప్య నివర్తతే",
+    "iast": "tatra cāndramasaṁ jyotiryogī prāpya nivartate",
+    "meaning": "…by this route, the yogin reaches the light of the moon and returns."
+   }
+  ],
+  "words": [
+   {
+    "te": "ధూమః",
+    "iast": "dhūmaḥ",
+    "meaning": "smoke"
+   },
+   {
+    "te": "రాత్రిః",
+    "iast": "rātriḥ",
+    "meaning": "night"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; also"
+   },
+   {
+    "te": "కృష్ణః",
+    "iast": "kṛṣṇaḥ",
+    "meaning": "the dark fortnight; the waning moon"
+   },
+   {
+    "te": "షణ్ మాసాః",
+    "iast": "ṣaṇ-māsāḥ",
+    "meaning": "six months"
+   },
+   {
+    "te": "దక్షిణ అయనమ్",
+    "iast": "dakṣiṇa-ayanam",
+    "meaning": "the sun’s southward course"
+   },
+   {
+    "te": "తత్ర",
+    "iast": "tatra",
+    "meaning": "there; by that path"
+   },
+   {
+    "te": "చాంద్రమసమ్",
+    "iast": "cāndramasam",
+    "meaning": "of the moon; lunar"
+   },
+   {
+    "te": "జ్యోతిః",
+    "iast": "jyotiḥ",
+    "meaning": "light"
+   },
+   {
+    "te": "యోగీ",
+    "iast": "yogī",
+    "meaning": "the yogin"
+   },
+   {
+    "te": "ప్రాప్య",
+    "iast": "prāpya",
+    "meaning": "having reached"
+   },
+   {
+    "te": "నివర్తతే",
+    "iast": "nivartate",
+    "meaning": "returns"
+   }
+  ],
+  "summary": "Kṛṣṇa describes the second path through smoke, night, the waning moon, and the sun’s southward course. The yogin who goes this way reaches the moon’s light and returns.",
+  "tatparyam": "పొగ, రాత్రి, కృష్ణపక్షం, దక్షిణాయనంలోని ఆరు నెలలు ఈ మార్గానికి గుర్తులు. ఈ మార్గంలో వెళ్లిన యోగి చంద్రుని వెలుగును చేరుకుని తిరిగి వస్తాడు.",
+  "note": "The Chāndogya Upaniṣad 5.10.3–5 likewise traces a route from smoke and night to the moon and describes a return from there."
+ },
+ {
+  "id": "bg8-26",
+  "num": 26,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శుక్లకృష్ణే గతీ హ్యేతే జగతః శాశ్వతే మతే",
+    "iast": "śuklakṛṣṇe gatī hyete jagataḥ śāśvate mate",
+    "meaning": "These bright and dark paths are considered enduring paths of the world."
+   },
+   {
+    "te": "ఏకయా యాత్యనావృత్తిమన్యయావర్తతే పునః",
+    "iast": "ekayā yātyanāvṛttimanyayāvartate punaḥ",
+    "meaning": "By one a person reaches the state of no return. By the other a person returns again."
+   }
+  ],
+  "words": [
+   {
+    "te": "శుక్ల కృష్ణే",
+    "iast": "śukla-kṛṣṇe",
+    "meaning": "bright and dark"
+   },
+   {
+    "te": "గతీ",
+    "iast": "gatī",
+    "meaning": "the two paths"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed; for"
+   },
+   {
+    "te": "ఏతే",
+    "iast": "ete",
+    "meaning": "these two"
+   },
+   {
+    "te": "జగతః",
+    "iast": "jagataḥ",
+    "meaning": "of the world"
+   },
+   {
+    "te": "శాశ్వతే",
+    "iast": "śāśvate",
+    "meaning": "everlasting; enduring"
+   },
+   {
+    "te": "మతే",
+    "iast": "mate",
+    "meaning": "considered; held to be"
+   },
+   {
+    "te": "ఏకయా",
+    "iast": "ekayā",
+    "meaning": "by one"
+   },
+   {
+    "te": "యాతి",
+    "iast": "yāti",
+    "meaning": "one reaches"
+   },
+   {
+    "te": "అనావృత్తిమ్",
+    "iast": "anāvṛttim",
+    "meaning": "no return; freedom from rebirth"
+   },
+   {
+    "te": "అన్యయా",
+    "iast": "anyayā",
+    "meaning": "by the other"
+   },
+   {
+    "te": "ఆవర్తతే",
+    "iast": "āvartate",
+    "meaning": "one returns"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   }
+  ],
+  "summary": "Kṛṣṇa brings the two paths together and states their different outcomes. The bright path ends the cycle of return, while the dark path leads back into it.",
+  "tatparyam": "వెలుగు మార్గమూ చీకటి మార్గమూ జగత్తులో ఎప్పటికీ ఉంటాయని చెబుతారు. వెలుగు మార్గంలో వెళ్లినవారు తిరిగి రారు. చీకటి మార్గంలో వెళ్లినవారు తిరిగి వస్తారు.",
+  "note": "Gatī is a dual form, used when there are exactly two paths. Ekayā and anyayā then pick them out as “by one” and “by the other.”"
+ },
+ {
+  "id": "bg8-27",
+  "num": 27,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "నైతే సృతీ పార్థ జానన్యోగీ ముహ్యతి కశ్చన",
+    "iast": "naite sṛtī pārtha jānanyogī muhyati kaścana",
+    "meaning": "O Pārtha (Arjuna), no yogin who knows these two paths is bewildered."
+   },
+   {
+    "te": "తస్మాత్సర్వేషు కాలేషు యోగయుక్తో భవార్జున",
+    "iast": "tasmātsarveṣu kāleṣu yogayukto bhavārjuna",
+    "meaning": "Therefore, O Arjuna, stay grounded in yoga at all times."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ఏతే",
+    "iast": "ete",
+    "meaning": "these two"
+   },
+   {
+    "te": "సృతీ",
+    "iast": "sṛtī",
+    "meaning": "the two paths"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "జానన్",
+    "iast": "jānan",
+    "meaning": "knowing"
+   },
+   {
+    "te": "యోగీ",
+    "iast": "yogī",
+    "meaning": "a yogin"
+   },
+   {
+    "te": "ముహ్యతి",
+    "iast": "muhyati",
+    "meaning": "is bewildered"
+   },
+   {
+    "te": "కః",
+    "iast": "kaḥ",
+    "meaning": "anyone in this construction"
+   },
+   {
+    "te": "చన",
+    "iast": "cana",
+    "meaning": "with kaḥ, anyone at all"
+   },
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore"
+   },
+   {
+    "te": "సర్వేషు",
+    "iast": "sarveṣu",
+    "meaning": "at all"
+   },
+   {
+    "te": "కాలేషు",
+    "iast": "kāleṣu",
+    "meaning": "times"
+   },
+   {
+    "te": "యోగ యుక్తః",
+    "iast": "yoga-yuktaḥ",
+    "meaning": "steadfast in yoga"
+   },
+   {
+    "te": "భవ",
+    "iast": "bhava",
+    "meaning": "be; remain"
+   },
+   {
+    "te": "అర్జున",
+    "iast": "arjuna",
+    "meaning": "O Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa draws a practical conclusion from the two paths. Knowing them, a yogin is clear about where they lead, and Arjuna is urged to remain steady in yoga at all times.",
+  "tatparyam": "“అర్జునా, ఈ రెండు మార్గాల గురించి తెలిసిన యోగి అయోమయంలో పడడు. అందుకే నువ్వు ఎప్పుడూ యోగంలో నిలకడగా ఉండు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Sarveṣu kāleṣu, “at all times,” repeats the phrase in 8.7. There it accompanies the instruction to remember Kṛṣṇa and fight."
+ },
+ {
+  "id": "bg8-28",
+  "num": 28,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "వేదేషు యజ్ఞేషు తపఃసు చైవ దానేషు యత్పుణ్యఫలం ప్రదిష్టమ్",
+    "iast": "vedeṣu yajñeṣu tapaḥsu caiva dāneṣu yatpuṇyaphalaṁ pradiṣṭam",
+    "meaning": "Whatever rewards are said to follow from the merit of Vedic study, sacrifice, austerity, and giving…"
+   },
+   {
+    "te": "అత్యేతి తత్సర్వమిదం విదిత్వా యోగీ పరం స్థానముపైతి చాద్యమ్",
+    "iast": "atyeti tatsarvamidaṁ viditvā yogī paraṁ sthānamupaiti cādyam",
+    "meaning": "…a yogin who understands this goes beyond it all and reaches the highest, primordial abode."
+   }
+  ],
+  "words": [
+   {
+    "te": "వేదేషు",
+    "iast": "vedeṣu",
+    "meaning": "in study of the Vedas"
+   },
+   {
+    "te": "యజ్ఞేషు",
+    "iast": "yajñeṣu",
+    "meaning": "in sacrifices"
+   },
+   {
+    "te": "తపఃసు",
+    "iast": "tapaḥsu",
+    "meaning": "in austerities"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; as well"
+   },
+   {
+    "te": "దానేషు",
+    "iast": "dāneṣu",
+    "meaning": "in acts of giving"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "పుణ్య ఫలమ్",
+    "iast": "puṇya-phalam",
+    "meaning": "the fruit of merit"
+   },
+   {
+    "te": "ప్రదిష్టమ్",
+    "iast": "pradiṣṭam",
+    "meaning": "stated; laid down"
+   },
+   {
+    "te": "అత్యేతి",
+    "iast": "atyeti",
+    "meaning": "goes beyond; surpasses"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "సర్వమ్",
+    "iast": "sarvam",
+    "meaning": "all"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "విదిత్వా",
+    "iast": "viditvā",
+    "meaning": "having understood"
+   },
+   {
+    "te": "యోగీ",
+    "iast": "yogī",
+    "meaning": "the yogin"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "highest"
+   },
+   {
+    "te": "స్థానమ్",
+    "iast": "sthānam",
+    "meaning": "abode; state"
+   },
+   {
+    "te": "ఉపైతి",
+    "iast": "upaiti",
+    "meaning": "reaches"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఆద్యమ్",
+    "iast": "ādyam",
+    "meaning": "primordial; existing from the beginning"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the chapter by comparing the fruits of religious practices with the yogin’s destination. The yogin who understands what has been explained goes beyond those rewards and reaches the highest abode.",
+  "tatparyam": "వేదాలు చదవడం, యజ్ఞాలు చేయడం, తపస్సు చేయడం, దానం ఇవ్వడం వల్ల పుణ్యఫలం వస్తుందని చెబుతారు. ఇక్కడ చెప్పినది అర్థం చేసుకున్న యోగి ఆ ఫలాలన్నిటినీ దాటి, ఆదినుంచీ ఉన్న పరమ స్థానాన్ని చేరుకుంటాడు.",
+  "note": "Puṇya-phala is the fruit or reward of merit. The second line’s ādyam describes the highest abode as primordial, giving a sense of origin as well as destination."
+ }
+]

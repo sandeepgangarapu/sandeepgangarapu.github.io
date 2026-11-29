@@ -1,0 +1,2981 @@
+[
+ {
+  "id": "bg9-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "ఇదం తు తే గుహ్యతమం ప్రవక్ష్యామ్యనసూయవే",
+    "iast": "idaṁ tu te guhyatamaṁ pravakṣyāmyanasūyave",
+    "meaning": "But to you, who are free from fault-finding, I will reveal this deepest secret…"
+   },
+   {
+    "te": "జ్ఞానం విజ్ఞానసహితం యజ్జ్ఞాత్వా మోక్ష్యసేఽశుభాత్",
+    "iast": "jñānaṁ vijñānasahitaṁ yajjñātvā mokṣyase'śubhāt",
+    "meaning": "…knowledge joined with direct understanding. By knowing it, you will be freed from what is harmful."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "గుహ్యతమమ్",
+    "iast": "guhyatamam",
+    "meaning": "the deepest secret"
+   },
+   {
+    "te": "ప్రవక్ష్యామి",
+    "iast": "pravakṣyāmi",
+    "meaning": "I will explain"
+   },
+   {
+    "te": "అనసూయవే",
+    "iast": "anasūyave",
+    "meaning": "to one free from fault-finding"
+   },
+   {
+    "te": "జ్ఞానమ్",
+    "iast": "jñānam",
+    "meaning": "knowledge"
+   },
+   {
+    "te": "విజ్ఞాన సహితమ్",
+    "iast": "vijñāna-sahitam",
+    "meaning": "joined with direct understanding"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which"
+   },
+   {
+    "te": "జ్ఞాత్వా",
+    "iast": "jñātvā",
+    "meaning": "having come to know"
+   },
+   {
+    "te": "మోక్ష్యసే",
+    "iast": "mokṣyase",
+    "meaning": "you will be set free"
+   },
+   {
+    "te": "అశుభాత్",
+    "iast": "aśubhāt",
+    "meaning": "from what is harmful"
+   }
+  ],
+  "summary": "Kṛṣṇa promises to share his deepest secret with Arjuna, a knowledge joined with direct understanding. Coming to know it, he says, will free Arjuna from evil.",
+  "tatparyam": "“నాలో తప్పులు వెతకని నీకు అత్యంత రహస్యమైన ఈ జ్ఞానాన్ని, అనుభవంతో వచ్చే విజ్ఞానంతో కలిపి చెబుతాను. దీన్ని తెలుసుకుంటే అశుభం నుంచి బయటపడతావు” అని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.",
+  "note": "The pairing of jñāna and vijñāna echoes 7.2. Śaṅkara reads it as knowledge of brahman joined with direct experience, while Rāmānuja reads it as devotional meditation joined with knowledge of how to practise it."
+ },
+ {
+  "id": "bg9-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "రాజవిద్యా రాజగుహ్యం పవిత్రమిదముత్తమమ్",
+    "iast": "rājavidyā rājaguhyaṁ pavitramidamuttamam",
+    "meaning": "This is the foremost knowledge, the foremost secret, and the highest purifier."
+   },
+   {
+    "te": "ప్రత్యక్షావగమం ధర్మ్యం సుసుఖం కర్తుమవ్యయమ్",
+    "iast": "pratyakṣāvagamaṁ dharmyaṁ susukhaṁ kartumavyayam",
+    "meaning": "It is known directly, accords with dharma, is easy to practise, and never fades."
+   }
+  ],
+  "words": [
+   {
+    "te": "రాజ విద్యా",
+    "iast": "rāja-vidyā",
+    "meaning": "the foremost knowledge"
+   },
+   {
+    "te": "రాజ గుహ్యమ్",
+    "iast": "rāja-guhyam",
+    "meaning": "the foremost secret"
+   },
+   {
+    "te": "పవిత్రమ్",
+    "iast": "pavitram",
+    "meaning": "what purifies"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "ఉత్తమమ్",
+    "iast": "uttamam",
+    "meaning": "the highest"
+   },
+   {
+    "te": "ప్రత్యక్ష అవగమమ్",
+    "iast": "pratyakṣa-avagamam",
+    "meaning": "directly experienced"
+   },
+   {
+    "te": "ధర్మ్యమ్",
+    "iast": "dharmyam",
+    "meaning": "in keeping with dharma"
+   },
+   {
+    "te": "సుసుఖమ్",
+    "iast": "susukham",
+    "meaning": "very easy; pleasant"
+   },
+   {
+    "te": "కర్తుమ్",
+    "iast": "kartum",
+    "meaning": "to do; to practise"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "imperishable; lasting"
+   }
+  ],
+  "summary": "Kṛṣṇa calls this the highest knowledge and the highest secret. He says it purifies, can be experienced directly, accords with dharma, is easy to practise, and has lasting value.",
+  "tatparyam": "విద్యలన్నిటిలోనూ, రహస్యాలన్నిటిలోనూ ఇదే మేటి, మనల్ని పవిత్రం చేసేవాటిలోనూ ఇదే గొప్పది. ధర్మానికి అనుగుణమైన ఈ విద్య ఎప్పటికీ తరగదు. దీన్ని స్వయంగా అనుభవించి తెలుసుకోవచ్చు, ఆచరించడం కూడా చాలా తేలిక.",
+  "note": "Rāja literally means “king.” In rāja-vidyā and rāja-guhyam it marks this teaching as foremost among forms of knowledge and among secrets, giving Chapter 9 its title."
+ },
+ {
+  "id": "bg9-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అశ్రద్దధానాః పురుషా ధర్మస్యాస్య పరంతప",
+    "iast": "aśraddadhānāḥ puruṣā dharmasyāsya parantapa",
+    "meaning": "Those who have no trust in this teaching, O Parantapa (Arjuna)…"
+   },
+   {
+    "te": "అప్రాప్య మాం నివర్తంతే మృత్యుసంసారవర్త్మని",
+    "iast": "aprāpya māṁ nivartante mṛtyusaṁsāravartmani",
+    "meaning": "…do not reach me and return to the path of death and rebirth."
+   }
+  ],
+  "words": [
+   {
+    "te": "అశ్రద్దధానాః",
+    "iast": "aśraddadhānāḥ",
+    "meaning": "lacking trust; without faith"
+   },
+   {
+    "te": "పురుషాః",
+    "iast": "puruṣāḥ",
+    "meaning": "people"
+   },
+   {
+    "te": "ధర్మస్య",
+    "iast": "dharmasya",
+    "meaning": "in the teaching; in the way of dharma"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "this"
+   },
+   {
+    "te": "పరమ్ తప",
+    "iast": "param-tapa",
+    "meaning": "O scorcher of foes, Arjuna"
+   },
+   {
+    "te": "అప్రాప్య",
+    "iast": "aprāpya",
+    "meaning": "without reaching"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "నివర్తంతే",
+    "iast": "nivartante",
+    "meaning": "they return"
+   },
+   {
+    "te": "మృత్యు సంసార వర్త్మని",
+    "iast": "mṛtyu-saṁsāra-vartmani",
+    "meaning": "on the path of death and rebirth"
+   }
+  ],
+  "summary": "After describing how this knowledge can be practised, Kṛṣṇa tells Arjuna what happens to those who place no trust in it. They fail to reach him and return to the cycle of death and rebirth.",
+  "tatparyam": "“అర్జునా, ఈ ధర్మం మీద శ్రద్ధ లేనివాళ్లు నన్ను చేరుకోలేరు. వాళ్లు మళ్లీ మరణం, పునర్జన్మలతో కూడిన సంసార చక్రంలోకే వెళ్తారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Aśraddadhānāḥ comes from śrad-dhā, “to place trust,” the same base as śraddhā. The teaching in which these people place no trust is the one described in 9.2."
+ },
+ {
+  "id": "bg9-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మయా తతమిదం సర్వం జగదవ్యక్తమూర్తినా",
+    "iast": "mayā tatamidaṁ sarvaṁ jagadavyaktamūrtinā",
+    "meaning": "I pervade this whole world in my unmanifest form."
+   },
+   {
+    "te": "మత్స్థాని సర్వభూతాని న చాహం తేష్వవస్థితః",
+    "iast": "matsthāni sarvabhūtāni na cāhaṁ teṣvavasthitaḥ",
+    "meaning": "All beings rest in me, yet I do not dwell in them."
+   }
+  ],
+  "words": [
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "తతమ్",
+    "iast": "tatam",
+    "meaning": "pervaded; spread through"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "సర్వమ్",
+    "iast": "sarvam",
+    "meaning": "entire; all"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the world"
+   },
+   {
+    "te": "అవ్యక్త మూర్తినా",
+    "iast": "avyakta-mūrtinā",
+    "meaning": "in unmanifest form"
+   },
+   {
+    "te": "మత్ స్థాని",
+    "iast": "mat-sthāni",
+    "meaning": "resting in me"
+   },
+   {
+    "te": "సర్వ భూతాని",
+    "iast": "sarva-bhūtāni",
+    "meaning": "all beings"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; yet"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I myself"
+   },
+   {
+    "te": "తేషు",
+    "iast": "teṣu",
+    "meaning": "in them"
+   },
+   {
+    "te": "అవస్థితః",
+    "iast": "avasthitaḥ",
+    "meaning": "dwelling; abiding"
+   }
+  ],
+  "summary": "Kṛṣṇa begins to explain his relation to the world. He says his unmanifest form pervades it and that all beings rest in him, while he himself does not dwell in them.",
+  "tatparyam": "“కంటికి కనిపించని నా రూపంతో ఈ ప్రపంచమంతటా వ్యాపించి ఉన్నాను. జీవులన్నీ నాలోనే ఉంటాయి, కానీ నేను వాటిలో ఉండను” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Avyakta means “unmanifest,” and mūrti means “form.” The apparent tension in “unmanifest form” returns in 9.11, where people see Kṛṣṇa’s human body and miss his higher nature."
+ },
+ {
+  "id": "bg9-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "న చ మత్స్థాని భూతాని పశ్య మే యోగమైశ్వరమ్",
+    "iast": "na ca matsthāni bhūtāni paśya me yogamaiśvaram",
+    "meaning": "And yet beings do not rest in me. See my sovereign power."
+   },
+   {
+    "te": "భూతభృన్న చ భూతస్థో మమాత్మా భూతభావనః",
+    "iast": "bhūtabhṛnna ca bhūtastho mamātmā bhūtabhāvanaḥ",
+    "meaning": "My Self sustains and brings forth beings, yet does not dwell in them."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; yet"
+   },
+   {
+    "te": "మత్ స్థాని",
+    "iast": "mat-sthāni",
+    "meaning": "resting in me"
+   },
+   {
+    "te": "భూతాని",
+    "iast": "bhūtāni",
+    "meaning": "beings"
+   },
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "see; behold"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my"
+   },
+   {
+    "te": "యోగమ్",
+    "iast": "yogam",
+    "meaning": "extraordinary power"
+   },
+   {
+    "te": "ఐశ్వరమ్",
+    "iast": "aiśvaram",
+    "meaning": "belonging to the Lord; sovereign"
+   },
+   {
+    "te": "భూత భృత్",
+    "iast": "bhūta-bhṛt",
+    "meaning": "sustainer of beings"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; yet"
+   },
+   {
+    "te": "భూత స్థః",
+    "iast": "bhūta-sthaḥ",
+    "meaning": "dwelling in beings"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my"
+   },
+   {
+    "te": "ఆత్మా",
+    "iast": "ātmā",
+    "meaning": "the Self"
+   },
+   {
+    "te": "భూత భావనః",
+    "iast": "bhūta-bhāvanaḥ",
+    "meaning": "source of beings; their producer"
+   }
+  ],
+  "summary": "Kṛṣṇa now says that beings do not rest in him, turning the previous verse’s wording around. He asks Arjuna to see his power to bring them forth and sustain them without dwelling in them.",
+  "tatparyam": "అయినా జీవులు నాలో ఉండవు. నా దైవిక యోగశక్తిని చూడు. నా ఆత్మ జీవులన్నిటినీ పుట్టించి, పోషిస్తుంది, కానీ అది ఆ జీవుల్లో ఉండదు.",
+  "note": "Śaṅkara explains the tension with 9.4 through the Self’s freedom from contact with beings. Rāmānuja reads their support as dependence on Kṛṣṇa’s will and uses the example of water held in a pot to distinguish physical containment."
+ },
+ {
+  "id": "bg9-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యథాకాశస్థితో నిత్యం వాయుః సర్వత్రగో మహాన్",
+    "iast": "yathākāśasthito nityaṁ vāyuḥ sarvatrago mahān",
+    "meaning": "Just as the mighty wind, which goes everywhere, always remains in space…"
+   },
+   {
+    "te": "తథా సర్వాణి భూతాని మత్స్థానీత్యుపధారయ",
+    "iast": "tathā sarvāṇi bhūtāni matsthānītyupadhāraya",
+    "meaning": "…so understand that all beings rest in me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యథా",
+    "iast": "yathā",
+    "meaning": "just as"
+   },
+   {
+    "te": "ఆకాశ స్థితః",
+    "iast": "ākāśa-sthitaḥ",
+    "meaning": "abiding in space"
+   },
+   {
+    "te": "నిత్యమ్",
+    "iast": "nityam",
+    "meaning": "always"
+   },
+   {
+    "te": "వాయుః",
+    "iast": "vāyuḥ",
+    "meaning": "the wind"
+   },
+   {
+    "te": "సర్వత్ర గః",
+    "iast": "sarvatra-gaḥ",
+    "meaning": "going everywhere"
+   },
+   {
+    "te": "మహాన్",
+    "iast": "mahān",
+    "meaning": "great; vast"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "so; likewise"
+   },
+   {
+    "te": "సర్వాణి",
+    "iast": "sarvāṇi",
+    "meaning": "all"
+   },
+   {
+    "te": "భూతాని",
+    "iast": "bhūtāni",
+    "meaning": "beings"
+   },
+   {
+    "te": "మత్ స్థాని",
+    "iast": "mat-sthāni",
+    "meaning": "resting in me"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "that; marks what is understood"
+   },
+   {
+    "te": "ఉపధారయ",
+    "iast": "upadhāraya",
+    "meaning": "understand; keep in mind"
+   }
+  ],
+  "summary": "Kṛṣṇa gives Arjuna an image for how beings rest in him. Just as the wind can range everywhere while remaining in space, all beings have their place in him.",
+  "tatparyam": "“అంతటా వీచే బలమైన గాలి ఎప్పుడూ ఆకాశంలోనే ఉన్నట్టే, జీవులన్నీ నాలోనే ఉంటాయని గుర్తుంచుకో” అని శ్రీకృష్ణుడు అర్జునుడితో చెబుతున్నాడు.",
+  "note": "Yathā and tathā mark the two halves of the comparison, “just as” and “so.” Ākāśa is the open space in which the wind moves."
+ },
+ {
+  "id": "bg9-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సర్వభూతాని కౌంతేయ ప్రకృతిం యాంతి మామికామ్",
+    "iast": "sarvabhūtāni kaunteya prakṛtiṁ yānti māmikām",
+    "meaning": "All beings, O Kaunteya (Arjuna), return to my prakṛti…"
+   },
+   {
+    "te": "కల్పక్షయే పునస్తాని కల్పాదౌ విసృజామ్యహమ్",
+    "iast": "kalpakṣaye punastāni kalpādau visṛjāmyaham",
+    "meaning": "…at the end of a cosmic age. At the start of a new age I bring them forth again."
+   }
+  ],
+  "words": [
+   {
+    "te": "సర్వ భూతాని",
+    "iast": "sarva-bhūtāni",
+    "meaning": "all beings"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī"
+   },
+   {
+    "te": "ప్రకృతిమ్",
+    "iast": "prakṛtim",
+    "meaning": "nature; the source of created forms"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they go; they return"
+   },
+   {
+    "te": "మామికామ్",
+    "iast": "māmikām",
+    "meaning": "my own"
+   },
+   {
+    "te": "కల్ప క్షయే",
+    "iast": "kalpa-kṣaye",
+    "meaning": "at the end of a cosmic age"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "తాని",
+    "iast": "tāni",
+    "meaning": "those beings"
+   },
+   {
+    "te": "కల్ప ఆదౌ",
+    "iast": "kalpa-ādau",
+    "meaning": "at the beginning of a cosmic age"
+   },
+   {
+    "te": "విసృజామి",
+    "iast": "visṛjāmi",
+    "meaning": "I bring forth"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I myself"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from where beings rest to what happens at the end of a cosmic age. All beings return to his prakṛti, and he brings them forth again when a new age begins.",
+  "tatparyam": "అర్జునా, ఒక కల్పం ముగిసినప్పుడు జీవులన్నీ నా ప్రకృతిలో కలిసిపోతాయి. మరో కల్పం మొదలవగానే ఆ జీవులన్నిటినీ నేనే మళ్లీ సృష్టిస్తాను.",
+  "note": "A kalpa is a vast span of cosmic time. Verses 8.17–8.19 describe a parallel rhythm through the day and night of Brahmā, when beings appear and dissolve."
+ },
+ {
+  "id": "bg9-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ప్రకృతిం స్వామవష్టభ్య విసృజామి పునః పునః",
+    "iast": "prakṛtiṁ svāmavaṣṭabhya visṛjāmi punaḥ punaḥ",
+    "meaning": "Directing my own prakṛti, I bring forth again and again…"
+   },
+   {
+    "te": "భూతగ్రామమిమం కృత్స్నమవశం ప్రకృతేర్వశాత్",
+    "iast": "bhūtagrāmamimaṁ kṛtsnamavaśaṁ prakṛtervaśāt",
+    "meaning": "…this entire host of beings, helpless under the sway of prakṛti."
+   }
+  ],
+  "words": [
+   {
+    "te": "ప్రకృతిమ్",
+    "iast": "prakṛtim",
+    "meaning": "nature; the source of created forms"
+   },
+   {
+    "te": "స్వామ్",
+    "iast": "svām",
+    "meaning": "my own"
+   },
+   {
+    "te": "అవష్టభ్య",
+    "iast": "avaṣṭabhya",
+    "meaning": "taking hold of; working through"
+   },
+   {
+    "te": "విసృజామి",
+    "iast": "visṛjāmi",
+    "meaning": "I bring forth"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "భూత గ్రామమ్",
+    "iast": "bhūta-grāmam",
+    "meaning": "the host of beings"
+   },
+   {
+    "te": "ఇమమ్",
+    "iast": "imam",
+    "meaning": "this"
+   },
+   {
+    "te": "కృత్స్నమ్",
+    "iast": "kṛtsnam",
+    "meaning": "entire; whole"
+   },
+   {
+    "te": "అవశమ్",
+    "iast": "avaśam",
+    "meaning": "powerless; without freedom of its own"
+   },
+   {
+    "te": "ప్రకృతేః",
+    "iast": "prakṛteḥ",
+    "meaning": "of nature"
+   },
+   {
+    "te": "వశాత్",
+    "iast": "vaśāt",
+    "meaning": "under the sway; under the control"
+   }
+  ],
+  "summary": "Kṛṣṇa describes how the cycle just mentioned takes place. Through his own prakṛti he brings the whole host of beings forth repeatedly, while they remain subject to its power.",
+  "tatparyam": "నా ప్రకృతిని ఆధీనంలో ఉంచుకొని ఈ జీవులన్నిటినీ మళ్లీ మళ్లీ సృష్టిస్తాను. ఆ జీవులు ప్రకృతి వశంలోనే ఉంటాయి, స్వతంత్రంగా వ్యవహరించలేవు.",
+  "note": "Avaśam and vaśāt share the element vaśa, “control” or “sway.” The first describes the beings’ lack of control, and the second identifies the sway they are under."
+ },
+ {
+  "id": "bg9-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "న చ మాం తాని కర్మాణి నిబధ్నంతి ధనంజయ",
+    "iast": "na ca māṁ tāni karmāṇi nibadhnanti dhanañjaya",
+    "meaning": "And those actions do not bind me, O Dhanañjaya (Arjuna)…"
+   },
+   {
+    "te": "ఉదాసీనవదాసీనమసక్తం తేషు కర్మసు",
+    "iast": "udāsīnavadāsīnamasaktaṁ teṣu karmasu",
+    "meaning": "…as I sit like an observer, unattached to those actions."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "తాని",
+    "iast": "tāni",
+    "meaning": "those"
+   },
+   {
+    "te": "కర్మాణి",
+    "iast": "karmāṇi",
+    "meaning": "actions"
+   },
+   {
+    "te": "నిబధ్నంతి",
+    "iast": "nibadhnanti",
+    "meaning": "they bind"
+   },
+   {
+    "te": "ధనఞ్ జయ",
+    "iast": "dhanañ-jaya",
+    "meaning": "O winner of wealth, Arjuna"
+   },
+   {
+    "te": "ఉదాసీనవత్",
+    "iast": "udāsīnavat",
+    "meaning": "like one sitting apart; like an observer"
+   },
+   {
+    "te": "ఆసీనమ్",
+    "iast": "āsīnam",
+    "meaning": "seated; remaining"
+   },
+   {
+    "te": "అసక్తమ్",
+    "iast": "asaktam",
+    "meaning": "unattached"
+   },
+   {
+    "te": "తేషు",
+    "iast": "teṣu",
+    "meaning": "to those; in those"
+   },
+   {
+    "te": "కర్మసు",
+    "iast": "karmasu",
+    "meaning": "actions"
+   }
+  ],
+  "summary": "Having described how he brings beings forth, Kṛṣṇa tells Arjuna that these acts do not bind him. He remains apart like an observer, free of attachment to what is done.",
+  "tatparyam": "అర్జునా, ఆ కర్మలు నన్ను బంధించవు. ఆ కర్మలతో నాకు ఎలాంటి మమకారం లేదు, వాటికి దూరంగా కూర్చుని చూస్తున్నవాడిలా ఉంటాను.",
+  "note": "The ending -vat in udāsīnavat signals a comparison, “like someone who stands aside.” Compare 4.14, where Kṛṣṇa links freedom from the bond of action to freedom from desire for its results."
+ },
+ {
+  "id": "bg9-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మయాధ్యక్షేణ ప్రకృతిః సూయతే సచరాచరమ్",
+    "iast": "mayādhyakṣeṇa prakṛtiḥ sūyate sacarācaram",
+    "meaning": "Under my oversight, prakṛti brings forth what moves and what is still."
+   },
+   {
+    "te": "హేతునానేన కౌంతేయ జగద్విపరివర్తతే",
+    "iast": "hetunānena kaunteya jagadviparivartate",
+    "meaning": "For this reason, O Kaunteya (Arjuna), the world keeps changing."
+   }
+  ],
+  "words": [
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "అధ్యక్షేణ",
+    "iast": "adhyakṣeṇa",
+    "meaning": "as overseer"
+   },
+   {
+    "te": "ప్రకృతిః",
+    "iast": "prakṛtiḥ",
+    "meaning": "nature; the source of created forms"
+   },
+   {
+    "te": "సూయతే",
+    "iast": "sūyate",
+    "meaning": "brings forth; gives birth"
+   },
+   {
+    "te": "స చర అచరమ్",
+    "iast": "sa-cara-acaram",
+    "meaning": "with all that moves and stands still"
+   },
+   {
+    "te": "హేతునా",
+    "iast": "hetunā",
+    "meaning": "for the reason; owing to the cause"
+   },
+   {
+    "te": "అనేన",
+    "iast": "anena",
+    "meaning": "this"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the world"
+   },
+   {
+    "te": "విపరివర్తతే",
+    "iast": "viparivartate",
+    "meaning": "goes on changing; turns through its cycles"
+   }
+  ],
+  "summary": "Kṛṣṇa describes prakṛti as bringing forth everything that moves and everything that is still under his oversight. He gives this as the reason the world keeps changing.",
+  "tatparyam": "నా పర్యవేక్షణలో ప్రకృతి కదిలేవీ కదలనివీ అన్నిటినీ పుట్టిస్తుంది. అర్జునా, అందుకే ఈ జగత్తు మారుతూనే ఉంటుంది.",
+  "note": "In the first line, prakṛti is the subject of sūyate, “brings forth.” The two forms mayā and adhyakṣeṇa belong together and give Kṛṣṇa’s role as overseer."
+ },
+ {
+  "id": "bg9-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అవజానంతి మాం మూఢా మానుషీం తనుమాశ్రితమ్",
+    "iast": "avajānanti māṁ mūḍhā mānuṣīṁ tanumāśritam",
+    "meaning": "Those who are deluded look down on me in the human form I have taken…"
+   },
+   {
+    "te": "పరం భావమజానంతో మమ భూతమహేశ్వరమ్",
+    "iast": "paraṁ bhāvamajānanto mama bhūtamaheśvaram",
+    "meaning": "…unaware of my higher nature as the great lord of all beings."
+   }
+  ],
+  "words": [
+   {
+    "te": "అవజానంతి",
+    "iast": "avajānanti",
+    "meaning": "they look down on; they disregard"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "మూఢాః",
+    "iast": "mūḍhāḥ",
+    "meaning": "those who are deluded"
+   },
+   {
+    "te": "మానుషీమ్",
+    "iast": "mānuṣīm",
+    "meaning": "human"
+   },
+   {
+    "te": "తనుమ్",
+    "iast": "tanum",
+    "meaning": "body; form"
+   },
+   {
+    "te": "ఆశ్రితమ్",
+    "iast": "āśritam",
+    "meaning": "having taken on"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "higher; supreme"
+   },
+   {
+    "te": "భావమ్",
+    "iast": "bhāvam",
+    "meaning": "nature; state of being"
+   },
+   {
+    "te": "అజానంతః",
+    "iast": "ajānantaḥ",
+    "meaning": "unaware; not knowing"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my"
+   },
+   {
+    "te": "భూత మహేశ్వరమ్",
+    "iast": "bhūta-maheśvaram",
+    "meaning": "the great lord of beings"
+   }
+  ],
+  "summary": "Kṛṣṇa turns to how people respond to his presence. Those who see him in human form and dismiss him, he says, fail to recognize his higher nature as lord of all beings.",
+  "tatparyam": "మనిషి రూపం ధరించిన నన్ను భ్రమలో ఉన్నవాళ్లు తక్కువగా చూస్తారు. జీవులన్నిటికీ ప్రభువునైన నా పరమ స్వరూపం వాళ్లకు తెలియదు.",
+  "note": "The words paraṁ bhāvam ajānantaḥ, “unaware of the higher nature,” also appear in 7.24, which speaks of people who mistake what they can see for all there is to know of Kṛṣṇa."
+ },
+ {
+  "id": "bg9-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మోఘాశా మోఘకర్మాణో మోఘజ్ఞానా విచేతసః",
+    "iast": "moghāśā moghakarmāṇo moghajñānā vicetasaḥ",
+    "meaning": "With futile hopes, futile actions, futile knowledge, and no judgment…"
+   },
+   {
+    "te": "రాక్షసీమాసురీం చైవ ప్రకృతిం మోహినీం శ్రితాః",
+    "iast": "rākṣasīmāsurīṁ caiva prakṛtiṁ mohinīṁ śritāḥ",
+    "meaning": "…they have taken on the deluding nature of rākṣasas and asuras."
+   }
+  ],
+  "words": [
+   {
+    "te": "మోఘ ఆశాః",
+    "iast": "mogha-āśāḥ",
+    "meaning": "whose hopes are futile"
+   },
+   {
+    "te": "మోఘ కర్మాణః",
+    "iast": "mogha-karmāṇaḥ",
+    "meaning": "whose actions are futile"
+   },
+   {
+    "te": "మోఘ జ్ఞానాః",
+    "iast": "mogha-jñānāḥ",
+    "meaning": "whose knowledge is futile"
+   },
+   {
+    "te": "విచేతసః",
+    "iast": "vicetasaḥ",
+    "meaning": "lacking judgment; undiscerning"
+   },
+   {
+    "te": "రాక్షసీమ్",
+    "iast": "rākṣasīm",
+    "meaning": "of rākṣasas"
+   },
+   {
+    "te": "ఆసురీమ్",
+    "iast": "āsurīm",
+    "meaning": "of asuras"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "ప్రకృతిమ్",
+    "iast": "prakṛtim",
+    "meaning": "nature; disposition"
+   },
+   {
+    "te": "మోహినీమ్",
+    "iast": "mohinīm",
+    "meaning": "deluding; misleading"
+   },
+   {
+    "te": "శ్రితాః",
+    "iast": "śritāḥ",
+    "meaning": "having taken on; having resorted to"
+   }
+  ],
+  "summary": "Kṛṣṇa goes on to describe those who disregard him. Their hopes, actions, and knowledge come to nothing, and they take on a deluding disposition associated with rākṣasas and asuras.",
+  "tatparyam": "విచక్షణ లేని వాళ్ల ఆశలూ కర్మలూ జ్ఞానమూ వృథాయే. రాక్షసులకూ అసురులకూ ఉండే స్వభావాన్ని వాళ్లు అలవరచుకున్నారు. ఆ స్వభావం వాళ్లను భ్రమలో పడేస్తుంది.",
+  "note": "The same word, mogha, describes hopes, actions, and knowledge. Chapter 16 takes up the contrast between divine and asuric qualities in more detail."
+ },
+ {
+  "id": "bg9-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మహాత్మానస్తు మాం పార్థ దైవీం ప్రకృతిమాశ్రితాః",
+    "iast": "mahātmānastu māṁ pārtha daivīṁ prakṛtimāśritāḥ",
+    "meaning": "But, O Pārtha (Arjuna), I am the one the great souls who have embraced a divine nature…"
+   },
+   {
+    "te": "భజంత్యనన్యమనసో జ్ఞాత్వా భూతాదిమవ్యయమ్",
+    "iast": "bhajantyananyamanaso jñātvā bhūtādimavyayam",
+    "meaning": "…worship with undivided minds, knowing me as the imperishable source of beings."
+   }
+  ],
+  "words": [
+   {
+    "te": "మహా ఆత్మానః",
+    "iast": "mahā-ātmānaḥ",
+    "meaning": "great souls; people of expansive spirit"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; on the other hand"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā"
+   },
+   {
+    "te": "దైవీమ్",
+    "iast": "daivīm",
+    "meaning": "divine"
+   },
+   {
+    "te": "ప్రకృతిమ్",
+    "iast": "prakṛtim",
+    "meaning": "nature; disposition"
+   },
+   {
+    "te": "ఆశ్రితాః",
+    "iast": "āśritāḥ",
+    "meaning": "having embraced; relying on"
+   },
+   {
+    "te": "భజంతి",
+    "iast": "bhajanti",
+    "meaning": "they worship; they devote themselves to"
+   },
+   {
+    "te": "అనన్య మనసః",
+    "iast": "ananya-manasaḥ",
+    "meaning": "with undivided minds"
+   },
+   {
+    "te": "జ్ఞాత్వా",
+    "iast": "jñātvā",
+    "meaning": "knowing; having recognized"
+   },
+   {
+    "te": "భూత ఆదిమ్",
+    "iast": "bhūta-ādim",
+    "meaning": "the source of beings"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "imperishable"
+   }
+  ],
+  "summary": "Kṛṣṇa now describes the great souls who adopt a divine disposition. They recognize him as the imperishable source of beings and devote themselves to him with undivided minds.",
+  "tatparyam": "అర్జునా, దైవ స్వభావాన్ని అలవరచుకున్న మహాత్ములకు జీవులన్నిటికీ మూలం నేనేనని, నాకు నాశనం లేదని తెలుసు. వాళ్లు మనస్సును నాపైనే నిలిపి నన్ను ఆరాధిస్తారు.",
+  "note": "Ananya means “with no other.” Here it describes where the mind is set, and it returns in 9.22 to characterize those who keep their thoughts fixed on Kṛṣṇa."
+ },
+ {
+  "id": "bg9-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సతతం కీర్తయంతో మాం యతంతశ్చ దృఢవ్రతాః",
+    "iast": "satataṁ kīrtayanto māṁ yatantaśca dṛḍhavratāḥ",
+    "meaning": "Always praising me and striving, firm in their vows…"
+   },
+   {
+    "te": "నమస్యంతశ్చ మాం భక్త్యా నిత్యయుక్తా ఉపాసతే",
+    "iast": "namasyantaśca māṁ bhaktyā nityayuktā upāsate",
+    "meaning": "…they bow to me with devotion and worship me with steady dedication."
+   }
+  ],
+  "words": [
+   {
+    "te": "సతతమ్",
+    "iast": "satatam",
+    "meaning": "always; continually"
+   },
+   {
+    "te": "కీర్తయంతః",
+    "iast": "kīrtayantaḥ",
+    "meaning": "praising; singing of"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "యతంతః",
+    "iast": "yatantaḥ",
+    "meaning": "striving; making an effort"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "దృఢ వ్రతాః",
+    "iast": "dṛḍha-vratāḥ",
+    "meaning": "firm in their vows"
+   },
+   {
+    "te": "నమస్యంతః",
+    "iast": "namasyantaḥ",
+    "meaning": "bowing in reverence"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "భక్త్యా",
+    "iast": "bhaktyā",
+    "meaning": "with devotion"
+   },
+   {
+    "te": "నిత్య యుక్తాః",
+    "iast": "nitya-yuktāḥ",
+    "meaning": "constantly devoted"
+   },
+   {
+    "te": "ఉపాసతే",
+    "iast": "upāsate",
+    "meaning": "they worship"
+   }
+  ],
+  "summary": "Kṛṣṇa explains what the devotion of the great souls looks like. They continually praise him, exert themselves, hold firm to their vows, bow to him, and remain steady in worship.",
+  "tatparyam": "వాళ్లు ఎప్పుడూ నన్ను కీర్తిస్తూ, తమ వ్రతాలకు కట్టుబడి ప్రయత్నం చేస్తారు. భక్తితో నాకు నమస్కరిస్తూ, ఎప్పుడూ నాపైనే మనస్సు నిలిపి నన్ను ఆరాధిస్తారు.",
+  "note": "Kīrtayantaḥ gives the action behind kīrtana, the spoken or sung praising of the divine. In this verse it appears alongside effort, vows, and the physical gesture of bowing."
+ },
+ {
+  "id": "bg9-15",
+  "num": 15,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "జ్ఞానయజ్ఞేన చాప్యన్యే యజంతో మాముపాసతే",
+    "iast": "jñānayajñena cāpyanye yajanto māmupāsate",
+    "meaning": "Others, too, worship me through the sacrifice of knowledge…"
+   },
+   {
+    "te": "ఏకత్వేన పృథక్త్వేన బహుధా విశ్వతోముఖమ్",
+    "iast": "ekatvena pṛthaktvena bahudhā viśvatomukham",
+    "meaning": "…as one, in distinct forms, and in many ways, as the one whose faces look in every direction."
+   }
+  ],
+  "words": [
+   {
+    "te": "జ్ఞాన యజ్ఞేన",
+    "iast": "jñāna-yajñena",
+    "meaning": "through the sacrifice of knowledge"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; too"
+   },
+   {
+    "te": "అన్యే",
+    "iast": "anye",
+    "meaning": "others"
+   },
+   {
+    "te": "యజంతః",
+    "iast": "yajantaḥ",
+    "meaning": "offering worship; sacrificing"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఉపాసతే",
+    "iast": "upāsate",
+    "meaning": "they worship"
+   },
+   {
+    "te": "ఏకత్వేన",
+    "iast": "ekatvena",
+    "meaning": "as one; in unity"
+   },
+   {
+    "te": "పృథక్త్వేన",
+    "iast": "pṛthaktvena",
+    "meaning": "as distinct; in distinct forms"
+   },
+   {
+    "te": "బహుధా",
+    "iast": "bahudhā",
+    "meaning": "in many ways"
+   },
+   {
+    "te": "విశ్వతః ముఖమ్",
+    "iast": "viśvataḥ-mukham",
+    "meaning": "whose faces look in every direction"
+   }
+  ],
+  "summary": "Kṛṣṇa describes worship through knowledge as a further way to approach him. He speaks of being worshipped as one, in distinct forms, and in many ways, with faces looking in every direction.",
+  "tatparyam": "మరికొందరు జ్ఞానాన్నే యజ్ఞంగా చేసుకుని నన్ను ఆరాధిస్తారు. అన్ని వైపులా ముఖాలున్న నన్ను ఒక్కరిగా, వేర్వేరు రూపాల్లో, ఎన్నో విధాలుగా ఆరాధిస్తారు.",
+  "note": "Śaṅkara takes unity, distinctness, and multiplicity as ways of worshipping. Rāmānuja reads the line as worship of the one Kṛṣṇa whose body is the world in its many distinct forms."
+ },
+ {
+  "id": "bg9-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అహం క్రతురహం యజ్ఞః స్వధాహమహమౌషధమ్",
+    "iast": "ahaṁ kraturahaṁ yajñaḥ svadhāhamahamauṣadham",
+    "meaning": "I am the Vedic rite and the sacrifice. I am the offering to ancestors and the herbs."
+   },
+   {
+    "te": "మంత్రోఽహమహమేవాజ్యమహమగ్నిరహం హుతమ్",
+    "iast": "mantro'hamahamevājyamahamagnirahaṁ hutam",
+    "meaning": "I am the mantra. I myself am the ghee. I am the fire and the act of offering."
+   }
+  ],
+  "words": [
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "క్రతుః",
+    "iast": "kratuḥ",
+    "meaning": "the Vedic sacrificial rite"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "యజ్ఞః",
+    "iast": "yajñaḥ",
+    "meaning": "the sacrifice"
+   },
+   {
+    "te": "స్వధా",
+    "iast": "svadhā",
+    "meaning": "the offering to ancestors"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "ఔషధమ్",
+    "iast": "auṣadham",
+    "meaning": "the herbs; plant materials used in ritual"
+   },
+   {
+    "te": "మంత్రః",
+    "iast": "mantraḥ",
+    "meaning": "the sacred formula"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "ఆజ్యమ్",
+    "iast": "ājyam",
+    "meaning": "ghee; clarified butter"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "అగ్నిః",
+    "iast": "agniḥ",
+    "meaning": "the fire"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "హుతమ్",
+    "iast": "hutam",
+    "meaning": "the act of making a fire offering"
+   }
+  ],
+  "summary": "Kṛṣṇa identifies himself with the rites of sacrifice and their elements. The ancestral offering, herbs, mantra, ghee, and fire are all included, as is the act of offering itself.",
+  "tatparyam": "వేదవిధి ప్రకారం చేసే క్రతువు నేనే, యజ్ఞం కూడా నేనే. పూర్వీకులకు అర్పించేదీ, యజ్ఞంలో వాడే మూలికలూ నేనే. మంత్రమూ, నెయ్యీ, అగ్నీ, అగ్నికి అర్పించడమూ నేనే.",
+  "note": "Svadhā here refers to an ancestral offering, and ājya is the ghee poured into the ritual fire. Verse 4.24 also groups the offering, fire, and act of offering in a single description."
+ },
+ {
+  "id": "bg9-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పితాహమస్య జగతో మాతా ధాతా పితామహః",
+    "iast": "pitāhamasya jagato mātā dhātā pitāmahaḥ",
+    "meaning": "I am the father, mother, sustainer, and grandfather of this world."
+   },
+   {
+    "te": "వేద్యం పవిత్రమోంకార ఋక్ సామ యజురేవ చ",
+    "iast": "vedyaṁ pavitramoṅkāra ṛk sāma yajureva ca",
+    "meaning": "I am what is to be known, what purifies, the syllable oṁ, and the Ṛgveda, Sāmaveda, and Yajurveda."
+   }
+  ],
+  "words": [
+   {
+    "te": "పితా",
+    "iast": "pitā",
+    "meaning": "the father"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I am"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "of this"
+   },
+   {
+    "te": "జగతః",
+    "iast": "jagataḥ",
+    "meaning": "of the world"
+   },
+   {
+    "te": "మాతా",
+    "iast": "mātā",
+    "meaning": "the mother"
+   },
+   {
+    "te": "ధాతా",
+    "iast": "dhātā",
+    "meaning": "the sustainer; the ordainer"
+   },
+   {
+    "te": "పితా మహః",
+    "iast": "pitā-mahaḥ",
+    "meaning": "the grandfather"
+   },
+   {
+    "te": "వేద్యమ్",
+    "iast": "vedyam",
+    "meaning": "what is to be known"
+   },
+   {
+    "te": "పవిత్రమ్",
+    "iast": "pavitram",
+    "meaning": "what purifies"
+   },
+   {
+    "te": "ఓంకారః",
+    "iast": "oṅkāraḥ",
+    "meaning": "the syllable oṁ"
+   },
+   {
+    "te": "ఋక్",
+    "iast": "ṛk",
+    "meaning": "the Ṛgveda; its recited verse"
+   },
+   {
+    "te": "సామ",
+    "iast": "sāma",
+    "meaning": "the Sāmaveda; its sung chant"
+   },
+   {
+    "te": "యజుః",
+    "iast": "yajuḥ",
+    "meaning": "the Yajurveda; its ritual formula"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   }
+  ],
+  "summary": "Kṛṣṇa extends the list from the elements of sacrifice to the origins and support of the world. He also identifies himself with what is to be known, what purifies, the syllable oṁ, and three Vedas.",
+  "tatparyam": "ఈ జగత్తుకు తండ్రినీ, తల్లినీ, తాతనూ నేనే, దీన్ని నిలబెట్టేదీ నేనే. తెలుసుకోవాల్సిందీ, పవిత్రం చేసేదీ, ఓంకారమూ నేనే. ఋగ్వేదం, సామవేదం, యజుర్వేదం కూడా నేనే.",
+  "note": "Ṛk, sāma, and yajuḥ refer to the recited verse, the sung chant, and the sacrificial formula. These three kinds of sacred utterance give their names to the Vedas listed here."
+ },
+ {
+  "id": "bg9-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "గతిర్భర్తా ప్రభుః సాక్షీ నివాసః శరణం సుహృత్",
+    "iast": "gatirbhartā prabhuḥ sākṣī nivāsaḥ śaraṇaṁ suhṛt",
+    "meaning": "I am the goal, sustainer, lord, witness, dwelling place, refuge, and friend."
+   },
+   {
+    "te": "ప్రభవః ప్రలయః స్థానం నిధానం బీజమవ్యయమ్",
+    "iast": "prabhavaḥ pralayaḥ sthānaṁ nidhānaṁ bījamavyayam",
+    "meaning": "I am the origin, dissolution, foundation, storehouse, and imperishable seed."
+   }
+  ],
+  "words": [
+   {
+    "te": "గతిః",
+    "iast": "gatiḥ",
+    "meaning": "the goal; destination"
+   },
+   {
+    "te": "భర్తా",
+    "iast": "bhartā",
+    "meaning": "the sustainer"
+   },
+   {
+    "te": "ప్రభుః",
+    "iast": "prabhuḥ",
+    "meaning": "the lord"
+   },
+   {
+    "te": "సాక్షీ",
+    "iast": "sākṣī",
+    "meaning": "the witness"
+   },
+   {
+    "te": "నివాసః",
+    "iast": "nivāsaḥ",
+    "meaning": "the dwelling place"
+   },
+   {
+    "te": "శరణమ్",
+    "iast": "śaraṇam",
+    "meaning": "the refuge"
+   },
+   {
+    "te": "సుహృత్",
+    "iast": "suhṛt",
+    "meaning": "a friend; one who wishes others well"
+   },
+   {
+    "te": "ప్రభవః",
+    "iast": "prabhavaḥ",
+    "meaning": "the origin"
+   },
+   {
+    "te": "ప్రలయః",
+    "iast": "pralayaḥ",
+    "meaning": "the dissolution"
+   },
+   {
+    "te": "స్థానమ్",
+    "iast": "sthānam",
+    "meaning": "the foundation; place of support"
+   },
+   {
+    "te": "నిధానమ్",
+    "iast": "nidhānam",
+    "meaning": "the storehouse"
+   },
+   {
+    "te": "బీజమ్",
+    "iast": "bījam",
+    "meaning": "the seed"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "imperishable"
+   }
+  ],
+  "summary": "Kṛṣṇa continues describing his relation to the world. He names himself as its source and enduring support, and as the goal, witness, refuge, and friend of living beings.",
+  "tatparyam": "లోకానికి గమ్యం, దాన్ని పోషించేవాడు, పాలించేవాడు తానేనని శ్రీకృష్ణుడు చెబుతున్నాడు. జీవులకు తానే సాక్షి, నివాసం, ఆశ్రయం, మేలు కోరే మిత్రుడు. లోకం తనలోనే పుడుతుందని, నిలుస్తుందని, లయమవుతుందని, తానే అన్నిటికీ నిల్వస్థానమని, నశించని విత్తనమని అంటున్నాడు.",
+  "note": "Pralaya is the dissolution described in 9.7, when beings return to Kṛṣṇa’s prakṛti at the end of a cosmic cycle. The image of the seed points back to their emergence at the start of a new cycle."
+ },
+ {
+  "id": "bg9-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తపామ్యహమహం వర్షం నిగృహ్ణామ్యుత్సృజామి చ",
+    "iast": "tapāmyahamahaṁ varṣaṁ nigṛhṇāmyutsṛjāmi ca",
+    "meaning": "I give heat. I hold back the rain and send it forth."
+   },
+   {
+    "te": "అమృతం చైవ మృత్యుశ్చ సదసచ్చాహమర్జున",
+    "iast": "amṛtaṁ caiva mṛtyuśca sadasaccāhamarjuna",
+    "meaning": "I am immortality and death, and I am being and nonbeing, O Arjuna."
+   }
+  ],
+  "words": [
+   {
+    "te": "తపామి",
+    "iast": "tapāmi",
+    "meaning": "I give heat"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "వర్షమ్",
+    "iast": "varṣam",
+    "meaning": "the rain"
+   },
+   {
+    "te": "నిగృహ్ణామి",
+    "iast": "nigṛhṇāmi",
+    "meaning": "I hold back"
+   },
+   {
+    "te": "ఉత్సృజామి",
+    "iast": "utsṛjāmi",
+    "meaning": "I release; send forth"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అమృతమ్",
+    "iast": "amṛtam",
+    "meaning": "immortality"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "మృత్యుః",
+    "iast": "mṛtyuḥ",
+    "meaning": "death"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సత్ అసత్",
+    "iast": "sat asat",
+    "meaning": "being and nonbeing"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "అర్జున",
+    "iast": "arjuna",
+    "meaning": "O Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa brings the account of his presence into the familiar experience of heat and rain. He then identifies himself with immortality and death, and with being and nonbeing.",
+  "tatparyam": "“అర్జునా, వేడిని ఇచ్చేది నేనే. వానను ఆపేదీ, కురిపించేదీ నేనే. అమరత్వమూ మరణమూ నేనే, ఉన్నదీ లేనిదీ నేనే” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "Tapāmi, “I give heat,” comes from the same root as tapas, “austerity.” The related verb tapasyasi in 9.27 means “you practise austerity.”"
+ },
+ {
+  "id": "bg9-20",
+  "num": 20,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "త్రైవిద్యా మాం సోమపాః పూతపాపా యజ్ఞైరిష్ట్వా స్వర్గతిం ప్రార్థయంతే",
+    "iast": "traividyā māṁ somapāḥ pūtapāpā yajñairiṣṭvā svargatiṁ prārthayante",
+    "meaning": "Those versed in the three Vedas drink soma and are purified of sins. They worship me with sacrifices and pray to reach heaven."
+   },
+   {
+    "te": "తే పుణ్యమాసాద్య సురేంద్రలోకమశ్నంతి దివ్యాందివి దేవభోగాన్",
+    "iast": "te puṇyamāsādya surendralokamaśnanti divyāndivi devabhogān",
+    "meaning": "They reach Indra’s realm through their merit and enjoy the heavenly pleasures of the gods there."
+   }
+  ],
+  "words": [
+   {
+    "te": "త్రైవిద్యాః",
+    "iast": "traividyāḥ",
+    "meaning": "those versed in the three Vedas"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "సోమ పాః",
+    "iast": "soma-pāḥ",
+    "meaning": "drinkers of soma"
+   },
+   {
+    "te": "పూత పాపాః",
+    "iast": "pūta-pāpāḥ",
+    "meaning": "purified of sins"
+   },
+   {
+    "te": "యజ్ఞైః",
+    "iast": "yajñaiḥ",
+    "meaning": "through sacrifices"
+   },
+   {
+    "te": "ఇష్ట్వా",
+    "iast": "iṣṭvā",
+    "meaning": "having worshipped"
+   },
+   {
+    "te": "స్వర్ గతిమ్",
+    "iast": "svar-gatim",
+    "meaning": "passage to heaven"
+   },
+   {
+    "te": "ప్రార్థయంతే",
+    "iast": "prārthayante",
+    "meaning": "they seek; pray for"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "పుణ్యమ్",
+    "iast": "puṇyam",
+    "meaning": "the reward of merit"
+   },
+   {
+    "te": "ఆసాద్య",
+    "iast": "āsādya",
+    "meaning": "having reached"
+   },
+   {
+    "te": "సుర ఇంద్ర లోకమ్",
+    "iast": "sura-indra-lokam",
+    "meaning": "the realm of Indra, king of the gods"
+   },
+   {
+    "te": "అశ్నంతి",
+    "iast": "aśnanti",
+    "meaning": "they enjoy; partake of"
+   },
+   {
+    "te": "దివ్యాన్",
+    "iast": "divyān",
+    "meaning": "heavenly"
+   },
+   {
+    "te": "దివి",
+    "iast": "divi",
+    "meaning": "in heaven"
+   },
+   {
+    "te": "దేవ",
+    "iast": "deva",
+    "meaning": "of the gods"
+   },
+   {
+    "te": "భోగాన్",
+    "iast": "bhogān",
+    "meaning": "pleasures; enjoyments"
+   }
+  ],
+  "summary": "Kṛṣṇa turns to people who perform Vedic sacrifices in hope of heaven. The worshippers reach Indra’s realm and enjoy its pleasures, setting up the question of how long that reward lasts.",
+  "tatparyam": "మూడు వేదాలూ తెలిసినవారు సోమరసం తాగి పాపాల నుంచి విముక్తి పొందుతారు. వాళ్లు యజ్ఞాలతో నన్ను ఆరాధించి, స్వర్గాన్ని చేరాలని కోరుకుంటారు. తమ పుణ్యంతో ఇంద్రలోకానికి చేరి అక్కడ దేవతల దివ్య సుఖాలను అనుభవిస్తారు.",
+  "note": "The three Vedas named in 9.17 are Ṛg, Sāma, and Yajur. Soma here is the drink used in Vedic sacrifice."
+ },
+ {
+  "id": "bg9-21",
+  "num": 21,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "తే తం భుక్త్వా స్వర్గలోకం విశాలం క్షీణే పుణ్యే మర్త్యలోకం విశంతి",
+    "iast": "te taṁ bhuktvā svargalokaṁ viśālaṁ kṣīṇe puṇye martyalokaṁ viśanti",
+    "meaning": "After enjoying that vast heaven, they enter the mortal world when their merit runs out."
+   },
+   {
+    "te": "ఏవం త్రయీధర్మమనుప్రపన్నా గతాగతం కామకామా లభంతే",
+    "iast": "evaṁ trayīdharmamanuprapannā gatāgataṁ kāmakāmā labhante",
+    "meaning": "Thus those who follow the rites of the three Vedas and seek pleasures come and go."
+   }
+  ],
+  "words": [
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "that"
+   },
+   {
+    "te": "భుక్త్వా",
+    "iast": "bhuktvā",
+    "meaning": "having enjoyed"
+   },
+   {
+    "te": "స్వర్గ",
+    "iast": "svarga",
+    "meaning": "heaven"
+   },
+   {
+    "te": "లోకమ్",
+    "iast": "lokam",
+    "meaning": "realm; world"
+   },
+   {
+    "te": "విశాలమ్",
+    "iast": "viśālam",
+    "meaning": "vast; expansive"
+   },
+   {
+    "te": "క్షీణే",
+    "iast": "kṣīṇe",
+    "meaning": "exhausted; used up"
+   },
+   {
+    "te": "పుణ్యే",
+    "iast": "puṇye",
+    "meaning": "merit; here, when merit runs out"
+   },
+   {
+    "te": "మర్త్య",
+    "iast": "martya",
+    "meaning": "mortal"
+   },
+   {
+    "te": "లోకమ్",
+    "iast": "lokam",
+    "meaning": "realm; world"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "they enter"
+   },
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "త్రయీ ధర్మమ్",
+    "iast": "trayī-dharmam",
+    "meaning": "the rites taught by the three Vedas"
+   },
+   {
+    "te": "అనుప్రపన్నాః",
+    "iast": "anuprapannāḥ",
+    "meaning": "having followed; those who follow"
+   },
+   {
+    "te": "గత ఆగతమ్",
+    "iast": "gata-āgatam",
+    "meaning": "going and coming back"
+   },
+   {
+    "te": "కామ కామాః",
+    "iast": "kāma-kāmāḥ",
+    "meaning": "those who seek objects of desire"
+   },
+   {
+    "te": "లభంతే",
+    "iast": "labhante",
+    "meaning": "they obtain; experience"
+   }
+  ],
+  "summary": "The heavenly pleasures gained by sacrifice last only as long as the merit that earned them. When it runs out, those who seek these rewards return to the mortal world, continuing the cycle of going and coming back.",
+  "tatparyam": "వాళ్లు ఆ విశాలమైన స్వర్గలోకంలో సుఖాలు అనుభవించి, పుణ్యం అయిపోగానే మళ్లీ మనుషుల లోకానికి వస్తారు. ఇలా సుఖాలు కోరుతూ మూడు వేదాలు చెప్పిన కర్మలను ఆచరించేవారు స్వర్గానికి వెళ్లి తిరిగి వస్తూనే ఉంటారు.",
+  "note": "Both 9.20 and 9.21 are in Triṣṭubh, with two eleven-syllable quarters per printed line. In 9.21, the quarters break after viśālaṁ in the first line and anuprapannā in the second."
+ },
+ {
+  "id": "bg9-22",
+  "num": 22,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనన్యాశ్చింతయంతో మాం యే జనాః పర్యుపాసతే",
+    "iast": "ananyāścintayanto māṁ ye janāḥ paryupāsate",
+    "meaning": "For those who keep their thoughts on me alone and worship me wholeheartedly…"
+   },
+   {
+    "te": "తేషాం నిత్యాభియుక్తానాం యోగక్షేమం వహామ్యహమ్",
+    "iast": "teṣāṁ nityābhiyuktānāṁ yogakṣemaṁ vahāmyaham",
+    "meaning": "…those who remain steadily devoted, I provide what they lack and safeguard what they have."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనన్యాః",
+    "iast": "ananyāḥ",
+    "meaning": "devoted to no other"
+   },
+   {
+    "te": "చింతయంతః",
+    "iast": "cintayantaḥ",
+    "meaning": "thinking of; contemplating"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "who"
+   },
+   {
+    "te": "జనాః",
+    "iast": "janāḥ",
+    "meaning": "people"
+   },
+   {
+    "te": "పర్యుపాసతే",
+    "iast": "paryupāsate",
+    "meaning": "worship wholeheartedly"
+   },
+   {
+    "te": "తేషామ్",
+    "iast": "teṣām",
+    "meaning": "for them"
+   },
+   {
+    "te": "నిత్య అభియుక్తానామ్",
+    "iast": "nitya-abhiyuktānām",
+    "meaning": "of those who stay constantly devoted"
+   },
+   {
+    "te": "యోగ క్షేమమ్",
+    "iast": "yoga-kṣemam",
+    "meaning": "securing what is needed and keeping what is gained"
+   },
+   {
+    "te": "వహామి",
+    "iast": "vahāmi",
+    "meaning": "I carry; I take care of"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   }
+  ],
+  "summary": "After describing those who seek heavenly rewards, Kṛṣṇa turns to people who keep their minds on him and worship him alone. He says he provides what these steady devotees need and protects what they have.",
+  "tatparyam": "“ఎవరైతే నన్నే తలుస్తూ ఆరాధిస్తారో, ఎప్పుడూ నాపైనే మనస్సు నిలుపుతారో, వారికి కావలసింది సమకూర్చి, ఉన్నదాన్ని కాపాడతాను” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Śaṅkara glosses yoga-kṣema as gaining what one lacks and keeping what one gains. Rāmānuja understands the pair here as reaching Kṛṣṇa and never being reborn."
+ },
+ {
+  "id": "bg9-23",
+  "num": 23,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యేఽప్యన్యదేవతా భక్తా యజంతే శ్రద్ధయాన్వితాః",
+    "iast": "ye'pyanyadevatā bhaktā yajante śraddhayānvitāḥ",
+    "meaning": "Even those who are devoted to other deities and worship them with faith…"
+   },
+   {
+    "te": "తేఽపి మామేవ కౌంతేయ యజంత్యవిధిపూర్వకమ్",
+    "iast": "te'pi māmeva kaunteya yajantyavidhipūrvakam",
+    "meaning": "…worship me alone, O Kaunteya (Arjuna), though they do so in an improper way."
+   }
+  ],
+  "words": [
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అన్య దేవతా భక్తాః",
+    "iast": "anya-devatā-bhaktāḥ",
+    "meaning": "devotees of other deities"
+   },
+   {
+    "te": "యజంతే",
+    "iast": "yajante",
+    "meaning": "they worship; sacrifice"
+   },
+   {
+    "te": "శ్రద్ధయా",
+    "iast": "śraddhayā",
+    "meaning": "with faith"
+   },
+   {
+    "te": "అన్వితాః",
+    "iast": "anvitāḥ",
+    "meaning": "endowed with"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "too; also"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī"
+   },
+   {
+    "te": "యజంతి",
+    "iast": "yajanti",
+    "meaning": "they worship; sacrifice"
+   },
+   {
+    "te": "అవిధి పూర్వకమ్",
+    "iast": "avidhi-pūrvakam",
+    "meaning": "in an improper manner"
+   }
+  ],
+  "summary": "Kṛṣṇa says that worship offered to other deities with faith reaches him too. He qualifies how that worship is offered and explains the issue in the next verse.",
+  "tatparyam": "“అర్జునా, ఇతర దేవతలపై భక్తి ఉన్నవారు శ్రద్ధతో ఆ దేవతలను ఆరాధించినా వారు ఆరాధించేది నన్నే. అయితే వారు చేసే ఆరాధన సరైన పద్ధతిలో సాగదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Vidhi is a prescribed way of doing something. Here the next verse ties avidhi-pūrvakam, “in an improper way,” to a failure to recognize who receives the worship."
+ },
+ {
+  "id": "bg9-24",
+  "num": 24,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అహం హి సర్వయజ్ఞానాం భోక్తా చ ప్రభురేవ చ",
+    "iast": "ahaṁ hi sarvayajñānāṁ bhoktā ca prabhureva ca",
+    "meaning": "For I alone am both the recipient and lord of all sacrifices."
+   },
+   {
+    "te": "న తు మామభిజానంతి తత్త్వేనాతశ్చ్యవంతి తే",
+    "iast": "na tu māmabhijānanti tattvenātaścyavanti te",
+    "meaning": "Yet they do not know me as I truly am, and so they fall away."
+   }
+  ],
+  "words": [
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "సర్వ యజ్ఞానామ్",
+    "iast": "sarva-yajñānām",
+    "meaning": "of all sacrifices"
+   },
+   {
+    "te": "భోక్తా",
+    "iast": "bhoktā",
+    "meaning": "the recipient; the one who partakes"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ప్రభుః",
+    "iast": "prabhuḥ",
+    "meaning": "the lord"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "yet; however"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "అభిజానంతి",
+    "iast": "abhijānanti",
+    "meaning": "they recognize; know"
+   },
+   {
+    "te": "తత్త్వేన",
+    "iast": "tattvena",
+    "meaning": "as I truly am"
+   },
+   {
+    "te": "అతః",
+    "iast": "ataḥ",
+    "meaning": "therefore"
+   },
+   {
+    "te": "చ్యవంతి",
+    "iast": "cyavanti",
+    "meaning": "they fall away"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   }
+  ],
+  "summary": "Kṛṣṇa explains why worship offered to other deities reaches him. He receives and presides over every sacrifice, and he links the worshippers’ falling away to their failure to recognize him.",
+  "tatparyam": "“యజ్ఞాలన్నిటిలో అర్పించేదాన్ని స్వీకరించేది నేనే, ఆ యజ్ఞాలకు అధిపతిని కూడా నేనే. అయితే వాళ్లు నా నిజస్వరూపాన్ని గుర్తించరు. అందుకే వాళ్లు పొందినదాన్ని కోల్పోతారు” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "The root cyu means “to fall” or “to slip away.” The return from heaven in 9.21 gives a concrete example of an attained state that can be lost."
+ },
+ {
+  "id": "bg9-25",
+  "num": 25,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యాంతి దేవవ్రతా దేవాన్ పితౄన్యాంతి పితృవ్రతాః",
+    "iast": "yānti devavratā devān pitṝnyānti pitṛvratāḥ",
+    "meaning": "Those devoted to the gods go to the gods, and those devoted to the ancestors go to the ancestors."
+   },
+   {
+    "te": "భూతాని యాంతి భూతేజ్యా యాంతి మద్యాజినోఽపి మామ్",
+    "iast": "bhūtāni yānti bhūtejyā yānti madyājino'pi mām",
+    "meaning": "Those who worship spirits go to the spirits, and those who worship me come to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they go to"
+   },
+   {
+    "te": "దేవ వ్రతాః",
+    "iast": "deva-vratāḥ",
+    "meaning": "those devoted to the gods"
+   },
+   {
+    "te": "దేవాన్",
+    "iast": "devān",
+    "meaning": "the gods"
+   },
+   {
+    "te": "పితౄన్",
+    "iast": "pitṝn",
+    "meaning": "the ancestors"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they go to"
+   },
+   {
+    "te": "పితృ వ్రతాః",
+    "iast": "pitṛ-vratāḥ",
+    "meaning": "those devoted to the ancestors"
+   },
+   {
+    "te": "భూతాని",
+    "iast": "bhūtāni",
+    "meaning": "the spirits"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they go to"
+   },
+   {
+    "te": "భూత ఇజ్యాః",
+    "iast": "bhūta-ijyāḥ",
+    "meaning": "worshippers of spirits"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they go to"
+   },
+   {
+    "te": "మద్ యాజినః",
+    "iast": "mad-yājinaḥ",
+    "meaning": "those who worship me"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "too; also"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   }
+  ],
+  "summary": "Kṛṣṇa sets out four destinations according to the focus of worship. Worshippers reach the gods, ancestors, or spirits they revere, and those who worship Kṛṣṇa reach him.",
+  "tatparyam": "దేవతలను ఆరాధించేవారు దేవతలను చేరుతారు, పూర్వీకులను ఆరాధించేవారు పూర్వీకులను చేరుతారు. భూతాలను ఆరాధించేవారు భూతాలను చేరుతారు. తనను ఆరాధించేవారు తననే చేరుతారని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Bhūtāni refers here to spirits as recipients of worship. In 9.29, the related phrase sarva-bhūteṣu has the broader sense of “among all beings.”"
+ },
+ {
+  "id": "bg9-26",
+  "num": 26,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పత్రం పుష్పం ఫలం తోయం యో మే భక్త్యా ప్రయచ్ఛతి",
+    "iast": "patraṁ puṣpaṁ phalaṁ toyaṁ yo me bhaktyā prayacchati",
+    "meaning": "Whoever offers me a leaf, a flower, a fruit, or water with devotion…"
+   },
+   {
+    "te": "తదహం భక్త్యుపహృతమశ్నామి ప్రయతాత్మనః",
+    "iast": "tadahaṁ bhaktyupahṛtamaśnāmi prayatātmanaḥ",
+    "meaning": "…I accept that gift, offered with devotion by someone whose heart is pure."
+   }
+  ],
+  "words": [
+   {
+    "te": "పత్రమ్",
+    "iast": "patram",
+    "meaning": "a leaf"
+   },
+   {
+    "te": "పుష్పమ్",
+    "iast": "puṣpam",
+    "meaning": "a flower"
+   },
+   {
+    "te": "ఫలమ్",
+    "iast": "phalam",
+    "meaning": "a fruit"
+   },
+   {
+    "te": "తోయమ్",
+    "iast": "toyam",
+    "meaning": "water"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "భక్త్యా",
+    "iast": "bhaktyā",
+    "meaning": "with devotion"
+   },
+   {
+    "te": "ప్రయచ్ఛతి",
+    "iast": "prayacchati",
+    "meaning": "offers; gives"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that gift"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "భక్తి ఉపహృతమ్",
+    "iast": "bhakti-upahṛtam",
+    "meaning": "offered with devotion"
+   },
+   {
+    "te": "అశ్నామి",
+    "iast": "aśnāmi",
+    "meaning": "I accept; I partake of"
+   },
+   {
+    "te": "ప్రయత ఆత్మనః",
+    "iast": "prayata-ātmanaḥ",
+    "meaning": "from one whose heart is pure"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from the destinations of worship to what a person can offer him. He says he accepts even a leaf, a flower, a fruit, or water when it is given with devotion and a pure heart.",
+  "tatparyam": "“ఎవరైనా స్వచ్ఛమైన మనస్సుతో నాకు భక్తిగా ఓ ఆకైనా, పువ్వైనా, పండైనా, కాస్త నీళ్లైనా సమర్పిస్తే ఆ కానుకను స్వీకరిస్తాను” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Aśnāmi literally means “I eat” or “I partake.” Forms of the same verb describe enjoying heaven in 9.20 and Arjuna’s own eating in 9.27."
+ },
+ {
+  "id": "bg9-27",
+  "num": 27,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యత్కరోషి యదశ్నాసి యజ్జుహోషి దదాసి యత్",
+    "iast": "yatkaroṣi yadaśnāsi yajjuhoṣi dadāsi yat",
+    "meaning": "Whatever you do, whatever you eat, whatever you offer in the fire, whatever you give…"
+   },
+   {
+    "te": "యత్తపస్యసి కౌంతేయ తత్కురుష్వ మదర్పణమ్",
+    "iast": "yattapasyasi kaunteya tatkuruṣva madarpaṇam",
+    "meaning": "…whatever austerity you practise, O Kaunteya (Arjuna), make it an offering to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "కరోషి",
+    "iast": "karoṣi",
+    "meaning": "you do"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "అశ్నాసి",
+    "iast": "aśnāsi",
+    "meaning": "you eat"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "జుహోషి",
+    "iast": "juhoṣi",
+    "meaning": "you offer in the sacrificial fire"
+   },
+   {
+    "te": "దదాసి",
+    "iast": "dadāsi",
+    "meaning": "you give"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "తపస్యసి",
+    "iast": "tapasyasi",
+    "meaning": "you practise austerity"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that; all of that"
+   },
+   {
+    "te": "కురుష్వ",
+    "iast": "kuruṣva",
+    "meaning": "make; do"
+   },
+   {
+    "te": "మద్ అర్పణమ్",
+    "iast": "mad-arpaṇam",
+    "meaning": "an offering to me"
+   }
+  ],
+  "summary": "Kṛṣṇa extends the idea of an offering from the simple gifts of 9.26 to the things Arjuna does. Eating and ordinary actions join sacrifice, giving, and austerity as things he can offer.",
+  "tatparyam": "“అర్జునా, నువ్వు ఏ పని చేసినా, ఏది తిన్నా, అగ్నికి ఏది అర్పించినా, ఏది దానం చేసినా, ఏ తపస్సు చేసినా వాటన్నిటినీ నాకు సమర్పించు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Listen for the repeated yat, “whatever.” Its final t sounds like d before aśnāsi and like j before juhoṣi, giving yadaśnāsi and yajjuhoṣi in the chant."
+ },
+ {
+  "id": "bg9-28",
+  "num": 28,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శుభాశుభఫలైరేవం మోక్ష్యసే కర్మబంధనైః",
+    "iast": "śubhāśubhaphalairevaṁ mokṣyase karmabandhanaiḥ",
+    "meaning": "In this way you will be freed from the bonds of action that yield good and bad results."
+   },
+   {
+    "te": "సన్న్యాసయోగయుక్తాత్మా విముక్తో మాముపైష్యసి",
+    "iast": "sannyāsayogayuktātmā vimukto māmupaiṣyasi",
+    "meaning": "With your mind set on the yoga of renunciation, you will come to me once free."
+   }
+  ],
+  "words": [
+   {
+    "te": "శుభ అశుభ ఫలైః",
+    "iast": "śubha-aśubha-phalaiḥ",
+    "meaning": "bearing good and bad fruits"
+   },
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "in this way"
+   },
+   {
+    "te": "మోక్ష్యసే",
+    "iast": "mokṣyase",
+    "meaning": "you will be freed"
+   },
+   {
+    "te": "కర్మ బంధనైః",
+    "iast": "karma-bandhanaiḥ",
+    "meaning": "from the bonds of action"
+   },
+   {
+    "te": "సన్న్యాస యోగ యుక్త ఆత్మా",
+    "iast": "sannyāsa-yoga-yukta-ātmā",
+    "meaning": "with your mind set on the yoga of renunciation"
+   },
+   {
+    "te": "విముక్తః",
+    "iast": "vimuktaḥ",
+    "meaning": "released; freed"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; to me"
+   },
+   {
+    "te": "ఉపైష్యసి",
+    "iast": "upaiṣyasi",
+    "meaning": "you will reach; come to"
+   }
+  ],
+  "summary": "Kṛṣṇa gives the result of offering one’s actions to him. Arjuna will be freed from the bonds of actions with good and bad results, and this practice of renunciation will bring him to Kṛṣṇa.",
+  "tatparyam": "“ఇలా నీ కర్మలను నాకు సమర్పిస్తే, మంచి, చెడు ఫలాలనిచ్చే కర్మల బంధాల నుంచి బయటపడతావు. సన్న్యాసయోగంలో మనస్సు నిలిపి, ఆ బంధాలు తొలగాక నన్ను చేరుకుంటావు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Sannyāsa means renunciation. Here it describes offering one’s actions as in 9.27. Compare 5.10, where someone who offers actions to brahman is compared to a lotus leaf untouched by water."
+ },
+ {
+  "id": "bg9-29",
+  "num": 29,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సమోఽహం సర్వభూతేషు న మే ద్వేష్యోఽస్తి న ప్రియః",
+    "iast": "samo'haṁ sarvabhūteṣu na me dveṣyo'sti na priyaḥ",
+    "meaning": "I am impartial toward all beings. There is no one I dislike and no one I favour."
+   },
+   {
+    "te": "యే భజంతి తు మాం భక్త్యా మయి తే తేషు చాప్యహమ్",
+    "iast": "ye bhajanti tu māṁ bhaktyā mayi te teṣu cāpyaham",
+    "meaning": "Yet those who worship me with devotion are in me, and I am in them too."
+   }
+  ],
+  "words": [
+   {
+    "te": "సమః",
+    "iast": "samaḥ",
+    "meaning": "equal; impartial"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "సర్వ భూతేషు",
+    "iast": "sarva-bhūteṣu",
+    "meaning": "toward all beings"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ద్వేష్యః",
+    "iast": "dveṣyaḥ",
+    "meaning": "one I dislike; an object of aversion"
+   },
+   {
+    "te": "అస్తి",
+    "iast": "asti",
+    "meaning": "there is"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "one dear to me"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "భజంతి",
+    "iast": "bhajanti",
+    "meaning": "worship"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "yet; however"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "భక్త్యా",
+    "iast": "bhaktyā",
+    "meaning": "with devotion"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "in me"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "తేషు",
+    "iast": "teṣu",
+    "meaning": "in them"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "too; also"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   }
+  ],
+  "summary": "Kṛṣṇa says he treats all beings equally, with neither aversion nor favouritism. He describes the closeness of devotion by saying that his devotees are in him and he is in them.",
+  "tatparyam": "“జీవులందరి పట్ల నేను సమానంగా ఉంటాను. నాకు ఎవరిపైనా ద్వేషం లేదు, ఎవరినీ ప్రత్యేకంగా ఆదరించను. అయితే భక్తితో నన్ను ఆరాధించేవారు నాలో ఉంటారు, నేనూ వారిలో ఉంటాను” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Compare 9.4, where Kṛṣṇa speaks of all beings as dwelling in him. Here he uses “in me” and “in them” together to describe his relation to devotees."
+ },
+ {
+  "id": "bg9-30",
+  "num": 30,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అపి చేత్సుదురాచారో భజతే మామనన్యభాక్",
+    "iast": "api cetsudurācāro bhajate māmananyabhāk",
+    "meaning": "Even if someone of very bad conduct worships me with undivided devotion…"
+   },
+   {
+    "te": "సాధురేవ స మంతవ్యః సమ్యగ్వ్యవసితో హి సః",
+    "iast": "sādhureva sa mantavyaḥ samyagvyavasito hi saḥ",
+    "meaning": "…that person should be regarded as good, for their resolve is rightly set."
+   }
+  ],
+  "words": [
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "చేత్",
+    "iast": "cet",
+    "meaning": "if"
+   },
+   {
+    "te": "సు దుర్ ఆచారః",
+    "iast": "su-dur-ācāraḥ",
+    "meaning": "someone of very bad conduct"
+   },
+   {
+    "te": "భజతే",
+    "iast": "bhajate",
+    "meaning": "worships; devotes oneself"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "అనన్య భాక్",
+    "iast": "ananya-bhāk",
+    "meaning": "with undivided devotion"
+   },
+   {
+    "te": "సాధుః",
+    "iast": "sādhuḥ",
+    "meaning": "a good person; one of right conduct"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "మంతవ్యః",
+    "iast": "mantavyaḥ",
+    "meaning": "should be regarded as"
+   },
+   {
+    "te": "సమ్యక్",
+    "iast": "samyak",
+    "meaning": "rightly; properly"
+   },
+   {
+    "te": "వ్యవసితః",
+    "iast": "vyavasitaḥ",
+    "meaning": "resolved; firmly set"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   }
+  ],
+  "summary": "Kṛṣṇa says that even a person of very bad conduct should be regarded as righteous if they worship him with undivided devotion, because their resolve is rightly directed.",
+  "tatparyam": "“ఎంత చెడుగా ప్రవర్తించేవాళ్లైనా నన్నే ఆరాధిస్తే వాళ్లను మంచివాళ్లుగానే భావించాలి. ఎందుకంటే వాళ్ల సంకల్పం సరైనది” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Ananya-bhāk recalls ananyāḥ in 9.22. The next verse links rightly directed resolve to a change in conduct and the attainment of lasting peace."
+ },
+ {
+  "id": "bg9-31",
+  "num": 31,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "క్షిప్రం భవతి ధర్మాత్మా శశ్వచ్ఛాంతిం నిగచ్ఛతి",
+    "iast": "kṣipraṁ bhavati dharmātmā śaśvacchāntiṁ nigacchati",
+    "meaning": "That person soon becomes righteous and comes to lasting peace."
+   },
+   {
+    "te": "కౌంతేయ ప్రతిజానీహి న మే భక్తః ప్రణశ్యతి",
+    "iast": "kaunteya pratijānīhi na me bhaktaḥ praṇaśyati",
+    "meaning": "O Kaunteya (Arjuna), declare that my devotee does not perish."
+   }
+  ],
+  "words": [
+   {
+    "te": "క్షిప్రమ్",
+    "iast": "kṣipram",
+    "meaning": "soon; quickly"
+   },
+   {
+    "te": "భవతి",
+    "iast": "bhavati",
+    "meaning": "becomes"
+   },
+   {
+    "te": "ధర్మ ఆత్మా",
+    "iast": "dharma-ātmā",
+    "meaning": "a person of righteous character"
+   },
+   {
+    "te": "శశ్వత్",
+    "iast": "śaśvat",
+    "meaning": "forever; always"
+   },
+   {
+    "te": "శాంతిమ్",
+    "iast": "śāntim",
+    "meaning": "peace"
+   },
+   {
+    "te": "నిగచ్ఛతి",
+    "iast": "nigacchati",
+    "meaning": "attains; comes to"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī"
+   },
+   {
+    "te": "ప్రతిజానీహి",
+    "iast": "pratijānīhi",
+    "meaning": "declare; give your assurance"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my"
+   },
+   {
+    "te": "భక్తః",
+    "iast": "bhaktaḥ",
+    "meaning": "devotee"
+   },
+   {
+    "te": "ప్రణశ్యతి",
+    "iast": "praṇaśyati",
+    "meaning": "perishes; is lost"
+   }
+  ],
+  "summary": "The person described in 9.30 soon becomes righteous and finds lasting peace. Kṛṣṇa asks Arjuna himself to declare that a devotee of Kṛṣṇa does not perish.",
+  "tatparyam": "“అలాంటివారు త్వరలోనే ధర్మబద్ధంగా జీవిస్తారు, ఎప్పటికీ నిలిచే శాంతిని పొందుతారు. అర్జునా, నా భక్తుడు నశించడని నువ్వే ప్రకటించు” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "Compare 6.40, where Kṛṣṇa assures Arjuna that someone who does good does not come to a bad end. Here he asks Arjuna to voice the assurance about his devotee."
+ },
+ {
+  "id": "bg9-32",
+  "num": 32,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మాం హి పార్థ వ్యపాశ్రిత్య యేఽపి స్యుః పాపయోనయః",
+    "iast": "māṁ hi pārtha vyapāśritya ye'pi syuḥ pāpayonayaḥ",
+    "meaning": "For, O Pārtha (Arjuna), even those whose birth may be deemed sinful, once they take refuge in me…"
+   },
+   {
+    "te": "స్త్రియో వైశ్యాస్తథా శూద్రాస్తేఽపి యాంతి పరాం గతిమ్",
+    "iast": "striyo vaiśyāstathā śūdrāste'pi yānti parāṁ gatim",
+    "meaning": "…they too, along with women, vaiśyas, and śūdras, attain the highest goal."
+   }
+  ],
+  "words": [
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; in me"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā"
+   },
+   {
+    "te": "వ్యపాశ్రిత్య",
+    "iast": "vyapāśritya",
+    "meaning": "having taken refuge"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "స్యుః",
+    "iast": "syuḥ",
+    "meaning": "may be"
+   },
+   {
+    "te": "పాప యోనయః",
+    "iast": "pāpa-yonayaḥ",
+    "meaning": "those whose birth is deemed sinful"
+   },
+   {
+    "te": "స్త్రియః",
+    "iast": "striyaḥ",
+    "meaning": "women"
+   },
+   {
+    "te": "వైశ్యాః",
+    "iast": "vaiśyāḥ",
+    "meaning": "vaiśyas"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "as well; likewise"
+   },
+   {
+    "te": "శూద్రాః",
+    "iast": "śūdrāḥ",
+    "meaning": "śūdras"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even; too"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they attain; go to"
+   },
+   {
+    "te": "పరామ్",
+    "iast": "parām",
+    "meaning": "highest; supreme"
+   },
+   {
+    "te": "గతిమ్",
+    "iast": "gatim",
+    "meaning": "goal; destination"
+   }
+  ],
+  "summary": "Kṛṣṇa says that those who take refuge in him can attain the highest goal. He names women, vaiśyas, and śūdras, and uses the expression pāpa-yonayaḥ for people whose birth is deemed sinful.",
+  "tatparyam": "అర్జునా, ఎవరి జన్మను పాపజన్మగా భావిస్తారో వారు కూడా నన్ను ఆశ్రయించి పరమగతిని చేరుతారు. నన్ను ఆశ్రయించిన స్త్రీలు, వైశ్యులు, శూద్రులు కూడా ఆ గతిని పొందుతారు.",
+  "note": "Śaṅkara reads women, vaiśyas, and śūdras as the groups meant by pāpa-yonayaḥ. Rāmānuja’s wording allows the phrase to be read as a further group alongside them."
+ },
+ {
+  "id": "bg9-33",
+  "num": 33,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కిం పునర్బ్రాహ్మణాః పుణ్యా భక్తా రాజర్షయస్తథా",
+    "iast": "kiṁ punarbrāhmaṇāḥ puṇyā bhaktā rājarṣayastathā",
+    "meaning": "How much more so for virtuous brāhmaṇas and devoted royal sages?"
+   },
+   {
+    "te": "అనిత్యమసుఖం లోకమిమం ప్రాప్య భజస్వ మామ్",
+    "iast": "anityamasukhaṁ lokamimaṁ prāpya bhajasva mām",
+    "meaning": "Having come into this fleeting and unhappy world, worship me."
+   }
+  ],
+  "words": [
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what; how much"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "then; all the more"
+   },
+   {
+    "te": "బ్రాహ్మణాః",
+    "iast": "brāhmaṇāḥ",
+    "meaning": "brāhmaṇas"
+   },
+   {
+    "te": "పుణ్యాః",
+    "iast": "puṇyāḥ",
+    "meaning": "virtuous; meritorious"
+   },
+   {
+    "te": "భక్తాః",
+    "iast": "bhaktāḥ",
+    "meaning": "devoted"
+   },
+   {
+    "te": "రాజ ఋషయః",
+    "iast": "rāja-ṛṣayaḥ",
+    "meaning": "royal sages"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; as well"
+   },
+   {
+    "te": "అనిత్యమ్",
+    "iast": "anityam",
+    "meaning": "impermanent; fleeting"
+   },
+   {
+    "te": "అసుఖమ్",
+    "iast": "asukham",
+    "meaning": "unhappy; without lasting comfort"
+   },
+   {
+    "te": "లోకమ్",
+    "iast": "lokam",
+    "meaning": "world"
+   },
+   {
+    "te": "ఇమమ్",
+    "iast": "imam",
+    "meaning": "this"
+   },
+   {
+    "te": "ప్రాప్య",
+    "iast": "prāpya",
+    "meaning": "having come into; having reached"
+   },
+   {
+    "te": "భజస్వ",
+    "iast": "bhajasva",
+    "meaning": "worship; devote yourself to"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   }
+  ],
+  "summary": "Kṛṣṇa extends the preceding assurance to virtuous brāhmaṇas and devoted royal sages. He then turns directly to Arjuna, urging him to worship while living in a world marked by impermanence and unhappiness.",
+  "tatparyam": "“పుణ్యవంతులైన బ్రాహ్మణులూ, భక్తిగల రాజర్షులూ పరమగతిని చేరుతారని ప్రత్యేకంగా చెప్పాలా? నిలకడా సుఖమూ లేని ఈ లోకంలోకి వచ్చావు కాబట్టి నన్ను ఆరాధించు” అని శ్రీకృష్ణుడు అర్జునుడితో చెబుతున్నాడు.",
+  "note": "A rājarṣi is both a ruler and a sage. In 4.2, Kṛṣṇa says that a succession of royal sages received the yoga he is teaching Arjuna."
+ },
+ {
+  "id": "bg9-34",
+  "num": 34,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మన్మనా భవ మద్భక్తో మద్యాజీ మాం నమస్కురు",
+    "iast": "manmanā bhava madbhakto madyājī māṁ namaskuru",
+    "meaning": "Keep your mind on me, be my devotee, worship me, and bow to me."
+   },
+   {
+    "te": "మామేవైష్యసి యుక్త్వైవమాత్మానం మత్పరాయణః",
+    "iast": "māmevaiṣyasi yuktvaivamātmānaṁ matparāyaṇaḥ",
+    "meaning": "With yourself steadied in this way and with me as your highest goal, you will come to me alone."
+   }
+  ],
+  "words": [
+   {
+    "te": "మత్ మనాః",
+    "iast": "mat-manāḥ",
+    "meaning": "with your mind on me"
+   },
+   {
+    "te": "భవ",
+    "iast": "bhava",
+    "meaning": "be; become"
+   },
+   {
+    "te": "మద్ భక్తః",
+    "iast": "mad-bhaktaḥ",
+    "meaning": "my devotee"
+   },
+   {
+    "te": "మద్ యాజీ",
+    "iast": "mad-yājī",
+    "meaning": "one who worships me"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; to me"
+   },
+   {
+    "te": "నమస్ కురు",
+    "iast": "namas-kuru",
+    "meaning": "bow; pay homage"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; to me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; indeed"
+   },
+   {
+    "te": "ఏష్యసి",
+    "iast": "eṣyasi",
+    "meaning": "you will come"
+   },
+   {
+    "te": "యుక్త్వా",
+    "iast": "yuktvā",
+    "meaning": "having steadied; having directed"
+   },
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "in this way"
+   },
+   {
+    "te": "ఆత్మానమ్",
+    "iast": "ātmānam",
+    "meaning": "yourself"
+   },
+   {
+    "te": "మత్ పరాయణః",
+    "iast": "mat-parāyaṇaḥ",
+    "meaning": "with me as your highest goal"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the chapter by telling Arjuna how to practise devotion through thought, worship, and bowing. With Kṛṣṇa as his highest goal and his whole self directed that way, Arjuna will reach him.",
+  "tatparyam": "“నీ మనస్సును నాపైనే నిలుపు. నా భక్తుడిగా ఉండు, నన్ను ఆరాధించు, నాకు నమస్కరించు. నన్నే పరమగమ్యంగా పెట్టుకుని ఇలా నాకు అంకితమైతే నన్నే చేరుకుంటావు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The four instructions in the first line appear again in 18.65. In both places Kṛṣṇa follows them with the assurance that Arjuna will reach him."
+ }
+]
