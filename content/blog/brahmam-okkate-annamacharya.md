@@ -22,6 +22,26 @@ ShowReadingTime: false
 
 <div class="annamayya">
 
+A rendition of this song by Chanticleer, the a cappella choir, is going viral, so I wanted to dig a little into what it means.
+
+{{< youtube id="JANs64oZf8s" title="Brahmam Okkate, sung by Chanticleer" loading="lazy" >}}
+
+This song has stayed with me since I first heard it, especially these two lines:
+
+<p class="te">మెండైన బ్రాహ్మణుడు మెట్టు భూమి యొకటే<br>
+ఛండాలుడుండేటి సరిభూమి యొకటే</p>
+
+<p class="tr">meṇḍaina brāhmaṇuḍu meṭṭu bhūmi yokaṭē<br>
+chaṇḍāluḍuṇḍēṭi saribhūmi yokaṭē</p>
+
+The ground the highest of the high walks on is the same ground the lowest of the low lives on.
+
+To me, this says that we are all the same. Each of us has a soul, which is a miracle in itself, created by God, and God lives in everyone. Think of God however you like. It could be a higher being, or the things we don't understand and cannot comprehend. Either way, it is far more marvelous than anything in our imagination.
+
+So whenever things turn petty or extreme, it's good to come back to this: everyone is the same, everything is the same. There is something far more miraculous for us to be wowed by and grateful for, and next to it, everything else is of no consequence.
+
+---
+
 *Brahmam Okkaṭē*, also known by its refrain *Tandanāna Āhi*, is a Telugu poem by Tallapaka Annamacharya (Annamayya), the 15th-century saint-poet of Tirumala. Its message fits in one line: **there is only one God, and that God lives equally in every being**, so the walls we build out of caste, wealth and status are not real.
 
 <p class="meta">Raga Bowli · Ādi tāḷa · TTD copper plate 177-5, volume 2-385</p>
