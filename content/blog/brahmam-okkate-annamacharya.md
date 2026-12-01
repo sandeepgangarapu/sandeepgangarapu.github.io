@@ -12,7 +12,6 @@ ShowReadingTime: false
 <style>
   .annamayya .te { font-size: 1.25em; line-height: 1.9; color: var(--heading-color); margin: 1.4em 0 0.3em; }
   .annamayya .tr { font-style: italic; line-height: 1.7; opacity: 0.8; margin: 0 0 1.2em; }
-  .annamayya .meta { opacity: 0.8; margin-top: -0.4em; }
   .annamayya table { border-collapse: collapse; font-size: 0.95em; margin: 0.4em 0 1.2em; }
   .annamayya th { text-align: left; font-weight: 600; padding: 0.3em 0.8em 0.3em 0; border-bottom: 1px solid rgba(127, 127, 127, 0.45); }
   .annamayya td { vertical-align: top; padding: 0.35em 0.8em 0.35em 0; border-bottom: 1px solid rgba(127, 127, 127, 0.2); }
@@ -26,7 +25,9 @@ A rendition of this song by Chanticleer, the a cappella choir, is going viral, s
 
 {{< youtube id="JANs64oZf8s" title="Brahmam Okkate, sung by Chanticleer" loading="lazy" >}}
 
-This song has stayed with me since I first heard it, especially these two lines:
+*Brahmam Okkaṭē* ("Brahman is one") was written by Annamacharya, the 15th-century saint-poet of Tirumala, at a time when caste decided where a person could walk, eat or worship. Annamayya, himself a Brahmin, points to things no one can deny. Sleep, hunger, desire, time, air and sunlight are the same for king and servant, god and insect, rich and poor, elephant and dog. One God lives in every being, so the walls of high and low are ours, not God's. He set it to a village folk tune so that anyone could sing it.
+
+The song has stayed with me since I first heard it, especially these two lines:
 
 <p class="te">మెండైన బ్రాహ్మణుడు మెట్టు భూమి యొకటే<br>
 ఛండాలుడుండేటి సరిభూమి యొకటే</p>
@@ -40,25 +41,9 @@ To me, this says that we are all the same. Each of us has a soul, which is a mir
 
 So whenever things turn petty or extreme, it's good to come back to this: everyone is the same, everything is the same. There is something far more miraculous for us to be wowed by and grateful for, and next to it, everything else is of no consequence.
 
----
-
-*Brahmam Okkaṭē*, also known by its refrain *Tandanāna Āhi*, is a Telugu poem by Tallapaka Annamacharya (Annamayya), the 15th-century saint-poet of Tirumala. Its message fits in one line: **there is only one God, and that God lives equally in every being**, so the walls we build out of caste, wealth and status are not real.
-
-<p class="meta">Raga Bowli · Ādi tāḷa · TTD copper plate 177-5, volume 2-385</p>
-
-## What Annamayya is saying
-
-Annamayya lived in the 1400s, when caste decided where a person could walk, eat or worship. In this poem he, himself a Brahmin, sings that the priest and the outcaste stand on the same ground.
-
-His argument is simple. He points to things nobody can deny: sleep, desire, time, hunger, air and sunlight. Each is the same for king and servant, god and insect, rich and poor, elephant and dog. If the world God made treats every being alike, then the walls of high and low are ours, not God's.
-
-Beneath the examples is Vedanta. There is only one reality, Brahman, and Hari lives in every creature as its inner Self. To look down on any being is to look down on the Lord within it.
-
-He also chose a form to match the message. Instead of a learned court style, he used a folk tune with dancing syllables, *tandanāna*, so that ordinary people could sing it. They still do.
-
 ## The poem
 
-Each section gives the Telugu, a transliteration, an English translation, the meaning of each word and the inner meaning. In the Telugu, words are often joined by a small sound (*n* or *y*). For example, *nidrayu nokaṭē* is *nidrayu + okaṭē*, "the sleep is the same."
+Each section gives the Telugu, a transliteration, a translation, word meanings and the inner meaning. Words are often joined by a small sound (*n* or *y*): *nidrayu nokaṭē* is *nidrayu + okaṭē*, "the sleep is the same."
 
 ## Refrain
 
