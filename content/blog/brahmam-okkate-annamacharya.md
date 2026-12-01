@@ -26,6 +26,18 @@ ShowReadingTime: false
 
 <p class="meta">Raga Bowli · Ādi tāḷa · TTD copper plate 177-5, volume 2-385</p>
 
+## What Annamayya is saying
+
+Annamayya lived in the 1400s, when caste decided where a person could walk, eat or worship. In this poem he, himself a Brahmin, sings that the priest and the outcaste stand on the same ground.
+
+His argument is simple. He points to things nobody can deny: sleep, desire, time, hunger, air and sunlight. Each is the same for king and servant, god and insect, rich and poor, elephant and dog. If the world God made treats every being alike, then the walls of high and low are ours, not God's.
+
+Beneath the examples is Vedanta. There is only one reality, Brahman, and Hari lives in every creature as its inner Self. To look down on any being is to look down on the Lord within it.
+
+He also chose a form to match the message. Instead of a learned court style, he used a folk tune with dancing syllables, *tandanāna*, so that ordinary people could sing it. They still do.
+
+## The poem
+
 Each section gives the Telugu, a transliteration, an English translation, the meaning of each word and the inner meaning. In the Telugu, words are often joined by a small sound (*n* or *y*). For example, *nidrayu nokaṭē* is *nidrayu + okaṭē*, "the sleep is the same."
 
 ## Refrain
@@ -221,18 +233,13 @@ jaḍiyu śrīvēṅkaṭēśvaru nāma mokaṭē</p>
 
 **Inner meaning:** The sun does not check who is great and who is lowly, and neither does God's grace. Annamayya ends with the Lord's name. Just as the world's basic gifts are shared by all, the name of Venkateswara protects saint and sinner equally. No one is too low, too poor or too sinful to reach God.
 
-## What Annamayya is saying
-
-Annamayya lived in the 1400s, when caste decided where a person could walk, eat or worship. In this poem he, himself a Brahmin, sings that the priest and the outcaste stand on the same ground.
-
-His argument is simple. He points to things nobody can deny: sleep, desire, time, hunger, air and sunlight. Each is the same for king and servant, god and insect, rich and poor, elephant and dog. If the world God made treats every being alike, then the walls of high and low are ours, not God's.
-
-Beneath the examples is Vedanta. There is only one reality, Brahman, and Hari lives in every creature as its inner Self. To look down on any being is to look down on the Lord within it.
-
-He also chose a form to match the message. Instead of a learned court style, he used a folk tune with dancing syllables, *tandanāna*, so that ordinary people could sing it. They still do.
-
 ---
 
-**Sources.** The Telugu text follows the Tirumala Tirupati Devasthanams (TTD) edition, as given on [this TTD-sourced lyrics page](https://annamayya-u.blogspot.com/2010/09/tamdanana-ahi.html) and on [Annamacharya Practical Philosopher](https://annamacharyapracticalphlosopher.blogspot.com/2024/03/199-tamdanana-ahi-tamdanana-pure.html), with two small printing slips corrected (*vāyuvu*, *eṇḍokaṭē*). I compared word meanings across those pages and [this explanation](https://humdrumhohum.blogspot.com/2011/03/brahmamokate-parabrahmamokate.html), and checked rare words in C. P. Brown's [Telugu-English Dictionary](https://dsal.uchicago.edu/dictionaries/brown/). Sung versions differ slightly in wording.
+**Sources**
+
+- [Tandanaana Ahi, Telugu and English lyrics with meaning (TTD text)](https://annamayya-u.blogspot.com/2010/09/tamdanana-ahi.html)
+- [Annamacharya Practical Philosopher, #199](https://annamacharyapracticalphlosopher.blogspot.com/2024/03/199-tamdanana-ahi-tamdanana-pure.html)
+- [Brahmamokate Parabrahmamokate, meaning](https://humdrumhohum.blogspot.com/2011/03/brahmamokate-parabrahmamokate.html)
+- [C. P. Brown, Telugu-English Dictionary](https://dsal.uchicago.edu/dictionaries/brown/)
 
 </div>
