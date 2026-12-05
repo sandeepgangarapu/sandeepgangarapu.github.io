@@ -1,0 +1,1883 @@
+[
+ {
+  "id": "bg15-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "ఊర్ధ్వమూలమధఃశాఖమశ్వత్థం ప్రాహురవ్యయమ్",
+    "iast": "ūrdhvamūlamadhaḥśākhamaśvatthaṁ prāhuravyayam",
+    "meaning": "They speak of an enduring aśvattha tree with its root above and branches below."
+   },
+   {
+    "te": "ఛందాంసి యస్య పర్ణాని యస్తం వేద స వేదవిత్",
+    "iast": "chandāṁsi yasya parṇāni yastaṁ veda sa vedavit",
+    "meaning": "Its leaves are the Vedic hymns. Whoever knows this tree knows the Vedas."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఊర్ధ్వ మూలమ్",
+    "iast": "ūrdhva-mūlam",
+    "meaning": "with its root above"
+   },
+   {
+    "te": "అధః శాఖమ్",
+    "iast": "adhaḥ-śākham",
+    "meaning": "with its branches below"
+   },
+   {
+    "te": "అశ్వత్థమ్",
+    "iast": "aśvattham",
+    "meaning": "the sacred fig tree"
+   },
+   {
+    "te": "ప్రాహుః",
+    "iast": "prāhuḥ",
+    "meaning": "they say; they describe"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "enduring; imperishable"
+   },
+   {
+    "te": "ఛందాంసి",
+    "iast": "chandāṁsi",
+    "meaning": "Vedic hymns"
+   },
+   {
+    "te": "యస్య",
+    "iast": "yasya",
+    "meaning": "whose"
+   },
+   {
+    "te": "పర్ణాని",
+    "iast": "parṇāni",
+    "meaning": "leaves"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "it; that tree"
+   },
+   {
+    "te": "వేద",
+    "iast": "veda",
+    "meaning": "knows"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "వేద విత్",
+    "iast": "veda-vit",
+    "meaning": "a knower of the Vedas"
+   }
+  ],
+  "summary": "Kṛṣṇa opens the chapter by picturing the world of repeated birth as an enduring aśvattha tree, with its root above and its branches below. The Vedic hymns are its leaves, and knowing the tree is said to be knowing the Vedas.",
+  "tatparyam": "వేరు పైన, కొమ్మలు కింద ఉండే అశ్వత్థ వృక్షం నశించదని అంటారు. వేద మంత్రాలే దాని ఆకులు. ఆ చెట్టు స్వరూపం తెలిసినవాడే వేదాలు తెలిసినవాడని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Aśvattha is the sacred fig tree. The Kaṭha Upaniṣad (2.3.1) also pictures an aśvattha with its root above and branches below. Here Kṛṣṇa develops the image to show how life in saṁsāra is sustained and how one can leave it."
+ },
+ {
+  "id": "bg15-02",
+  "num": 2,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "అధశ్చోర్ధ్వం ప్రసృతాస్తస్య శాఖా గుణప్రవృద్ధా విషయప్రవాలాః",
+    "iast": "adhaścordhvaṁ prasṛtāstasya śākhā guṇapravṛddhā viṣayapravālāḥ",
+    "meaning": "Its branches spread below and above, fed by the guṇas, with objects of the senses as their shoots."
+   },
+   {
+    "te": "అధశ్చ మూలాన్యనుసంతతాని కర్మానుబంధీని మనుష్యలోకే",
+    "iast": "adhaśca mūlānyanusantatāni karmānubandhīni manuṣyaloke",
+    "meaning": "Roots also spread downward, binding people to action in the human world."
+   }
+  ],
+  "words": [
+   {
+    "te": "అధః",
+    "iast": "adhaḥ",
+    "meaning": "below; downward"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఊర్ధ్వమ్",
+    "iast": "ūrdhvam",
+    "meaning": "above; upward"
+   },
+   {
+    "te": "ప్రసృతాః",
+    "iast": "prasṛtāḥ",
+    "meaning": "spread out"
+   },
+   {
+    "te": "తస్య",
+    "iast": "tasya",
+    "meaning": "its; of that tree"
+   },
+   {
+    "te": "శాఖాః",
+    "iast": "śākhāḥ",
+    "meaning": "branches"
+   },
+   {
+    "te": "గుణ ప్రవృద్ధాః",
+    "iast": "guṇa-pravṛddhāḥ",
+    "meaning": "nourished by the guṇas"
+   },
+   {
+    "te": "విషయ ప్రవాలాః",
+    "iast": "viṣaya-pravālāḥ",
+    "meaning": "with sense objects as tender shoots"
+   },
+   {
+    "te": "అధః",
+    "iast": "adhaḥ",
+    "meaning": "below; downward"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "మూలాని",
+    "iast": "mūlāni",
+    "meaning": "roots"
+   },
+   {
+    "te": "అనుసంతతాని",
+    "iast": "anusantatāni",
+    "meaning": "spread out; extended"
+   },
+   {
+    "te": "కర్మ అనుబంధీని",
+    "iast": "karma-anubandhīni",
+    "meaning": "bound up with action; giving rise to action"
+   },
+   {
+    "te": "మనుష్య లోకే",
+    "iast": "manuṣya-loke",
+    "meaning": "in the human world"
+   }
+  ],
+  "summary": "The branches of the tree grow upward and downward, nourished by the guṇas, and put out shoots in the form of sense objects. Its downward roots picture the ties that bind people to action in the human world.",
+  "tatparyam": "ఆ చెట్టు కొమ్మలు గుణాల వల్ల పెరిగి కిందకీ పైకీ విస్తరించాయి. ఇంద్రియాలకు అందే విషయాలే వాటి చిగుళ్లు. కిందికి వ్యాపించిన వేర్లు మనుషులను కర్మలకు కట్టిపడేస్తాయి.",
+  "note": "The three guṇas described in 14.5 are sattva, rajas, and tamas, qualities of prakṛti. The root above belongs to the opening image in 15.1. The roots spreading downward here show how the tree takes hold in human life."
+ },
+ {
+  "id": "bg15-03",
+  "num": 3,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "న రూపమస్యేహ తథోపలభ్యతే నాంతో న చాదిర్న చ సంప్రతిష్ఠా",
+    "iast": "na rūpamasyeha tathopalabhyate nānto na cādirna ca sampratiṣṭhā",
+    "meaning": "Its form is not seen here as described, nor are its end, beginning, or foundation."
+   },
+   {
+    "te": "అశ్వత్థమేనం సువిరూఢమూలమసంగశస్త్రేణ దృఢేన ఛిత్త్వా",
+    "iast": "aśvatthamenaṁ suvirūḍhamūlamasaṅgaśastreṇa dṛḍhena chittvā",
+    "meaning": "Having cut down this deeply rooted aśvattha with the firm axe of detachment…"
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form; shape"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "of this tree"
+   },
+   {
+    "te": "ఇహ",
+    "iast": "iha",
+    "meaning": "here; in this world"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "in that way; as described"
+   },
+   {
+    "te": "ఉపలభ్యతే",
+    "iast": "upalabhyate",
+    "meaning": "is perceived"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; nor"
+   },
+   {
+    "te": "అంతః",
+    "iast": "antaḥ",
+    "meaning": "end"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; nor"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఆదిః",
+    "iast": "ādiḥ",
+    "meaning": "beginning"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; nor"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సంప్రతిష్ఠా",
+    "iast": "sampratiṣṭhā",
+    "meaning": "foundation; firm footing"
+   },
+   {
+    "te": "అశ్వత్థమ్",
+    "iast": "aśvattham",
+    "meaning": "the sacred fig tree"
+   },
+   {
+    "te": "ఏనమ్",
+    "iast": "enam",
+    "meaning": "this"
+   },
+   {
+    "te": "సువిరూఢ మూలమ్",
+    "iast": "suvirūḍha-mūlam",
+    "meaning": "with deeply grown roots"
+   },
+   {
+    "te": "అసంగ శస్త్రేణ",
+    "iast": "asaṅga-śastreṇa",
+    "meaning": "with the axe of detachment"
+   },
+   {
+    "te": "దృఢేన",
+    "iast": "dṛḍhena",
+    "meaning": "firm; strong"
+   },
+   {
+    "te": "ఛిత్త్వా",
+    "iast": "chittvā",
+    "meaning": "having cut down"
+   }
+  ],
+  "summary": "The tree’s full shape and its beginning, end, and firm footing are beyond what can be seen here. Kṛṣṇa turns from describing the tree to telling Arjuna how to cut it down, using detachment as the axe.",
+  "tatparyam": "ఈ చెట్టు రూపం చెప్పినట్టుగా ఈ లోకంలో కనిపించదు. దాని మొదలు, చివర, ఆధారం కూడా తెలియవు. వేర్లు లోతుగా పాతుకున్న ఈ అశ్వత్థ వృక్షాన్ని అనుబంధాలను వదులుకోవడమనే గట్టి ఆయుధంతో నరకాలి.",
+  "note": "The opening quarter, through tathopalabhyate, has twelve syllables. The second line ends with chittvā, “having cut down,” and the sentence continues in 15.4 with what to do next."
+ },
+ {
+  "id": "bg15-04",
+  "num": 4,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "తతః పదం తత్పరిమార్గితవ్యమ్ యస్మిన్గతా న నివర్తంతి భూయః",
+    "iast": "tataḥ padaṁ tatparimārgitavyam yasmingatā na nivartanti bhūyaḥ",
+    "meaning": "…then one should seek that goal. Those who reach it never return."
+   },
+   {
+    "te": "తమేవ చాద్యం పురుషం ప్రపద్యే యతః ప్రవృత్తిః ప్రసృతా పురాణీ",
+    "iast": "tameva cādyaṁ puruṣaṁ prapadye yataḥ pravṛttiḥ prasṛtā purāṇī",
+    "meaning": "“I take refuge in that very primal Person, from whom this ancient activity has spread.”"
+   }
+  ],
+  "words": [
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then; after that"
+   },
+   {
+    "te": "పదమ్",
+    "iast": "padam",
+    "meaning": "place; goal"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "పరిమార్గితవ్యమ్",
+    "iast": "parimārgitavyam",
+    "meaning": "is to be sought"
+   },
+   {
+    "te": "యస్మిన్",
+    "iast": "yasmin",
+    "meaning": "to which"
+   },
+   {
+    "te": "గతాః",
+    "iast": "gatāḥ",
+    "meaning": "those who have reached"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "నివర్తంతి",
+    "iast": "nivartanti",
+    "meaning": "they return"
+   },
+   {
+    "te": "భూయః",
+    "iast": "bhūyaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "him; that one"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "very; indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఆద్యమ్",
+    "iast": "ādyam",
+    "meaning": "primal; original"
+   },
+   {
+    "te": "పురుషమ్",
+    "iast": "puruṣam",
+    "meaning": "Person; Being"
+   },
+   {
+    "te": "ప్రపద్యే",
+    "iast": "prapadye",
+    "meaning": "I take refuge"
+   },
+   {
+    "te": "యతః",
+    "iast": "yataḥ",
+    "meaning": "from whom"
+   },
+   {
+    "te": "ప్రవృత్తిః",
+    "iast": "pravṛttiḥ",
+    "meaning": "activity; unfolding"
+   },
+   {
+    "te": "ప్రసృతా",
+    "iast": "prasṛtā",
+    "meaning": "has spread forth"
+   },
+   {
+    "te": "పురాణీ",
+    "iast": "purāṇī",
+    "meaning": "ancient; age-old"
+   }
+  ],
+  "summary": "After cutting down the tree, one is to seek the goal from which there is no return. Kṛṣṇa gives the words of taking refuge in the primal Person, the source from whom the age-old activity of the world has spread.",
+  "tatparyam": "ఆ చెట్టును నరికాక, ఎక్కడికి చేరినవాళ్లు ఇక తిరిగి రారో ఆ స్థానాన్ని వెతకాలి. ఎప్పటినుంచో సాగుతున్న ఈ జగత్తు నడక ఎవరి నుంచి మొదలైందో, ఆ ఆదిపురుషుడినే ఆశ్రయించాలి.",
+  "note": "Padam can mean a place, state, or goal. Verse 15.6 calls this same goal Kṛṣṇa’s highest abode. Prapadye is in the first person, giving the seeker’s act of taking refuge in direct speech."
+ },
+ {
+  "id": "bg15-05",
+  "num": 5,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "నిర్మానమోహా జితసంగదోషా అధ్యాత్మనిత్యా వినివృత్తకామాః",
+    "iast": "nirmānamohā jitasaṅgadoṣā adhyātmanityā vinivṛttakāmāḥ",
+    "meaning": "Free of pride and delusion, having overcome attachment, steady in the Self, their desires gone…"
+   },
+   {
+    "te": "ద్వంద్వైర్విముక్తాః సుఖదుఃఖసంజ్ఞైర్గచ్ఛంత్యమూఢాః పదమవ్యయం తత్",
+    "iast": "dvandvairvimuktāḥ sukhaduḥkhasañjñairgacchantyamūḍhāḥ padamavyayaṁ tat",
+    "meaning": "…free of the opposites called pleasure and pain, these clear-sighted people reach that imperishable goal."
+   }
+  ],
+  "words": [
+   {
+    "te": "నిర్ మాన మోహాః",
+    "iast": "nir-māna-mohāḥ",
+    "meaning": "free from pride and delusion"
+   },
+   {
+    "te": "జిత సంగ దోషాః",
+    "iast": "jita-saṅga-doṣāḥ",
+    "meaning": "those who have overcome the fault of attachment"
+   },
+   {
+    "te": "అధ్యాత్మ నిత్యాః",
+    "iast": "adhyātma-nityāḥ",
+    "meaning": "steadfast in contemplation of the Self"
+   },
+   {
+    "te": "వినివృత్త కామాః",
+    "iast": "vinivṛtta-kāmāḥ",
+    "meaning": "those whose desires have fallen away"
+   },
+   {
+    "te": "ద్వంద్వైః",
+    "iast": "dvandvaiḥ",
+    "meaning": "from pairs of opposites"
+   },
+   {
+    "te": "విముక్తాః",
+    "iast": "vimuktāḥ",
+    "meaning": "freed; released"
+   },
+   {
+    "te": "సుఖ దుఃఖ సంజ్ఞైః",
+    "iast": "sukha-duḥkha-sañjñaiḥ",
+    "meaning": "called pleasure and pain"
+   },
+   {
+    "te": "గచ్ఛంతి",
+    "iast": "gacchanti",
+    "meaning": "they go; they reach"
+   },
+   {
+    "te": "అమూఢాః",
+    "iast": "amūḍhāḥ",
+    "meaning": "the undeluded; clear-sighted people"
+   },
+   {
+    "te": "పదమ్",
+    "iast": "padam",
+    "meaning": "place; goal"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "imperishable"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   }
+  ],
+  "summary": "Kṛṣṇa describes those who reach the imperishable goal. They have overcome attachment, pride, and delusion, remain steady in the Self, and are free from desires and from the hold of pleasure and pain.",
+  "tatparyam": "గర్వాన్నీ మోహాన్నీ వదిలి, అనుబంధాలను జయించి, ఎప్పుడూ ఆత్మమీదే దృష్టి ఉంచి, కోరికలు విడిచి, సుఖదుఃఖాలనే ద్వంద్వాల నుంచి బయటపడినవాళ్లు స్పష్టమైన అవగాహనతో నశించని ఆ స్థానాన్ని చేరుకుంటారు.",
+  "note": "Dvandva means a pair of opposites. Here the pair is pleasure and pain. In 14.24, Kṛṣṇa also names an even response to pleasure and pain when describing someone who has gone beyond the guṇas."
+ },
+ {
+  "id": "bg15-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "న తద్భాసయతే సూర్యో న శశాంకో న పావకః",
+    "iast": "na tadbhāsayate sūryo na śaśāṅko na pāvakaḥ",
+    "meaning": "Neither the sun, nor the moon, nor fire lights that place."
+   },
+   {
+    "te": "యద్గత్వా న నివర్తంతే తద్ధామ పరమం మమ",
+    "iast": "yadgatvā na nivartante taddhāma paramaṁ mama",
+    "meaning": "Once they reach it, they never return. That is my highest abode."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that place"
+   },
+   {
+    "te": "భాసయతే",
+    "iast": "bhāsayate",
+    "meaning": "lights up; illumines"
+   },
+   {
+    "te": "సూర్యః",
+    "iast": "sūryaḥ",
+    "meaning": "the sun"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; nor"
+   },
+   {
+    "te": "శశ అంకః",
+    "iast": "śaśa-aṅkaḥ",
+    "meaning": "the moon; the hare-marked one"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; nor"
+   },
+   {
+    "te": "పావకః",
+    "iast": "pāvakaḥ",
+    "meaning": "fire"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which"
+   },
+   {
+    "te": "గత్వా",
+    "iast": "gatvā",
+    "meaning": "having reached"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "నివర్తంతే",
+    "iast": "nivartante",
+    "meaning": "they return"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "ధామ",
+    "iast": "dhāma",
+    "meaning": "abode; dwelling"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "highest; supreme"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my; of me"
+   }
+  ],
+  "summary": "Kṛṣṇa identifies the goal from which there is no return as his highest abode. The sun, moon, and fire, familiar sources of light in the world, do not light it.",
+  "tatparyam": "ఆ స్థానాన్ని సూర్యుడూ, చంద్రుడూ, అగ్నీ వెలిగించలేవు. “అక్కడికి చేరుకున్నవాళ్లు మళ్లీ తిరిగి రారు. అదే నా పరమధామం” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Śaśāṅka, a name for the moon, literally means “hare-marked,” from the shape traditionally seen on its disk. The three sources of light return in 15.12, where Kṛṣṇa calls their radiance his own."
+ },
+ {
+  "id": "bg15-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మమైవాంశో జీవలోకే జీవభూతః సనాతనః",
+    "iast": "mamaivāṁśo jīvaloke jīvabhūtaḥ sanātanaḥ",
+    "meaning": "An eternal fragment of my own, dwelling as the individual Self in the world of living beings…"
+   },
+   {
+    "te": "మనఃషష్ఠానీంద్రియాణి ప్రకృతిస్థాని కర్షతి",
+    "iast": "manaḥṣaṣṭhānīndriyāṇi prakṛtisthāni karṣati",
+    "meaning": "…draws to itself the senses that belong to prakṛti, with the mind as the sixth."
+   }
+  ],
+  "words": [
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "of me; mine"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; very own"
+   },
+   {
+    "te": "అంశః",
+    "iast": "aṁśaḥ",
+    "meaning": "portion; fragment"
+   },
+   {
+    "te": "జీవ లోకే",
+    "iast": "jīva-loke",
+    "meaning": "in the world of living beings"
+   },
+   {
+    "te": "జీవ భూతః",
+    "iast": "jīva-bhūtaḥ",
+    "meaning": "existing as the individual Self"
+   },
+   {
+    "te": "సనాతనః",
+    "iast": "sanātanaḥ",
+    "meaning": "eternal"
+   },
+   {
+    "te": "మనః షష్ఠాని",
+    "iast": "manaḥ-ṣaṣṭhāni",
+    "meaning": "with the mind as the sixth"
+   },
+   {
+    "te": "ఇంద్రియాణి",
+    "iast": "indriyāṇi",
+    "meaning": "the sense faculties"
+   },
+   {
+    "te": "ప్రకృతి స్థాని",
+    "iast": "prakṛti-sthāni",
+    "meaning": "situated in prakṛti"
+   },
+   {
+    "te": "కర్షతి",
+    "iast": "karṣati",
+    "meaning": "draws to itself"
+   }
+  ],
+  "summary": "Kṛṣṇa calls the individual Self in the world of living beings an eternal portion of himself. It draws to itself the sense faculties situated in prakṛti, with the mind counted as the sixth.",
+  "tatparyam": "జీవుల లోకంలో జీవాత్మ తనలోని శాశ్వత భాగమేనని శ్రీకృష్ణుడు చెబుతున్నాడు. అది ప్రకృతిలోని ఐదు ఇంద్రియాలనూ, వాటితో పాటు ఆరోదైన మనస్సునూ తనవైపు లాగుతుంది.",
+  "note": "Śaṅkara takes aṁśa as an apparent portion, like space bounded by a pot. Rāmānuja reads the individual Self as an eternal portion whose own nature is obscured by karma while it is bound."
+ },
+ {
+  "id": "bg15-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శరీరం యదవాప్నోతి యచ్చాప్యుత్క్రామతీశ్వరః",
+    "iast": "śarīraṁ yadavāpnoti yaccāpyutkrāmatīśvaraḥ",
+    "meaning": "When the Self, lord of the body, takes on a body or leaves it…"
+   },
+   {
+    "te": "గృహీత్వైతాని సంయాతి వాయుర్గంధానివాశయాత్",
+    "iast": "gṛhītvaitāni saṁyāti vāyurgandhānivāśayāt",
+    "meaning": "…it takes these along, as the wind carries scents from their source."
+   }
+  ],
+  "words": [
+   {
+    "te": "శరీరమ్",
+    "iast": "śarīram",
+    "meaning": "a body"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "when"
+   },
+   {
+    "te": "అవాప్నోతి",
+    "iast": "avāpnoti",
+    "meaning": "takes on; acquires"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "when"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also"
+   },
+   {
+    "te": "ఉత్క్రామతి",
+    "iast": "utkrāmati",
+    "meaning": "departs; leaves the body"
+   },
+   {
+    "te": "ఈశ్వరః",
+    "iast": "īśvaraḥ",
+    "meaning": "the Self as lord of the body"
+   },
+   {
+    "te": "గృహీత్వా",
+    "iast": "gṛhītvā",
+    "meaning": "having taken"
+   },
+   {
+    "te": "ఏతాని",
+    "iast": "etāni",
+    "meaning": "these; the senses and mind"
+   },
+   {
+    "te": "సంయాతి",
+    "iast": "saṁyāti",
+    "meaning": "goes on; passes onward"
+   },
+   {
+    "te": "వాయుః",
+    "iast": "vāyuḥ",
+    "meaning": "the wind"
+   },
+   {
+    "te": "గంధాన్",
+    "iast": "gandhān",
+    "meaning": "scents; fragrances"
+   },
+   {
+    "te": "ఇవ",
+    "iast": "iva",
+    "meaning": "like; just as"
+   },
+   {
+    "te": "ఆశయాత్",
+    "iast": "āśayāt",
+    "meaning": "from their source"
+   }
+  ],
+  "summary": "When the individual Self takes on or leaves a body, it carries the senses and mind with it. Kṛṣṇa compares that passage from one body to another to wind carrying scents away from their source.",
+  "tatparyam": "గాలి వాసనలను అవి వెలువడే చోటు నుంచి మోసుకెళ్లినట్టే, శరీరానికి అధిపతి అయిన జీవాత్మ కూడా శరీరాన్ని పొందేటప్పుడూ విడిచేటప్పుడూ ఇంద్రియాలనూ మనస్సునూ వెంట తీసుకెళ్తుంది.",
+  "note": "“These” refers back to the senses and mind in 15.7. Īśvara here describes the individual Self as lord of the body. In 15.17 the same word refers to the Lord who sustains the three worlds."
+ },
+ {
+  "id": "bg15-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శ్రోత్రం చక్షుః స్పర్శనం చ రసనం ఘ్రాణమేవ చ",
+    "iast": "śrotraṁ cakṣuḥ sparśanaṁ ca rasanaṁ ghrāṇameva ca",
+    "meaning": "The ear, the eye, the sense of touch, the tongue, and the sense of smell…"
+   },
+   {
+    "te": "అధిష్ఠాయ మనశ్చాయం విషయానుపసేవతే",
+    "iast": "adhiṣṭhāya manaścāyaṁ viṣayānupasevate",
+    "meaning": "…these, along with the mind, are what this Self uses to experience sense objects."
+   }
+  ],
+  "words": [
+   {
+    "te": "శ్రోత్రమ్",
+    "iast": "śrotram",
+    "meaning": "hearing; the ear"
+   },
+   {
+    "te": "చక్షుః",
+    "iast": "cakṣuḥ",
+    "meaning": "sight; the eye"
+   },
+   {
+    "te": "స్పర్శనమ్",
+    "iast": "sparśanam",
+    "meaning": "the sense of touch"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "రసనమ్",
+    "iast": "rasanam",
+    "meaning": "taste; the tongue"
+   },
+   {
+    "te": "ఘ్రాణమ్",
+    "iast": "ghrāṇam",
+    "meaning": "the sense of smell"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అధిష్ఠాయ",
+    "iast": "adhiṣṭhāya",
+    "meaning": "using; presiding over"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "the mind"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "అయమ్",
+    "iast": "ayam",
+    "meaning": "this Self"
+   },
+   {
+    "te": "విషయాన్",
+    "iast": "viṣayān",
+    "meaning": "the objects of the senses"
+   },
+   {
+    "te": "ఉపసేవతే",
+    "iast": "upasevate",
+    "meaning": "experiences; engages with"
+   }
+  ],
+  "summary": "After describing what the individual Self carries, Kṛṣṇa lists the five faculties of hearing, sight, touch, taste, and smell. The Self uses them together with the mind to experience what the senses take in.",
+  "tatparyam": "జీవాత్మ వినికిడి, చూపు, స్పర్శ, రుచి, వాసన అనే ఐదు ఇంద్రియాలనూ, వాటితో పాటు మనస్సునూ ఉపయోగిస్తుంది. వాటి ద్వారా తనకు అందే విషయాలను అనుభవిస్తుంది.",
+  "note": "This list spells out the five senses counted alongside the mind in 15.7. Viṣaya is what a sense takes in, such as a sound for hearing. In 15.2, these objects were the tender shoots of the tree."
+ },
+ {
+  "id": "bg15-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఉత్క్రామంతం స్థితం వాపి భుంజానం వా గుణాన్వితమ్",
+    "iast": "utkrāmantaṁ sthitaṁ vāpi bhuñjānaṁ vā guṇānvitam",
+    "meaning": "Whether it leaves the body, stays in it, or has experiences, the Self joined to the guṇas…"
+   },
+   {
+    "te": "విమూఢా నానుపశ్యంతి పశ్యంతి జ్ఞానచక్షుషః",
+    "iast": "vimūḍhā nānupaśyanti paśyanti jñānacakṣuṣaḥ",
+    "meaning": "…escapes the notice of the deluded, but those with the eye of knowledge see it."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఉత్క్రామంతమ్",
+    "iast": "utkrāmantam",
+    "meaning": "leaving the body"
+   },
+   {
+    "te": "స్థితమ్",
+    "iast": "sthitam",
+    "meaning": "staying in the body"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; even"
+   },
+   {
+    "te": "భుంజానమ్",
+    "iast": "bhuñjānam",
+    "meaning": "experiencing; enjoying"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "గుణ అన్వితమ్",
+    "iast": "guṇa-anvitam",
+    "meaning": "joined to the guṇas"
+   },
+   {
+    "te": "విమూఢాః",
+    "iast": "vimūḍhāḥ",
+    "meaning": "the deluded"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "అనుపశ్యంతి",
+    "iast": "anupaśyanti",
+    "meaning": "perceive; discern"
+   },
+   {
+    "te": "పశ్యంతి",
+    "iast": "paśyanti",
+    "meaning": "they see; they discern"
+   },
+   {
+    "te": "జ్ఞాన చక్షుషః",
+    "iast": "jñāna-cakṣuṣaḥ",
+    "meaning": "those with the eye of knowledge"
+   }
+  ],
+  "summary": "The deluded miss the Self joined to the guṇas, whether it leaves the body, stays in it, or has experiences. Those with the eye of knowledge discern it in all three situations.",
+  "tatparyam": "మోహంలో ఉన్నవాళ్లు గుణాలతో ముడిపడి ఉన్న జీవాత్మను గుర్తించలేరు. అది శరీరాన్ని విడిచేటప్పుడైనా, అందులో ఉన్నప్పుడైనా, ఇంద్రియాలకు అందే విషయాలను అనుభవించేటప్పుడైనా జ్ఞానదృష్టి ఉన్నవాళ్లు దాన్ని గుర్తిస్తారు.",
+  "note": "Jñāna-cakṣus means “eye of knowledge,” an image for discernment. Verse 15.11 describes the kind of effort and inner preparation that makes this seeing possible."
+ },
+ {
+  "id": "bg15-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యతంతో యోగినశ్చైనం పశ్యంత్యాత్మన్యవస్థితమ్",
+    "iast": "yatanto yoginaścainaṁ paśyantyātmanyavasthitam",
+    "meaning": "Yogins who make the effort see this Self abiding within themselves."
+   },
+   {
+    "te": "యతంతోఽప్యకృతాత్మానో నైనం పశ్యంత్యచేతసః",
+    "iast": "yatanto'pyakṛtātmāno nainaṁ paśyantyacetasaḥ",
+    "meaning": "Those who have not trained themselves and lack discernment do not see it, even when they strive."
+   }
+  ],
+  "words": [
+   {
+    "te": "యతంతః",
+    "iast": "yatantaḥ",
+    "meaning": "striving; making the effort"
+   },
+   {
+    "te": "యోగినః",
+    "iast": "yoginaḥ",
+    "meaning": "yogins; practitioners of yoga"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏనమ్",
+    "iast": "enam",
+    "meaning": "this Self"
+   },
+   {
+    "te": "పశ్యంతి",
+    "iast": "paśyanti",
+    "meaning": "they see; they discern"
+   },
+   {
+    "te": "ఆత్మని",
+    "iast": "ātmani",
+    "meaning": "within themselves"
+   },
+   {
+    "te": "అవస్థితమ్",
+    "iast": "avasthitam",
+    "meaning": "abiding; dwelling"
+   },
+   {
+    "te": "యతంతః",
+    "iast": "yatantaḥ",
+    "meaning": "striving; making the effort"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అకృత ఆత్మానః",
+    "iast": "akṛta-ātmānaḥ",
+    "meaning": "those who have not trained themselves"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ఏనమ్",
+    "iast": "enam",
+    "meaning": "this Self"
+   },
+   {
+    "te": "పశ్యంతి",
+    "iast": "paśyanti",
+    "meaning": "they see; they discern"
+   },
+   {
+    "te": "అచేతసః",
+    "iast": "acetasaḥ",
+    "meaning": "lacking discernment"
+   }
+  ],
+  "summary": "Kṛṣṇa continues the account of who can see the Self. Practicing yogins discern it within themselves, while those who have not prepared their minds and lack discernment fail to see it even when they make an effort.",
+  "tatparyam": "సాధన చేసే యోగులు తమలోనే ఉన్న ఆత్మను గుర్తిస్తారు. మనస్సును తీర్చిదిద్దుకోని, వివేకం లేనివాళ్లు ప్రయత్నించినా ఆత్మను గుర్తించలేరు.",
+  "note": "Yatantaḥ, “striving,” occurs in both lines. The word applies to both groups, so the difference the verse draws is in their inner preparation. Compare 6.20, where a yogin sees the Self as the mind comes to rest."
+ },
+ {
+  "id": "bg15-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యదాదిత్యగతం తేజో జగద్భాసయతేఽఖిలమ్",
+    "iast": "yadādityagataṁ tejo jagadbhāsayate'khilam",
+    "meaning": "The radiance in the sun that lights up the whole world…"
+   },
+   {
+    "te": "యచ్చంద్రమసి యచ్చాగ్నౌ తత్తేజో విద్ధి మామకమ్",
+    "iast": "yaccandramasi yaccāgnau tattejo viddhi māmakam",
+    "meaning": "…and the radiance in the moon and in fire, know that radiance as mine."
+   }
+  ],
+  "words": [
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which; that which"
+   },
+   {
+    "te": "ఆదిత్య గతమ్",
+    "iast": "āditya-gatam",
+    "meaning": "present in the sun"
+   },
+   {
+    "te": "తేజః",
+    "iast": "tejaḥ",
+    "meaning": "light; radiance"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the world"
+   },
+   {
+    "te": "భాసయతే",
+    "iast": "bhāsayate",
+    "meaning": "lights up; illumines"
+   },
+   {
+    "te": "అఖిలమ్",
+    "iast": "akhilam",
+    "meaning": "whole; entire"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which; that which"
+   },
+   {
+    "te": "చంద్రమసి",
+    "iast": "candramasi",
+    "meaning": "in the moon"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which; that which"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అగ్నౌ",
+    "iast": "agnau",
+    "meaning": "in fire"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "తేజః",
+    "iast": "tejaḥ",
+    "meaning": "light; radiance"
+   },
+   {
+    "te": "విద్ధి",
+    "iast": "viddhi",
+    "meaning": "know; recognize"
+   },
+   {
+    "te": "మామకమ్",
+    "iast": "māmakam",
+    "meaning": "mine; belonging to me"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from how the Self is known to how his own presence is seen in the world. He asks Arjuna to recognize as his the light that shines in the sun, the moon, and fire.",
+  "tatparyam": "లోకమంతటినీ వెలిగించే సూర్యుడి వెలుగూ, చంద్రుడిలోని కాంతీ, అగ్నిలోని తేజస్సూ తనవేనని తెలుసుకోమని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Tejas means radiance or brilliance here. Kṛṣṇa also identifies with the light of the moon and sun in 7.8 and with the radiance of fire in 7.9."
+ },
+ {
+  "id": "bg15-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "గామావిశ్య చ భూతాని ధారయామ్యహమోజసా",
+    "iast": "gāmāviśya ca bhūtāni dhārayāmyahamojasā",
+    "meaning": "Entering the earth, I sustain living beings with my strength."
+   },
+   {
+    "te": "పుష్ణామి చౌషధీః సర్వాః సోమో భూత్వా రసాత్మకః",
+    "iast": "puṣṇāmi cauṣadhīḥ sarvāḥ somo bhūtvā rasātmakaḥ",
+    "meaning": "As Soma, the moon full of nourishing sap, I also nurture all plants."
+   }
+  ],
+  "words": [
+   {
+    "te": "గామ్",
+    "iast": "gām",
+    "meaning": "the earth"
+   },
+   {
+    "te": "ఆవిశ్య",
+    "iast": "āviśya",
+    "meaning": "having entered; pervading"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "భూతాని",
+    "iast": "bhūtāni",
+    "meaning": "living beings"
+   },
+   {
+    "te": "ధారయామి",
+    "iast": "dhārayāmi",
+    "meaning": "I sustain; I uphold"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "ఓజసా",
+    "iast": "ojasā",
+    "meaning": "with strength; by my power"
+   },
+   {
+    "te": "పుష్ణామి",
+    "iast": "puṣṇāmi",
+    "meaning": "I nourish; I nurture"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "ఓషధీః",
+    "iast": "oṣadhīḥ",
+    "meaning": "plants; herbs"
+   },
+   {
+    "te": "సర్వాః",
+    "iast": "sarvāḥ",
+    "meaning": "all"
+   },
+   {
+    "te": "సోమః",
+    "iast": "somaḥ",
+    "meaning": "Soma; the moon"
+   },
+   {
+    "te": "భూత్వా",
+    "iast": "bhūtvā",
+    "meaning": "having become"
+   },
+   {
+    "te": "రస ఆత్మకః",
+    "iast": "rasa-ātmakaḥ",
+    "meaning": "full of nourishing sap"
+   }
+  ],
+  "summary": "After identifying with the lights of the world, Kṛṣṇa describes how he sustains it. He enters the earth and supports its living beings, and as Soma, the moon, he nourishes all plants.",
+  "tatparyam": "“నేను భూమిలో ప్రవేశించి నా శక్తితో జీవులన్నిటికీ ఆధారంగా ఉంటాను. రసంతో నిండిన చంద్రుడిగా మారి మొక్కలన్నిటినీ పోషిస్తాను” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Soma here names the moon. The verse pictures the moon as the source of the juices that feed plants. The same word also names the drink mentioned in the account of Vedic rites in 9.20."
+ },
+ {
+  "id": "bg15-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అహం వైశ్వానరో భూత్వా ప్రాణినాం దేహమాశ్రితః",
+    "iast": "ahaṁ vaiśvānaro bhūtvā prāṇināṁ dehamāśritaḥ",
+    "meaning": "As Vaiśvānara, the fire of digestion, I dwell in the bodies of living beings…"
+   },
+   {
+    "te": "ప్రాణాపానసమాయుక్తః పచామ్యన్నం చతుర్విధమ్",
+    "iast": "prāṇāpānasamāyuktaḥ pacāmyannaṁ caturvidham",
+    "meaning": "…and, joined with prāṇa and apāna, I digest the four kinds of food."
+   }
+  ],
+  "words": [
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "వైశ్వానరః",
+    "iast": "vaiśvānaraḥ",
+    "meaning": "Vaiśvānara; the fire of digestion"
+   },
+   {
+    "te": "భూత్వా",
+    "iast": "bhūtvā",
+    "meaning": "having become"
+   },
+   {
+    "te": "ప్రాణినామ్",
+    "iast": "prāṇinām",
+    "meaning": "of living beings"
+   },
+   {
+    "te": "దేహమ్",
+    "iast": "deham",
+    "meaning": "the body"
+   },
+   {
+    "te": "ఆశ్రితః",
+    "iast": "āśritaḥ",
+    "meaning": "lodged in; dwelling in"
+   },
+   {
+    "te": "ప్రాణ అపాన సమాయుక్తః",
+    "iast": "prāṇa-apāna-samāyuktaḥ",
+    "meaning": "joined with the vital currents prāṇa and apāna"
+   },
+   {
+    "te": "పచామి",
+    "iast": "pacāmi",
+    "meaning": "I digest"
+   },
+   {
+    "te": "అన్నమ్",
+    "iast": "annam",
+    "meaning": "food"
+   },
+   {
+    "te": "చతుర్ విధమ్",
+    "iast": "catur-vidham",
+    "meaning": "of four kinds"
+   }
+  ],
+  "summary": "Kṛṣṇa moves from the nourishment of plants to the digestion of food within living beings. Dwelling in their bodies as the digestive fire, he digests all four kinds of food in union with prāṇa and apāna.",
+  "tatparyam": "“నేను జీవుల శరీరాల్లో వైశ్వానరాగ్నిగా ఉంటాను. ప్రాణ, అపాన వాయువులతో కలిసి నాలుగు రకాల ఆహారాన్నీ అరిగిస్తాను” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Prāṇa and apāna are two vital currents in the traditional account of the body. The four kinds of food are traditionally distinguished by how one takes them in, by chewing, swallowing, sucking, or licking."
+ },
+ {
+  "id": "bg15-15",
+  "num": 15,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "సర్వస్య చాహం హృది సన్నివిష్టో మత్తః స్మృతిర్జ్ఞానమపోహనం చ",
+    "iast": "sarvasya cāhaṁ hṛdi sanniviṣṭo mattaḥ smṛtirjñānamapohanaṁ ca",
+    "meaning": "I dwell in every heart, and from me come memory, knowledge, and their loss."
+   },
+   {
+    "te": "వేదైశ్చ సర్వైరహమేవ వేద్యో వేదాంతకృద్వేదవిదేవ చాహమ్",
+    "iast": "vedaiśca sarvairahameva vedyo vedāntakṛdvedavideva cāham",
+    "meaning": "Through all the Vedas I alone am to be known. I am also the maker of Vedānta and the very one who knows the Vedas."
+   }
+  ],
+  "words": [
+   {
+    "te": "సర్వస్య",
+    "iast": "sarvasya",
+    "meaning": "of everyone"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "హృది",
+    "iast": "hṛdi",
+    "meaning": "in the heart"
+   },
+   {
+    "te": "సన్నివిష్టః",
+    "iast": "sanniviṣṭaḥ",
+    "meaning": "dwelling within; seated"
+   },
+   {
+    "te": "మత్తః",
+    "iast": "mattaḥ",
+    "meaning": "from me"
+   },
+   {
+    "te": "స్మృతిః",
+    "iast": "smṛtiḥ",
+    "meaning": "memory; remembrance"
+   },
+   {
+    "te": "జ్ఞానమ్",
+    "iast": "jñānam",
+    "meaning": "knowledge"
+   },
+   {
+    "te": "అపోహనమ్",
+    "iast": "apohanam",
+    "meaning": "loss of memory or knowledge"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "వేదైః",
+    "iast": "vedaiḥ",
+    "meaning": "through the Vedas"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సర్వైః",
+    "iast": "sarvaiḥ",
+    "meaning": "all"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; indeed"
+   },
+   {
+    "te": "వేద్యః",
+    "iast": "vedyaḥ",
+    "meaning": "to be known"
+   },
+   {
+    "te": "వేద అంత కృత్",
+    "iast": "veda-anta-kṛt",
+    "meaning": "the maker of Vedānta"
+   },
+   {
+    "te": "వేద విత్",
+    "iast": "veda-vit",
+    "meaning": "the knower of the Vedas"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   }
+  ],
+  "summary": "Kṛṣṇa describes his presence in every heart as the source of memory, knowledge, and their loss. He then identifies himself as the one all the Vedas aim to make known, the maker of Vedānta, and the knower of the Vedas.",
+  "tatparyam": "అందరి హృదయాల్లోనూ తాను ఉన్నట్టు, జ్ఞాపకమూ జ్ఞానమూ కలగడమూ పోవడమూ తన వల్లేనని శ్రీకృష్ణుడు చెబుతున్నాడు. “వేదాలన్నిటి ద్వారా తెలుసుకోవాల్సింది నన్నే. వేదాంతాన్ని రూపొందించినవాణ్ని, వేదాలు తెలిసినవాణ్ని కూడా నేనే” అంటున్నాడు.",
+  "note": "Śaṅkara takes vedānta-kṛt as the founder of the tradition that teaches the meaning of Vedānta. Rāmānuja takes it as the giver of the fruits promised for Vedic rites."
+ },
+ {
+  "id": "bg15-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ద్వావిమౌ పురుషౌ లోకే క్షరశ్చాక్షర ఏవ చ",
+    "iast": "dvāvimau puruṣau loke kṣaraścākṣara eva ca",
+    "meaning": "There are these two kinds of puruṣa in the world, the perishable and the imperishable."
+   },
+   {
+    "te": "క్షరః సర్వాణి భూతాని కూటస్థోఽక్షర ఉచ్యతే",
+    "iast": "kṣaraḥ sarvāṇi bhūtāni kūṭastho'kṣara ucyate",
+    "meaning": "All beings are the perishable. The unchanging one is called the imperishable."
+   }
+  ],
+  "words": [
+   {
+    "te": "ద్వౌ",
+    "iast": "dvau",
+    "meaning": "two"
+   },
+   {
+    "te": "ఇమౌ",
+    "iast": "imau",
+    "meaning": "these"
+   },
+   {
+    "te": "పురుషౌ",
+    "iast": "puruṣau",
+    "meaning": "the two kinds of puruṣa"
+   },
+   {
+    "te": "లోకే",
+    "iast": "loke",
+    "meaning": "in the world"
+   },
+   {
+    "te": "క్షరః",
+    "iast": "kṣaraḥ",
+    "meaning": "the perishable"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అక్షరః",
+    "iast": "akṣaraḥ",
+    "meaning": "the imperishable"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "క్షరః",
+    "iast": "kṣaraḥ",
+    "meaning": "the perishable"
+   },
+   {
+    "te": "సర్వాణి",
+    "iast": "sarvāṇi",
+    "meaning": "all"
+   },
+   {
+    "te": "భూతాని",
+    "iast": "bhūtāni",
+    "meaning": "beings"
+   },
+   {
+    "te": "కూట స్థః",
+    "iast": "kūṭa-sthaḥ",
+    "meaning": "the unchanging one"
+   },
+   {
+    "te": "అక్షరః",
+    "iast": "akṣaraḥ",
+    "meaning": "the imperishable"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   }
+  ],
+  "summary": "Kṛṣṇa sets out two kinds of puruṣa, the perishable and the imperishable. He includes all beings in the perishable and calls the unchanging one imperishable, preparing to introduce the Supreme Person.",
+  "tatparyam": "ఈ లోకంలో నశించే క్షరుడు, నశించని అక్షరుడు అనే రెండు రకాల పురుషులున్నారని శ్రీకృష్ణుడు చెబుతున్నాడు. జీవులన్నిటినీ కలిపి క్షరుడు అంటారు. మార్పు లేకుండా ఉండేవాణ్ని అక్షరుడు అంటారు.",
+  "note": "Śaṅkara takes akṣara as the power of māyā that gives rise to the perishable, and Rāmānuja takes it as liberated selves. Madhva’s Gītābhāṣya names prakṛti, and his Tātparyanirṇaya calls Śrī (Lakṣmī) akṣara."
+ },
+ {
+  "id": "bg15-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఉత్తమః పురుషస్త్వన్యః పరమాత్మేత్యుదాహృతః",
+    "iast": "uttamaḥ puruṣastvanyaḥ paramātmetyudāhṛtaḥ",
+    "meaning": "But the Supreme Person is distinct from both and is called the Supreme Self…"
+   },
+   {
+    "te": "యో లోకత్రయమావిశ్య బిభర్త్యవ్యయ ఈశ్వరః",
+    "iast": "yo lokatrayamāviśya bibhartyavyaya īśvaraḥ",
+    "meaning": "…the imperishable Lord who enters the three worlds and sustains them."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఉత్తమః",
+    "iast": "uttamaḥ",
+    "meaning": "highest; supreme"
+   },
+   {
+    "te": "పురుషః",
+    "iast": "puruṣaḥ",
+    "meaning": "Person; Being"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; however"
+   },
+   {
+    "te": "అన్యః",
+    "iast": "anyaḥ",
+    "meaning": "another; distinct from both"
+   },
+   {
+    "te": "పరమ ఆత్మా",
+    "iast": "parama-ātmā",
+    "meaning": "the Supreme Self"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; as"
+   },
+   {
+    "te": "ఉదాహృతః",
+    "iast": "udāhṛtaḥ",
+    "meaning": "is called; is described"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "who"
+   },
+   {
+    "te": "లోక త్రయమ్",
+    "iast": "loka-trayam",
+    "meaning": "the three worlds"
+   },
+   {
+    "te": "ఆవిశ్య",
+    "iast": "āviśya",
+    "meaning": "having entered; pervading"
+   },
+   {
+    "te": "బిభర్తి",
+    "iast": "bibharti",
+    "meaning": "sustains; upholds"
+   },
+   {
+    "te": "అవ్యయః",
+    "iast": "avyayaḥ",
+    "meaning": "imperishable; undiminishing"
+   },
+   {
+    "te": "ఈశ్వరః",
+    "iast": "īśvaraḥ",
+    "meaning": "the Lord"
+   }
+  ],
+  "summary": "Beyond the two kinds described in 15.16, Kṛṣṇa introduces the Supreme Person, called the Supreme Self. This imperishable Lord enters and sustains the three worlds.",
+  "tatparyam": "క్షరుడికీ అక్షరుడికీ భిన్నమైన ఉత్తమ పురుషుడే పరమాత్మ. నశించని ఆ ప్రభువు మూడు లోకాల్లోనూ ప్రవేశించి వాటిని నిలబెడతాడు.",
+  "note": "Paramātman joins parama, “highest,” with ātman, “Self.” The image of entering and sustaining recalls 15.13, where Kṛṣṇa enters the earth and sustains living beings."
+ },
+ {
+  "id": "bg15-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యస్మాత్క్షరమతీతోఽహమక్షరాదపి చోత్తమః",
+    "iast": "yasmātkṣaramatīto'hamakṣarādapi cottamaḥ",
+    "meaning": "Because I have gone beyond the perishable and am higher even than the imperishable…"
+   },
+   {
+    "te": "అతోఽస్మి లోకే వేదే చ ప్రథితః పురుషోత్తమః",
+    "iast": "ato'smi loke vede ca prathitaḥ puruṣottamaḥ",
+    "meaning": "…I am therefore known in the world and in the Veda as Puruṣottama, the Supreme Person."
+   }
+  ],
+  "words": [
+   {
+    "te": "యస్మాత్",
+    "iast": "yasmāt",
+    "meaning": "because; since"
+   },
+   {
+    "te": "క్షరమ్",
+    "iast": "kṣaram",
+    "meaning": "the perishable"
+   },
+   {
+    "te": "అతీతః",
+    "iast": "atītaḥ",
+    "meaning": "gone beyond; transcending"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I (Kṛṣṇa)"
+   },
+   {
+    "te": "అక్షరాత్",
+    "iast": "akṣarāt",
+    "meaning": "than the imperishable"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఉత్తమః",
+    "iast": "uttamaḥ",
+    "meaning": "higher; supreme"
+   },
+   {
+    "te": "అతః",
+    "iast": "ataḥ",
+    "meaning": "therefore; for this reason"
+   },
+   {
+    "te": "అస్మి",
+    "iast": "asmi",
+    "meaning": "I am"
+   },
+   {
+    "te": "లోకే",
+    "iast": "loke",
+    "meaning": "in the world"
+   },
+   {
+    "te": "వేదే",
+    "iast": "vede",
+    "meaning": "in the Veda"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ప్రథితః",
+    "iast": "prathitaḥ",
+    "meaning": "known; renowned"
+   },
+   {
+    "te": "పురుష ఉత్తమః",
+    "iast": "puruṣa-uttamaḥ",
+    "meaning": "Puruṣottama; the Supreme Person"
+   }
+  ],
+  "summary": "Kṛṣṇa identifies himself as Puruṣottama and explains the title. Both in the world and in the Veda, he is known as the Supreme Person because he transcends the perishable and ranks above even the imperishable.",
+  "tatparyam": "“నేను క్షరుడికి అతీతుణ్ని, అక్షరుడికంటే కూడా ఉన్నతుణ్ని. అందుకే లోకంలోనూ వేదాల్లోనూ నాకు పురుషోత్తముడు అనే పేరు ఉంది” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Puruṣottama joins puruṣa with uttama, “highest.” In chanting the compound, the final a of puruṣa and the initial u of uttama join into a single o."
+ },
+ {
+  "id": "bg15-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యో మామేవమసమ్మూఢో జానాతి పురుషోత్తమమ్",
+    "iast": "yo māmevamasammūḍho jānāti puruṣottamam",
+    "meaning": "Whoever, free from delusion, knows me in this way as Puruṣottama, the Supreme Person…"
+   },
+   {
+    "te": "స సర్వవిద్భజతి మాం సర్వభావేన భారత",
+    "iast": "sa sarvavidbhajati māṁ sarvabhāvena bhārata",
+    "meaning": "…knows all and worships me with their whole being, O Bhārata (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "in this way; thus"
+   },
+   {
+    "te": "అసమ్మూఢః",
+    "iast": "asammūḍhaḥ",
+    "meaning": "free from delusion"
+   },
+   {
+    "te": "జానాతి",
+    "iast": "jānāti",
+    "meaning": "knows; recognizes"
+   },
+   {
+    "te": "పురుష ఉత్తమమ్",
+    "iast": "puruṣa-uttamam",
+    "meaning": "Puruṣottama; the Supreme Person"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "సర్వ విత్",
+    "iast": "sarva-vit",
+    "meaning": "a knower of all"
+   },
+   {
+    "te": "భజతి",
+    "iast": "bhajati",
+    "meaning": "worships; serves with devotion"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "సర్వ భావేన",
+    "iast": "sarva-bhāvena",
+    "meaning": "with one’s whole being"
+   },
+   {
+    "te": "భారత",
+    "iast": "bhārata",
+    "meaning": "O descendant of Bharata, Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa connects knowing him as the Supreme Person with devotion. A person who sees him clearly in this way is said to know all and to worship him with their whole being.",
+  "tatparyam": "“అర్జునా, మోహం లేకుండా నన్ను ఇలా పురుషోత్తముడిగా తెలుసుకున్నవాడికి అంతా తెలుసు. అతడు అన్ని విధాలా నన్ను ఆరాధిస్తాడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Bhajati is the verb behind bhakti, devotion. Sarva-bhāvena describes the completeness of that devotion, taking in one’s whole being."
+ },
+ {
+  "id": "bg15-20",
+  "num": 20,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఇతి గుహ్యతమం శాస్త్రమిదముక్తం మయానఘ",
+    "iast": "iti guhyatamaṁ śāstramidamuktaṁ mayānagha",
+    "meaning": "Thus I have told you this most secret teaching, O blameless one (Arjuna)."
+   },
+   {
+    "te": "ఏతద్బుద్ధ్వా బుద్ధిమాన్స్యాత్కృతకృత్యశ్చ భారత",
+    "iast": "etadbuddhvā buddhimānsyātkṛtakṛtyaśca bhārata",
+    "meaning": "Whoever understands this will be wise and will have done what needed to be done, O Bhārata."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "గుహ్యతమమ్",
+    "iast": "guhyatamam",
+    "meaning": "most secret; most hidden"
+   },
+   {
+    "te": "శాస్త్రమ్",
+    "iast": "śāstram",
+    "meaning": "teaching; instruction"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "ఉక్తమ్",
+    "iast": "uktam",
+    "meaning": "spoken; told"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "అనఘ",
+    "iast": "anagha",
+    "meaning": "O blameless one, Arjuna"
+   },
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this teaching"
+   },
+   {
+    "te": "బుద్ధ్వా",
+    "iast": "buddhvā",
+    "meaning": "having understood"
+   },
+   {
+    "te": "బుద్ధిమాన్",
+    "iast": "buddhimān",
+    "meaning": "wise; discerning"
+   },
+   {
+    "te": "స్యాత్",
+    "iast": "syāt",
+    "meaning": "would become; would be"
+   },
+   {
+    "te": "కృత కృత్యః",
+    "iast": "kṛta-kṛtyaḥ",
+    "meaning": "one who has done what was to be done"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "భారత",
+    "iast": "bhārata",
+    "meaning": "O descendant of Bharata, Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the chapter by calling what he has just shared a most secret teaching. He tells Arjuna that understanding it makes one wise and fulfills what one had to accomplish.",
+  "tatparyam": "“అర్జునా, అత్యంత రహస్యమైన ఈ బోధను నీకు చెప్పాను. దీన్ని అర్థం చేసుకున్నవాడు వివేకవంతుడవుతాడు, చేయాల్సింది చేసినవాడవుతాడు” అని శ్రీకృష్ణుడు ముగిస్తున్నాడు.",
+  "note": "Kṛta-kṛtya pairs kṛta, “done,” with kṛtya, “what is to be done.” It describes the fulfillment that comes from understanding the teaching just given."
+ }
+]

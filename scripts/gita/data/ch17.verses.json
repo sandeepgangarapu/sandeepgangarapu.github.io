@@ -1,0 +1,2390 @@
+[
+ {
+  "id": "bg17-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "యే శాస్త్రవిధిముత్సృజ్య యజంతే శ్రద్ధయాన్వితాః",
+    "iast": "ye śāstravidhimutsṛjya yajante śraddhayānvitāḥ",
+    "meaning": "Those who set aside the rules of scripture yet worship with faith…"
+   },
+   {
+    "te": "తేషాం నిష్ఠా తు కా కృష్ణ సత్త్వమాహో రజస్తమః",
+    "iast": "teṣāṁ niṣṭhā tu kā kṛṣṇa sattvamāho rajastamaḥ",
+    "meaning": "…what is their firm commitment, Kṛṣṇa? Is it sattva, rajas, or tamas?"
+   }
+  ],
+  "words": [
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "శాస్త్ర విధిమ్",
+    "iast": "śāstra-vidhim",
+    "meaning": "the rules laid down by scripture"
+   },
+   {
+    "te": "ఉత్సృజ్య",
+    "iast": "utsṛjya",
+    "meaning": "setting aside"
+   },
+   {
+    "te": "యజంతే",
+    "iast": "yajante",
+    "meaning": "worship; offer sacrifice"
+   },
+   {
+    "te": "శ్రద్ధయా",
+    "iast": "śraddhayā",
+    "meaning": "with faith"
+   },
+   {
+    "te": "అన్వితాః",
+    "iast": "anvitāḥ",
+    "meaning": "endowed; possessed of"
+   },
+   {
+    "te": "తేషామ్",
+    "iast": "teṣām",
+    "meaning": "of those people"
+   },
+   {
+    "te": "నిష్ఠా",
+    "iast": "niṣṭhā",
+    "meaning": "firm commitment; settled disposition"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; then"
+   },
+   {
+    "te": "కా",
+    "iast": "kā",
+    "meaning": "of what kind"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "సత్త్వమ్",
+    "iast": "sattvam",
+    "meaning": "sattva; clarity"
+   },
+   {
+    "te": "ఆహో",
+    "iast": "āho",
+    "meaning": "or is it"
+   },
+   {
+    "te": "రజః",
+    "iast": "rajaḥ",
+    "meaning": "rajas; passion"
+   },
+   {
+    "te": "తమః",
+    "iast": "tamaḥ",
+    "meaning": "tamas; dullness"
+   }
+  ],
+  "summary": "Arjuna asks how to understand people who worship with faith while setting aside scriptural rules. He wants to know which of the three guṇas describes their conviction.",
+  "tatparyam": "“కృష్ణా, శాస్త్రం చెప్పిన నియమాలను పక్కన పెట్టి కూడా కొందరు శ్రద్ధతో పూజిస్తారు. వాళ్ల నిష్ఠ ఎలాంటిది? అది సాత్త్వికమా, రాజసమా, తామసమా?” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "In 16.23–24, Kṛṣṇa makes scripture the guide for deciding what to do. Arjuna now asks about people whose worship is sincere even when it departs from that guide."
+ },
+ {
+  "id": "bg17-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "త్రివిధా భవతి శ్రద్ధా దేహినాం సా స్వభావజా",
+    "iast": "trividhā bhavati śraddhā dehināṁ sā svabhāvajā",
+    "meaning": "The faith of embodied beings takes three forms, arising from their own nature."
+   },
+   {
+    "te": "సాత్త్వికీ రాజసీ చైవ తామసీ చేతి తాం శృణు",
+    "iast": "sāttvikī rājasī caiva tāmasī ceti tāṁ śṛṇu",
+    "meaning": "Listen as I speak of that faith, which is sāttvika, rājasa, or tāmasa."
+   }
+  ],
+  "words": [
+   {
+    "te": "త్రి విధా",
+    "iast": "tri-vidhā",
+    "meaning": "of three kinds"
+   },
+   {
+    "te": "భవతి",
+    "iast": "bhavati",
+    "meaning": "is; comes to be"
+   },
+   {
+    "te": "శ్రద్ధా",
+    "iast": "śraddhā",
+    "meaning": "faith"
+   },
+   {
+    "te": "దేహినామ్",
+    "iast": "dehinām",
+    "meaning": "of embodied beings"
+   },
+   {
+    "te": "సా",
+    "iast": "sā",
+    "meaning": "that faith"
+   },
+   {
+    "te": "స్వభావ జా",
+    "iast": "svabhāva-jā",
+    "meaning": "born from one’s own nature"
+   },
+   {
+    "te": "సాత్త్వికీ",
+    "iast": "sāttvikī",
+    "meaning": "of the nature of sattva"
+   },
+   {
+    "te": "రాజసీ",
+    "iast": "rājasī",
+    "meaning": "of the nature of rajas"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "తామసీ",
+    "iast": "tāmasī",
+    "meaning": "of the nature of tamas"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "తామ్",
+    "iast": "tām",
+    "meaning": "that faith"
+   },
+   {
+    "te": "శృణు",
+    "iast": "śṛṇu",
+    "meaning": "listen; hear"
+   }
+  ],
+  "summary": "Kṛṣṇa begins by tracing faith to the nature of each embodied being. He names its three forms, sāttvika, rājasa, and tāmasa, before showing how each appears in worship.",
+  "tatparyam": "శరీరాన్ని ధరించిన జీవుల్లో శ్రద్ధ వాటి స్వభావం నుంచే పుడుతుంది. అది సాత్త్వికం, రాజసం, తామసం అనే మూడు రకాలు. “ఆ శ్రద్ధ గురించి చెబుతాను, విను” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "The adjectives sāttvikī, rājasī, and tāmasī are feminine because they describe śraddhā, a feminine noun. Their names come from the three guṇas introduced in 14.5."
+ },
+ {
+  "id": "bg17-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సత్త్వానురూపా సర్వస్య శ్రద్ధా భవతి భారత",
+    "iast": "sattvānurūpā sarvasya śraddhā bhavati bhārata",
+    "meaning": "Everyone’s faith accords with their inner disposition, O Bhārata (Arjuna)."
+   },
+   {
+    "te": "శ్రద్ధామయోఽయం పురుషో యో యచ్ఛ్రద్ధః స ఏవ సః",
+    "iast": "śraddhāmayo'yaṁ puruṣo yo yacchraddhaḥ sa eva saḥ",
+    "meaning": "A person is made of faith. Whatever their faith is, that is what they are."
+   }
+  ],
+  "words": [
+   {
+    "te": "సత్త్వ అనురూపా",
+    "iast": "sattva-anurūpā",
+    "meaning": "in keeping with one’s inner disposition"
+   },
+   {
+    "te": "సర్వస్య",
+    "iast": "sarvasya",
+    "meaning": "of everyone"
+   },
+   {
+    "te": "శ్రద్ధా",
+    "iast": "śraddhā",
+    "meaning": "faith"
+   },
+   {
+    "te": "భవతి",
+    "iast": "bhavati",
+    "meaning": "is"
+   },
+   {
+    "te": "భారత",
+    "iast": "bhārata",
+    "meaning": "O descendant of Bharata, Arjuna"
+   },
+   {
+    "te": "శ్రద్ధా మయః",
+    "iast": "śraddhā-mayaḥ",
+    "meaning": "made of faith"
+   },
+   {
+    "te": "అయమ్",
+    "iast": "ayam",
+    "meaning": "this"
+   },
+   {
+    "te": "పురుషః",
+    "iast": "puruṣaḥ",
+    "meaning": "person"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "యత్ శ్రద్ధః",
+    "iast": "yat-śraddhaḥ",
+    "meaning": "having whatever kind of faith"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; precisely"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that very kind of person"
+   }
+  ],
+  "summary": "Kṛṣṇa ties faith to a person’s inner disposition and says it is central to who they are. The next verse shows how differences of faith become visible in worship.",
+  "tatparyam": "“అర్జునా, ప్రతి ఒక్కరి శ్రద్ధ వాళ్ల అంతరంగ స్వభావానికి తగ్గట్టే ఉంటుంది. శ్రద్ధే మనిషి స్వరూపం. ఎవరి శ్రద్ధ ఎలాంటిదో వాళ్లూ అలాంటివారే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "In sattvānurūpā, sattva means a person’s inner disposition. It covers the makeup behind all three forms of faith described in 17.2."
+ },
+ {
+  "id": "bg17-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యజంతే సాత్త్వికా దేవాన్యక్షరక్షాంసి రాజసాః",
+    "iast": "yajante sāttvikā devānyakṣarakṣāṁsi rājasāḥ",
+    "meaning": "People of sattva worship the gods, and people of rajas worship yakṣas and rākṣasas."
+   },
+   {
+    "te": "ప్రేతాన్భూతగణాంశ్చాన్యే యజంతే తామసా జనాః",
+    "iast": "pretānbhūtagaṇāṁścānye yajante tāmasā janāḥ",
+    "meaning": "Other people, those of tamas, worship departed spirits and hosts of spirits."
+   }
+  ],
+  "words": [
+   {
+    "te": "యజంతే",
+    "iast": "yajante",
+    "meaning": "worship"
+   },
+   {
+    "te": "సాత్త్వికాః",
+    "iast": "sāttvikāḥ",
+    "meaning": "people of sattva"
+   },
+   {
+    "te": "దేవాన్",
+    "iast": "devān",
+    "meaning": "the gods"
+   },
+   {
+    "te": "యక్ష రక్షాంసి",
+    "iast": "yakṣa-rakṣāṁsi",
+    "meaning": "yakṣas and rākṣasas"
+   },
+   {
+    "te": "రాజసాః",
+    "iast": "rājasāḥ",
+    "meaning": "people of rajas"
+   },
+   {
+    "te": "ప్రేతాన్",
+    "iast": "pretān",
+    "meaning": "departed spirits"
+   },
+   {
+    "te": "భూత గణాన్",
+    "iast": "bhūta-gaṇān",
+    "meaning": "hosts of spirits"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అన్యే",
+    "iast": "anye",
+    "meaning": "others"
+   },
+   {
+    "te": "యజంతే",
+    "iast": "yajante",
+    "meaning": "worship"
+   },
+   {
+    "te": "తామసాః",
+    "iast": "tāmasāḥ",
+    "meaning": "people of tamas"
+   },
+   {
+    "te": "జనాః",
+    "iast": "janāḥ",
+    "meaning": "people"
+   }
+  ],
+  "summary": "Kṛṣṇa distinguishes the three kinds of faith by their objects of worship. People of sattva turn to gods, those of rajas to yakṣas and rākṣasas, and those of tamas to departed spirits and hosts of spirits.",
+  "tatparyam": "సత్త్వగుణం ఉన్నవారు దేవతలను పూజిస్తారు. రజోగుణం ఉన్నవారు యక్షులను, రాక్షసులను పూజిస్తారు. తమోగుణం ఉన్నవారు మరణించినవారి ఆత్మలను, భూతగణాలను పూజిస్తారు.",
+  "note": "Yakṣas and rākṣasas are distinct classes of beings in Sanskrit tradition. Preta literally means “departed” and here refers to a spirit of the dead."
+ },
+ {
+  "id": "bg17-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అశాస్త్రవిహితం ఘోరం తప్యంతే యే తపో జనాః",
+    "iast": "aśāstravihitaṁ ghoraṁ tapyante ye tapo janāḥ",
+    "meaning": "Those who practice harsh austerity that scripture does not prescribe…"
+   },
+   {
+    "te": "దంభాహంకారసంయుక్తాః కామరాగబలాన్వితాః",
+    "iast": "dambhāhaṅkārasaṁyuktāḥ kāmarāgabalānvitāḥ",
+    "meaning": "…full of show and self-importance, driven by the force of desire and attachment…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అశాస్త్ర విహితమ్",
+    "iast": "aśāstra-vihitam",
+    "meaning": "not prescribed by scripture"
+   },
+   {
+    "te": "ఘోరమ్",
+    "iast": "ghoram",
+    "meaning": "harsh; severe"
+   },
+   {
+    "te": "తప్యంతే",
+    "iast": "tapyante",
+    "meaning": "practice austerity"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "జనాః",
+    "iast": "janāḥ",
+    "meaning": "people"
+   },
+   {
+    "te": "దంభ అహంకార సంయుక్తాః",
+    "iast": "dambha-ahaṅkāra-saṁyuktāḥ",
+    "meaning": "full of show and self-importance"
+   },
+   {
+    "te": "కామ రాగ బల అన్వితాః",
+    "iast": "kāma-rāga-bala-anvitāḥ",
+    "meaning": "driven by the force of desire and attachment"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from forms of worship to people who undertake harsh austerities outside scriptural guidance. He describes their motives here and their conduct’s effects in the next verse.",
+  "tatparyam": "కొందరు శాస్త్రం చెప్పని కఠినమైన తపస్సు చేస్తారు. వాళ్లలో డాంబికం, అహంకారం ఉంటాయి. కోరికలూ మమకారమూ బలంగా ఉండి వాళ్లను అలా చేయిస్తాయి.",
+  "note": "Compare 16.18, where ego and desire are among the traits of people who hate Kṛṣṇa dwelling in their own bodies and in the bodies of others."
+ },
+ {
+  "id": "bg17-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కర్శయంతః శరీరస్థం భూతగ్రామమచేతసః",
+    "iast": "karśayantaḥ śarīrasthaṁ bhūtagrāmamacetasaḥ",
+    "meaning": "…senselessly wearing down the elements that make up the body…"
+   },
+   {
+    "te": "మాం చైవాంతఃశరీరస్థం తాన్విద్ధ్యాసురనిశ్చయాన్",
+    "iast": "māṁ caivāntaḥśarīrasthaṁ tānviddhyāsuraniścayān",
+    "meaning": "…and me, who dwells within the body too. Know that their resolve is asuric."
+   }
+  ],
+  "words": [
+   {
+    "te": "కర్శయంతః",
+    "iast": "karśayantaḥ",
+    "meaning": "wearing down; emaciating"
+   },
+   {
+    "te": "శరీర స్థమ్",
+    "iast": "śarīra-stham",
+    "meaning": "present in the body"
+   },
+   {
+    "te": "భూత గ్రామమ్",
+    "iast": "bhūta-grāmam",
+    "meaning": "the collection of bodily elements"
+   },
+   {
+    "te": "అచేతసః",
+    "iast": "acetasaḥ",
+    "meaning": "lacking discernment"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; Kṛṣṇa"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "also; indeed"
+   },
+   {
+    "te": "అంతః శరీర స్థమ్",
+    "iast": "antaḥ-śarīra-stham",
+    "meaning": "dwelling within the body"
+   },
+   {
+    "te": "తాన్",
+    "iast": "tān",
+    "meaning": "those people"
+   },
+   {
+    "te": "విద్ధి",
+    "iast": "viddhi",
+    "meaning": "know; understand"
+   },
+   {
+    "te": "ఆసుర నిశ్చయాన్",
+    "iast": "āsura-niścayān",
+    "meaning": "whose resolve is asuric"
+   }
+  ],
+  "summary": "Kṛṣṇa completes his description of harsh austerity. He calls the resolve of those who torment their bodies and Kṛṣṇa within them asuric, linking their practice to the disposition described in Chapter 16.",
+  "tatparyam": "వివేకం లేకుండా వాళ్లు తమ శరీరంలోని మూల పదార్థాలను క్షీణింపజేస్తారు. ఆ శరీరంలోనే ఉన్న నన్నూ బాధపెడతారు. వాళ్ల సంకల్పం అసుర స్వభావంతో కూడినదని తెలుసుకో అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Śaṅkara reads “me within the body” as the divine witness and takes the harm as disregard of his instruction. Rāmānuja understands it as the embodied self, which he describes as a part of Kṛṣṇa."
+ },
+ {
+  "id": "bg17-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆహారస్త్వపి సర్వస్య త్రివిధో భవతి ప్రియః",
+    "iast": "āhārastvapi sarvasya trividho bhavati priyaḥ",
+    "meaning": "The kinds of food people prefer also fall into three groups."
+   },
+   {
+    "te": "యజ్ఞస్తపస్తథా దానం తేషాం భేదమిమం శృణు",
+    "iast": "yajñastapastathā dānaṁ teṣāṁ bhedamimaṁ śṛṇu",
+    "meaning": "So do sacrifice, austerity, and giving. Listen to how they differ."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆహారః",
+    "iast": "āhāraḥ",
+    "meaning": "food"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "now; as for"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also"
+   },
+   {
+    "te": "సర్వస్య",
+    "iast": "sarvasya",
+    "meaning": "of everyone"
+   },
+   {
+    "te": "త్రి విధః",
+    "iast": "tri-vidhaḥ",
+    "meaning": "of three kinds"
+   },
+   {
+    "te": "భవతి",
+    "iast": "bhavati",
+    "meaning": "is"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "liked; dear"
+   },
+   {
+    "te": "యజ్ఞః",
+    "iast": "yajñaḥ",
+    "meaning": "sacrifice"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise"
+   },
+   {
+    "te": "దానమ్",
+    "iast": "dānam",
+    "meaning": "giving; a gift"
+   },
+   {
+    "te": "తేషామ్",
+    "iast": "teṣām",
+    "meaning": "of these"
+   },
+   {
+    "te": "భేదమ్",
+    "iast": "bhedam",
+    "meaning": "distinction"
+   },
+   {
+    "te": "ఇమమ్",
+    "iast": "imam",
+    "meaning": "this"
+   },
+   {
+    "te": "శృణు",
+    "iast": "śṛṇu",
+    "meaning": "listen; hear"
+   }
+  ],
+  "summary": "Kṛṣṇa extends the threefold distinction from faith to food, sacrifice, austerity, and giving. He begins with the food people prefer, then applies the same scheme to the other practices.",
+  "tatparyam": "ప్రజలు ఇష్టపడే ఆహారం కూడా మూడు రకాలుగా ఉంటుంది. యజ్ఞంలోనూ, తపస్సులోనూ, దానంలోనూ మూడేసి రకాలు ఉన్నాయి. “వాటి మధ్య తేడాలేమిటో చెబుతాను, విను” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "The next three verses describe what kinds of food people favor. From 17.11 onward, factors such as the purpose of an act and the way it is done also enter the discussion."
+ },
+ {
+  "id": "bg17-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆయుఃసత్త్వబలారోగ్యసుఖప్రీతివివర్ధనాః",
+    "iast": "āyuḥsattvabalārogyasukhaprītivivardhanāḥ",
+    "meaning": "Foods that increase longevity, mental clarity, strength, health, comfort, and pleasure…"
+   },
+   {
+    "te": "రస్యాః స్నిగ్ధాః స్థిరా హృద్యా ఆహారాః సాత్త్వికప్రియాః",
+    "iast": "rasyāḥ snigdhāḥ sthirā hṛdyā āhārāḥ sāttvikapriyāḥ",
+    "meaning": "…and are juicy, rich, sustaining, and pleasant are favored by people of sattva."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆయుః",
+    "iast": "āyuḥ",
+    "meaning": "longevity; length of life"
+   },
+   {
+    "te": "సత్త్వమ్",
+    "iast": "sattvam",
+    "meaning": "mental clarity; firmness of mind"
+   },
+   {
+    "te": "బలమ్",
+    "iast": "balam",
+    "meaning": "strength"
+   },
+   {
+    "te": "ఆరోగ్యమ్",
+    "iast": "ārogyam",
+    "meaning": "health"
+   },
+   {
+    "te": "సుఖమ్",
+    "iast": "sukham",
+    "meaning": "ease; comfort"
+   },
+   {
+    "te": "ప్రీతిః",
+    "iast": "prītiḥ",
+    "meaning": "pleasure; delight"
+   },
+   {
+    "te": "వివర్ధనాః",
+    "iast": "vivardhanāḥ",
+    "meaning": "increasing; promoting"
+   },
+   {
+    "te": "రస్యాః",
+    "iast": "rasyāḥ",
+    "meaning": "juicy; full of flavor"
+   },
+   {
+    "te": "స్నిగ్ధాః",
+    "iast": "snigdhāḥ",
+    "meaning": "rich; containing oils or fats"
+   },
+   {
+    "te": "స్థిరాః",
+    "iast": "sthirāḥ",
+    "meaning": "sustaining; lasting in their effect"
+   },
+   {
+    "te": "హృద్యాః",
+    "iast": "hṛdyāḥ",
+    "meaning": "pleasant; pleasing to the heart"
+   },
+   {
+    "te": "ఆహారాః",
+    "iast": "āhārāḥ",
+    "meaning": "foods"
+   },
+   {
+    "te": "సాత్త్విక ప్రియాః",
+    "iast": "sāttvika-priyāḥ",
+    "meaning": "favored by people of sattva"
+   }
+  ],
+  "summary": "People of sattva favor enjoyable and sustaining foods that promote long life, mental clarity, strength, and health. This begins Kṛṣṇa’s threefold account of food preferences.",
+  "tatparyam": "సాత్త్విక స్వభావం ఉన్నవారికి ఆయుష్షు, బలం, ఆరోగ్యం, సుఖం, ఆనందం పెంచి, మనస్సును తేటపరిచే ఆహారం ఇష్టం. అందులో రసం, కొవ్వు ఉంటాయి. అది తినడానికి ఇంపుగా ఉండి, శరీరానికి చాలాసేపు పోషణనిస్తుంది.",
+  "note": "Snigdha describes the richness or oiliness of food. Sthira points to a lasting quality, understood as food that sustains the body after the meal."
+ },
+ {
+  "id": "bg17-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కట్వమ్లలవణాత్యుష్ణతీక్ష్ణరూక్షవిదాహినః",
+    "iast": "kaṭvamlalavaṇātyuṣṇatīkṣṇarūkṣavidāhinaḥ",
+    "meaning": "Foods that are bitter, sour, salty, very hot, sharp, dry, or cause a burning sensation…"
+   },
+   {
+    "te": "ఆహారా రాజసస్యేష్టా దుఃఖశోకామయప్రదాః",
+    "iast": "āhārā rājasasyeṣṭā duḥkhaśokāmayapradāḥ",
+    "meaning": "…are favored by people of rajas and bring pain, grief, and illness."
+   }
+  ],
+  "words": [
+   {
+    "te": "కటు",
+    "iast": "kaṭu",
+    "meaning": "bitter; pungent"
+   },
+   {
+    "te": "అమ్ల",
+    "iast": "amla",
+    "meaning": "sour"
+   },
+   {
+    "te": "లవణ",
+    "iast": "lavaṇa",
+    "meaning": "salty"
+   },
+   {
+    "te": "అతి ఉష్ణ",
+    "iast": "ati-uṣṇa",
+    "meaning": "excessively hot"
+   },
+   {
+    "te": "తీక్ష్ణ",
+    "iast": "tīkṣṇa",
+    "meaning": "sharp; biting"
+   },
+   {
+    "te": "రూక్ష",
+    "iast": "rūkṣa",
+    "meaning": "dry"
+   },
+   {
+    "te": "విదాహినః",
+    "iast": "vidāhinaḥ",
+    "meaning": "causing a burning sensation"
+   },
+   {
+    "te": "ఆహారాః",
+    "iast": "āhārāḥ",
+    "meaning": "foods"
+   },
+   {
+    "te": "రాజసస్య",
+    "iast": "rājasasya",
+    "meaning": "of a person of rajas"
+   },
+   {
+    "te": "ఇష్టాః",
+    "iast": "iṣṭāḥ",
+    "meaning": "liked; favored"
+   },
+   {
+    "te": "దుఃఖ శోక ఆమయ ప్రదాః",
+    "iast": "duḥkha-śoka-āmaya-pradāḥ",
+    "meaning": "bringing pain, grief, and illness"
+   }
+  ],
+  "summary": "People of rajas favor foods described as bitter, sour, salty, very hot, sharp, dry, or burning. Kṛṣṇa follows the list of tastes and sensations by naming their effects.",
+  "tatparyam": "రాజస స్వభావం ఉన్నవారికి చేదుగా, పుల్లగా, ఉప్పగా, మరీ వేడిగా, ఘాటుగా, పొడిగా, మంట పుట్టించేలా ఉండే ఆహారం ఇష్టం. అలాంటి ఆహారం బాధ, దుఃఖం, అనారోగ్యం కలిగిస్తుందని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Atyuṣṇa joins ati, “excessively,” to uṣṇa, “hot.” Tīkṣṇa and vidāhin distinguish a sharp sensation from the burning it may leave."
+ },
+ {
+  "id": "bg17-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యాతయామం గతరసం పూతి పర్యుషితం చ యత్",
+    "iast": "yātayāmaṁ gatarasaṁ pūti paryuṣitaṁ ca yat",
+    "meaning": "Food that has stood too long, lost its flavor, smells foul, or has gone stale…"
+   },
+   {
+    "te": "ఉచ్ఛిష్టమపి చామేధ్యం భోజనం తామసప్రియమ్",
+    "iast": "ucchiṣṭamapi cāmedhyaṁ bhojanaṁ tāmasapriyam",
+    "meaning": "…along with food left over after someone has eaten and food unfit for ritual, is favored by people of tamas."
+   }
+  ],
+  "words": [
+   {
+    "te": "యాత యామమ్",
+    "iast": "yāta-yāmam",
+    "meaning": "food that has stood too long"
+   },
+   {
+    "te": "గత రసమ్",
+    "iast": "gata-rasam",
+    "meaning": "having lost its flavor"
+   },
+   {
+    "te": "పూతి",
+    "iast": "pūti",
+    "meaning": "foul-smelling"
+   },
+   {
+    "te": "పర్యుషితమ్",
+    "iast": "paryuṣitam",
+    "meaning": "stale from keeping"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whichever; that which"
+   },
+   {
+    "te": "ఉచ్ఛిష్టమ్",
+    "iast": "ucchiṣṭam",
+    "meaning": "remnants of someone’s meal"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అమేధ్యమ్",
+    "iast": "amedhyam",
+    "meaning": "unfit for a ritual offering"
+   },
+   {
+    "te": "భోజనమ్",
+    "iast": "bhojanam",
+    "meaning": "food"
+   },
+   {
+    "te": "తామస ప్రియమ్",
+    "iast": "tāmasa-priyam",
+    "meaning": "favored by people of tamas"
+   }
+  ],
+  "summary": "People of tamas favor food that has stood too long, lost its flavor, smells foul, or has gone stale. Kṛṣṇa closes the account of food with leftovers and food unfit for ritual.",
+  "tatparyam": "తామస స్వభావం ఉన్నవారికి వండి చాలాసేపైన, రుచి పోయిన, దుర్వాసన వచ్చే, నిల్వ ఉండి పాతబడిన ఆహారం ఇష్టం. ఇతరులు తిని మిగిల్చిన ఆహారం, యజ్ఞానికి పనికిరాని ఆహారం కూడా వాళ్లకు ఇష్టం.",
+  "note": "Rāmānuja understands yātayāmam as food that has stood a long time. Śaṅkara reads it as inadequately cooked food. Amedhyam refers to food unfit for a ritual offering."
+ },
+ {
+  "id": "bg17-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అఫలాకాంక్షిభిర్యజ్ఞో విధిదృష్టో య ఇజ్యతే",
+    "iast": "aphalākāṅkṣibhiryajño vidhidṛṣṭo ya ijyate",
+    "meaning": "When a sacrifice is offered according to the rules by people seeking no reward…"
+   },
+   {
+    "te": "యష్టవ్యమేవేతి మనః సమాధాయ స సాత్త్వికః",
+    "iast": "yaṣṭavyameveti manaḥ samādhāya sa sāttvikaḥ",
+    "meaning": "…and they are resolved that it must be offered, that sacrifice is sāttvika."
+   }
+  ],
+  "words": [
+   {
+    "te": "అ ఫలాకాంక్షిభిః",
+    "iast": "a-phalākāṅkṣibhiḥ",
+    "meaning": "by those who seek no reward"
+   },
+   {
+    "te": "యజ్ఞః",
+    "iast": "yajñaḥ",
+    "meaning": "sacrifice"
+   },
+   {
+    "te": "విధి దృష్టః",
+    "iast": "vidhi-dṛṣṭaḥ",
+    "meaning": "prescribed by the rules"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "which"
+   },
+   {
+    "te": "ఇజ్యతే",
+    "iast": "ijyate",
+    "meaning": "is offered"
+   },
+   {
+    "te": "యష్టవ్యమ్",
+    "iast": "yaṣṭavyam",
+    "meaning": "ought to be offered"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; certainly"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "the mind"
+   },
+   {
+    "te": "సమాధాయ",
+    "iast": "samādhāya",
+    "meaning": "having fixed; having settled"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that sacrifice"
+   },
+   {
+    "te": "సాత్త్వికః",
+    "iast": "sāttvikaḥ",
+    "meaning": "sāttvika; of the nature of sattva"
+   }
+  ],
+  "summary": "Kṛṣṇa begins the threefold account of sacrifice. He calls a sacrifice sāttvika when people follow the prescribed rules and offer it as a duty, without seeking a reward.",
+  "tatparyam": "యజ్ఞఫలాన్ని ఆశించకుండా, యజ్ఞం చేయడం తమ బాధ్యత అని మనసులో నిశ్చయించుకుని, నియమాల ప్రకారం యజ్ఞం చేస్తారు. అలాంటి యజ్ఞం సాత్త్వికం.",
+  "note": "Vidhidṛṣṭa means following the prescribed rules. The same word vidhi, “rule” or “prescription,” appears in Arjuna’s opening question in 17.1."
+ },
+ {
+  "id": "bg17-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అభిసంధాయ తు ఫలం దంభార్థమపి చైవ యత్",
+    "iast": "abhisandhāya tu phalaṁ dambhārthamapi caiva yat",
+    "meaning": "But when the aim is to gain a reward, or even to make a show…"
+   },
+   {
+    "te": "ఇజ్యతే భరతశ్రేష్ఠ తం యజ్ఞం విద్ధి రాజసమ్",
+    "iast": "ijyate bharataśreṣṭha taṁ yajñaṁ viddhi rājasam",
+    "meaning": "…know that a sacrifice offered that way is rājasa, O best of the Bharatas (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "అభిసంధాయ",
+    "iast": "abhisandhāya",
+    "meaning": "aiming at; having in view"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but"
+   },
+   {
+    "te": "ఫలమ్",
+    "iast": "phalam",
+    "meaning": "the reward; result"
+   },
+   {
+    "te": "దంభ అర్థమ్",
+    "iast": "dambha-artham",
+    "meaning": "for show"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; even"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "that which"
+   },
+   {
+    "te": "ఇజ్యతే",
+    "iast": "ijyate",
+    "meaning": "is offered"
+   },
+   {
+    "te": "భరత శ్రేష్ఠ",
+    "iast": "bharata-śreṣṭha",
+    "meaning": "O best of the Bharatas, Arjuna"
+   },
+   {
+    "te": "తమ్",
+    "iast": "tam",
+    "meaning": "that"
+   },
+   {
+    "te": "యజ్ఞమ్",
+    "iast": "yajñam",
+    "meaning": "sacrifice"
+   },
+   {
+    "te": "విద్ధి",
+    "iast": "viddhi",
+    "meaning": "know; understand"
+   },
+   {
+    "te": "రాజసమ్",
+    "iast": "rājasam",
+    "meaning": "rājasa; of the nature of rajas"
+   }
+  ],
+  "summary": "Kṛṣṇa calls a sacrifice rājasa when it is offered for a reward or for show. He shifts the focus from the sense of duty in 17.11 to what the person hopes to gain.",
+  "tatparyam": "“అర్జునా, ఫలాన్ని ఆశించి గానీ, గొప్పగా కనిపించాలని గానీ కొందరు యజ్ఞం చేస్తారు. అలాంటి యజ్ఞం రాజసం అని తెలుసుకో” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Dambha is show or pretension. It also describes the motive behind harsh austerity in 17.5 and reappears in the account of rājasa austerity in 17.18."
+ },
+ {
+  "id": "bg17-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "విధిహీనమసృష్టాన్నం మంత్రహీనమదక్షిణమ్",
+    "iast": "vidhihīnamasṛṣṭānnaṁ mantrahīnamadakṣiṇam",
+    "meaning": "Without the prescribed procedure, food distribution, mantras, or ritual fees…"
+   },
+   {
+    "te": "శ్రద్ధావిరహితం యజ్ఞం తామసం పరిచక్షతే",
+    "iast": "śraddhāvirahitaṁ yajñaṁ tāmasaṁ paricakṣate",
+    "meaning": "…and without faith, a sacrifice is called tāmasa."
+   }
+  ],
+  "words": [
+   {
+    "te": "విధి హీనమ్",
+    "iast": "vidhi-hīnam",
+    "meaning": "lacking the prescribed procedure"
+   },
+   {
+    "te": "అసృష్ట అన్నమ్",
+    "iast": "asṛṣṭa-annam",
+    "meaning": "with no food distributed"
+   },
+   {
+    "te": "మంత్ర హీనమ్",
+    "iast": "mantra-hīnam",
+    "meaning": "lacking the mantras"
+   },
+   {
+    "te": "అదక్షిణమ్",
+    "iast": "adakṣiṇam",
+    "meaning": "with no ritual fee"
+   },
+   {
+    "te": "శ్రద్ధా విరహితమ్",
+    "iast": "śraddhā-virahitam",
+    "meaning": "devoid of faith"
+   },
+   {
+    "te": "యజ్ఞమ్",
+    "iast": "yajñam",
+    "meaning": "sacrifice"
+   },
+   {
+    "te": "తామసమ్",
+    "iast": "tāmasam",
+    "meaning": "tāmasa; of the nature of tamas"
+   },
+   {
+    "te": "పరిచక్షతే",
+    "iast": "paricakṣate",
+    "meaning": "they call; they describe as"
+   }
+  ],
+  "summary": "Kṛṣṇa calls a sacrifice tāmasa when it lacks the prescribed procedure, the distribution of food, the mantras, the ritual fees, and the faith of those offering it.",
+  "tatparyam": "నియమాలు పాటించకుండా, భోజనం పెట్టకుండా, మంత్రాలు పలకకుండా, దక్షిణ ఇవ్వకుండా, శ్రద్ధ లేకుండా చేసే యజ్ఞం తామసం.",
+  "note": "Dakṣiṇā is the customary gift to those officiating at a sacrifice. Asṛṣṭānna can refer to failure to distribute food or to the use of offerings outside the prescribed rules."
+ },
+ {
+  "id": "bg17-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దేవద్విజగురుప్రాజ్ఞపూజనం శౌచమార్జవమ్",
+    "iast": "devadvijaguruprājñapūjanaṁ śaucamārjavam",
+    "meaning": "Honoring gods, twice-born people, teachers, and the wise, along with cleanliness and uprightness…"
+   },
+   {
+    "te": "బ్రహ్మచర్యమహింసా చ శారీరం తప ఉచ్యతే",
+    "iast": "brahmacaryamahiṁsā ca śārīraṁ tapa ucyate",
+    "meaning": "…as well as sexual restraint and nonviolence, is called austerity of the body."
+   }
+  ],
+  "words": [
+   {
+    "te": "దేవ",
+    "iast": "deva",
+    "meaning": "gods"
+   },
+   {
+    "te": "ద్విజ",
+    "iast": "dvija",
+    "meaning": "the twice-born; those initiated into Vedic study"
+   },
+   {
+    "te": "గురు",
+    "iast": "guru",
+    "meaning": "teachers"
+   },
+   {
+    "te": "ప్రాజ్ఞ",
+    "iast": "prājña",
+    "meaning": "the wise"
+   },
+   {
+    "te": "పూజనమ్",
+    "iast": "pūjanam",
+    "meaning": "honoring; showing reverence"
+   },
+   {
+    "te": "శౌచమ్",
+    "iast": "śaucam",
+    "meaning": "cleanliness; purity"
+   },
+   {
+    "te": "ఆర్జవమ్",
+    "iast": "ārjavam",
+    "meaning": "uprightness; integrity"
+   },
+   {
+    "te": "బ్రహ్మ చర్యమ్",
+    "iast": "brahma-caryam",
+    "meaning": "sexual restraint; celibacy"
+   },
+   {
+    "te": "అహింసా",
+    "iast": "ahiṁsā",
+    "meaning": "nonviolence"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "శారీరమ్",
+    "iast": "śārīram",
+    "meaning": "of the body"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   }
+  ],
+  "summary": "Kṛṣṇa first describes austerity as it is practiced through the body. It includes showing respect to others, keeping clean, acting with integrity, exercising sexual restraint, and avoiding harm.",
+  "tatparyam": "దేవతలను, ద్విజులను, గురువులను, జ్ఞానం ఉన్నవారిని గౌరవించడం శరీరంతో చేసే తపస్సులో భాగం. శుభ్రంగా ఉండడం, నిజాయతీగా ప్రవర్తించడం, బ్రహ్మచర్యం పాటించడం, ఇతర ప్రాణులకు హాని చేయకపోవడం కూడా శరీరంతో చేసే తపస్సే.",
+  "note": "Dvija means “twice-born.” The second birth refers to initiation into Vedic study in the ritual setting of the verse."
+ },
+ {
+  "id": "bg17-15",
+  "num": 15,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనుద్వేగకరం వాక్యం సత్యం ప్రియహితం చ యత్",
+    "iast": "anudvegakaraṁ vākyaṁ satyaṁ priyahitaṁ ca yat",
+    "meaning": "Speech that causes no distress and is truthful, pleasant, and helpful…"
+   },
+   {
+    "te": "స్వాధ్యాయాభ్యసనం చైవ వాఙ్మయం తప ఉచ్యతే",
+    "iast": "svādhyāyābhyasanaṁ caiva vāṅmayaṁ tapa ucyate",
+    "meaning": "…along with the practice of reciting scripture, is called austerity of speech."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనుద్వేగ కరమ్",
+    "iast": "anudvega-karam",
+    "meaning": "causing no distress"
+   },
+   {
+    "te": "వాక్యమ్",
+    "iast": "vākyam",
+    "meaning": "speech; an utterance"
+   },
+   {
+    "te": "సత్యమ్",
+    "iast": "satyam",
+    "meaning": "truthful"
+   },
+   {
+    "te": "ప్రియ హితమ్",
+    "iast": "priya-hitam",
+    "meaning": "pleasant and helpful"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "that which"
+   },
+   {
+    "te": "స్వాధ్యాయ అభ్యసనమ్",
+    "iast": "svādhyāya-abhyasanam",
+    "meaning": "regular recitation of scripture"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "also; indeed"
+   },
+   {
+    "te": "వాఙ్మయమ్",
+    "iast": "vāṅmayam",
+    "meaning": "of speech"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   }
+  ],
+  "summary": "Kṛṣṇa next describes austerity of speech. It includes speaking in a way that is truthful, kind, and helpful without causing distress, as well as regularly reciting scripture.",
+  "tatparyam": "మాటతో చేసే తపస్సు అంటే ఇతరులకు కలత కలిగించకుండా, నిజం చెబుతూ, వినడానికి ఇంపుగా, వారికి మేలు చేసేలా మాట్లాడడం. వేదపాఠాలను క్రమం తప్పకుండా పఠించడం కూడా ఇందులో భాగమే.",
+  "note": "Svādhyāya here refers to reciting and studying sacred texts. The Gītā also lists it alongside sacrifice and austerity in 16.1."
+ },
+ {
+  "id": "bg17-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మనఃప్రసాదః సౌమ్యత్వం మౌనమాత్మవినిగ్రహః",
+    "iast": "manaḥprasādaḥ saumyatvaṁ maunamātmavinigrahaḥ",
+    "meaning": "A serene mind, gentleness, silence, and self-control…"
+   },
+   {
+    "te": "భావసంశుద్ధిరిత్యేతత్తపో మానసముచ్యతే",
+    "iast": "bhāvasaṁśuddhirityetattapo mānasamucyate",
+    "meaning": "…and purity of intention are called austerity of the mind."
+   }
+  ],
+  "words": [
+   {
+    "te": "మనః ప్రసాదః",
+    "iast": "manaḥ-prasādaḥ",
+    "meaning": "serenity of mind"
+   },
+   {
+    "te": "సౌమ్యత్వమ్",
+    "iast": "saumyatvam",
+    "meaning": "gentleness"
+   },
+   {
+    "te": "మౌనమ్",
+    "iast": "maunam",
+    "meaning": "silence"
+   },
+   {
+    "te": "ఆత్మ వినిగ్రహః",
+    "iast": "ātma-vinigrahaḥ",
+    "meaning": "self-control"
+   },
+   {
+    "te": "భావ సంశుద్ధిః",
+    "iast": "bhāva-saṁśuddhiḥ",
+    "meaning": "purity of intention"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "మానసమ్",
+    "iast": "mānasam",
+    "meaning": "of the mind"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   }
+  ],
+  "summary": "Kṛṣṇa completes the account of bodily, verbal, and mental austerity. In the mind, austerity takes the form of serenity, gentleness, silence, self-control, and pure intentions.",
+  "tatparyam": "మనస్సు ప్రశాంతంగా ఉండడం, సౌమ్యంగా ఉండడం, మౌనం పాటించడం, మనల్ని మనం అదుపులో పెట్టుకోవడం, మన ఉద్దేశాలు స్వచ్ఛంగా ఉండడం — ఇవన్నీ మనస్సుతో చేసే తపస్సు.",
+  "note": "Mauna means silence. It is counted as mental austerity because it begins with restraining the impulse to speak. Verse 17.15 describes the qualities of disciplined speech."
+ },
+ {
+  "id": "bg17-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శ్రద్ధయా పరయా తప్తం తపస్తత్త్రివిధం నరైః",
+    "iast": "śraddhayā parayā taptaṁ tapastattrividhaṁ naraiḥ",
+    "meaning": "When people practice this threefold austerity with deep faith…"
+   },
+   {
+    "te": "అఫలాకాంక్షిభిర్యుక్తైః సాత్త్వికం పరిచక్షతే",
+    "iast": "aphalākāṅkṣibhiryuktaiḥ sāttvikaṁ paricakṣate",
+    "meaning": "…with discipline and without seeking a reward, it is called sāttvika."
+   }
+  ],
+  "words": [
+   {
+    "te": "శ్రద్ధయా",
+    "iast": "śraddhayā",
+    "meaning": "with faith"
+   },
+   {
+    "te": "పరయా",
+    "iast": "parayā",
+    "meaning": "deep; of the highest degree"
+   },
+   {
+    "te": "తప్తమ్",
+    "iast": "taptam",
+    "meaning": "practiced; undergone"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "త్రి విధమ్",
+    "iast": "tri-vidham",
+    "meaning": "of three kinds"
+   },
+   {
+    "te": "నరైః",
+    "iast": "naraiḥ",
+    "meaning": "by people"
+   },
+   {
+    "te": "అ ఫలాకాంక్షిభిః",
+    "iast": "a-phalākāṅkṣibhiḥ",
+    "meaning": "by those who seek no reward"
+   },
+   {
+    "te": "యుక్తైః",
+    "iast": "yuktaiḥ",
+    "meaning": "by disciplined people"
+   },
+   {
+    "te": "సాత్త్వికమ్",
+    "iast": "sāttvikam",
+    "meaning": "sāttvika; of the nature of sattva"
+   },
+   {
+    "te": "పరిచక్షతే",
+    "iast": "paricakṣate",
+    "meaning": "they call; they describe as"
+   }
+  ],
+  "summary": "The austerities of body, speech, and mind are called sāttvika when practiced with deep faith and discipline and without seeking a reward. Kṛṣṇa now distinguishes austerity by guṇa.",
+  "tatparyam": "శరీరంతో, మాటతో, మనస్సుతో చేసే ఈ మూడు రకాల తపస్సును కొందరు గాఢమైన శ్రద్ధతో, నిగ్రహంతో, ఫలాన్ని ఆశించకుండా చేస్తారు. అలాంటి తపస్సు సాత్త్వికం.",
+  "note": "Trividha here points back to body, speech, and mind in 17.14–16. The same lack of interest in a reward marks sāttvika sacrifice in 17.11."
+ },
+ {
+  "id": "bg17-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సత్కారమానపూజార్థం తపో దంభేన చైవ యత్",
+    "iast": "satkāramānapūjārthaṁ tapo dambhena caiva yat",
+    "meaning": "Austerity practiced to gain recognition, honor, and reverence, and for show…"
+   },
+   {
+    "te": "క్రియతే తదిహ ప్రోక్తం రాజసం చలమధ్రువమ్",
+    "iast": "kriyate tadiha proktaṁ rājasaṁ calamadhruvam",
+    "meaning": "…is called rājasa in this world. It is unstable and short-lived."
+   }
+  ],
+  "words": [
+   {
+    "te": "సత్కార మాన పూజా అర్థమ్",
+    "iast": "satkāra-māna-pūjā-artham",
+    "meaning": "for recognition, honor, and reverence"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "దంభేన",
+    "iast": "dambhena",
+    "meaning": "with show; out of pretension"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "that which"
+   },
+   {
+    "te": "క్రియతే",
+    "iast": "kriyate",
+    "meaning": "is practiced"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "ఇహ",
+    "iast": "iha",
+    "meaning": "here; in this world"
+   },
+   {
+    "te": "ప్రోక్తమ్",
+    "iast": "proktam",
+    "meaning": "is called; is described as"
+   },
+   {
+    "te": "రాజసమ్",
+    "iast": "rājasam",
+    "meaning": "rājasa; of the nature of rajas"
+   },
+   {
+    "te": "చలమ్",
+    "iast": "calam",
+    "meaning": "unstable; wavering"
+   },
+   {
+    "te": "అధ్రువమ్",
+    "iast": "adhruvam",
+    "meaning": "short-lived; impermanent"
+   }
+  ],
+  "summary": "Kṛṣṇa describes austerity as rājasa when it is practiced for recognition, honor, and reverence and carried out with pretension. He calls it unstable and short-lived.",
+  "tatparyam": "సత్కారం, గౌరవం, పూజలు పొందాలనే ఉద్దేశంతో ఆడంబరంగా చేసే తపస్సును ఈ లోకంలో రాజసం అంటారు. అలాంటి తపస్సుకు నిలకడ ఉండదు. అది ఎక్కువకాలం నిలవదు.",
+  "note": "Satkāra, māna, and pūjā name kinds of public esteem. The related word pūjanam describes the honoring of gods, teachers, and others in 17.14."
+ },
+ {
+  "id": "bg17-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మూఢగ్రాహేణాత్మనో యత్పీడయా క్రియతే తపః",
+    "iast": "mūḍhagrāheṇātmano yatpīḍayā kriyate tapaḥ",
+    "meaning": "Austerity practiced out of misguided insistence, with pain to oneself…"
+   },
+   {
+    "te": "పరస్యోత్సాదనార్థం వా తత్తామసముదాహృతమ్",
+    "iast": "parasyotsādanārthaṁ vā tattāmasamudāhṛtam",
+    "meaning": "…or with the aim of ruining someone else, is called tāmasa."
+   }
+  ],
+  "words": [
+   {
+    "te": "మూఢ గ్రాహేణ",
+    "iast": "mūḍha-grāheṇa",
+    "meaning": "out of misguided insistence"
+   },
+   {
+    "te": "ఆత్మనః",
+    "iast": "ātmanaḥ",
+    "meaning": "of oneself"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "that which"
+   },
+   {
+    "te": "పీడయా",
+    "iast": "pīḍayā",
+    "meaning": "with pain; through torment"
+   },
+   {
+    "te": "క్రియతే",
+    "iast": "kriyate",
+    "meaning": "is practiced"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "పరస్య",
+    "iast": "parasya",
+    "meaning": "of another person"
+   },
+   {
+    "te": "ఉత్సాదన అర్థమ్",
+    "iast": "utsādana-artham",
+    "meaning": "with the aim of ruining"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "తామసమ్",
+    "iast": "tāmasam",
+    "meaning": "tāmasa; of the nature of tamas"
+   },
+   {
+    "te": "ఉదాహృతమ్",
+    "iast": "udāhṛtam",
+    "meaning": "is called; is described as"
+   }
+  ],
+  "summary": "Kṛṣṇa calls austerity tāmasa when someone practices it out of misguided insistence and inflicts pain on themselves, or undertakes it to ruin another person.",
+  "tatparyam": "వివేకం లేని మొండిపట్టుతో తమను తాము బాధపెట్టుకుంటూ చేసే తపస్సు తామసం. మరొకరిని నాశనం చేయాలనే ఉద్దేశంతో చేసే తపస్సు కూడా తామసమే అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The self-inflicted pain recalls the harsh practices of 17.5–6. Here Kṛṣṇa also names the deliberate aim of harming someone else."
+ },
+ {
+  "id": "bg17-20",
+  "num": 20,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దాతవ్యమితి యద్దానం దీయతేఽనుపకారిణే",
+    "iast": "dātavyamiti yaddānaṁ dīyate'nupakāriṇe",
+    "meaning": "A gift given as a duty to someone who gives nothing in return…"
+   },
+   {
+    "te": "దేశే కాలే చ పాత్రే చ తద్దానం సాత్త్వికం స్మృతమ్",
+    "iast": "deśe kāle ca pātre ca taddānaṁ sāttvikaṁ smṛtam",
+    "meaning": "…and given at the right place and time to a suitable recipient is called sāttvika."
+   }
+  ],
+  "words": [
+   {
+    "te": "దాతవ్యమ్",
+    "iast": "dātavyam",
+    "meaning": "ought to be given"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which"
+   },
+   {
+    "te": "దానమ్",
+    "iast": "dānam",
+    "meaning": "a gift"
+   },
+   {
+    "te": "దీయతే",
+    "iast": "dīyate",
+    "meaning": "is given"
+   },
+   {
+    "te": "అనుపకారిణే",
+    "iast": "anupakāriṇe",
+    "meaning": "to someone who gives nothing in return"
+   },
+   {
+    "te": "దేశే",
+    "iast": "deśe",
+    "meaning": "in a suitable place"
+   },
+   {
+    "te": "కాలే",
+    "iast": "kāle",
+    "meaning": "at a suitable time"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "పాత్రే",
+    "iast": "pātre",
+    "meaning": "to a suitable recipient"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "దానమ్",
+    "iast": "dānam",
+    "meaning": "gift; act of giving"
+   },
+   {
+    "te": "సాత్త్వికమ్",
+    "iast": "sāttvikam",
+    "meaning": "sāttvika; of the nature of sattva"
+   },
+   {
+    "te": "స్మృతమ్",
+    "iast": "smṛtam",
+    "meaning": "is regarded as"
+   }
+  ],
+  "summary": "Kṛṣṇa calls giving sāttvika when someone gives out of duty, at the right place and time, to a suitable recipient, without expecting anything in return.",
+  "tatparyam": "దానం చేయడం తన బాధ్యతగా భావించి, తిరిగి ఉపకారం చేయని అర్హుడికి తగిన చోట, తగిన సమయంలో ఇచ్చే దానం సాత్త్వికం.",
+  "note": "Pātra literally means a vessel and here refers to a suitable recipient. The related idea of a favor in return is named pratyupakāra in 17.21."
+ },
+ {
+  "id": "bg17-21",
+  "num": 21,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యత్తు ప్రత్యుపకారార్థం ఫలముద్దిశ్య వా పునః",
+    "iast": "yattu pratyupakārārthaṁ phalamuddiśya vā punaḥ",
+    "meaning": "But when the aim is a favor in return or some other reward…"
+   },
+   {
+    "te": "దీయతే చ పరిక్లిష్టం తద్దానం రాజసం స్మృతమ్",
+    "iast": "dīyate ca parikliṣṭaṁ taddānaṁ rājasaṁ smṛtam",
+    "meaning": "…and the gift is given grudgingly, it is regarded as rājasa."
+   }
+  ],
+  "words": [
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "that which"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but"
+   },
+   {
+    "te": "ప్రత్యుపకార అర్థమ్",
+    "iast": "pratyupakāra-artham",
+    "meaning": "for a favor in return"
+   },
+   {
+    "te": "ఫలమ్",
+    "iast": "phalam",
+    "meaning": "a reward; outcome"
+   },
+   {
+    "te": "ఉద్దిశ్య",
+    "iast": "uddiśya",
+    "meaning": "with a view to; aiming at"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "alternatively; again"
+   },
+   {
+    "te": "దీయతే",
+    "iast": "dīyate",
+    "meaning": "is given"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and; also"
+   },
+   {
+    "te": "పరిక్లిష్టమ్",
+    "iast": "parikliṣṭam",
+    "meaning": "with distress; grudgingly"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "దానమ్",
+    "iast": "dānam",
+    "meaning": "gift; act of giving"
+   },
+   {
+    "te": "రాజసమ్",
+    "iast": "rājasam",
+    "meaning": "rājasa; of the nature of rajas"
+   },
+   {
+    "te": "స్మృతమ్",
+    "iast": "smṛtam",
+    "meaning": "is regarded as"
+   }
+  ],
+  "summary": "Kṛṣṇa calls a gift rājasa when it is given grudgingly for the sake of a favor in return or some other reward. This follows his account of giving out of duty in 17.20.",
+  "tatparyam": "తిరిగి ఏదైనా ఉపకారం పొందాలనే ఉద్దేశంతో గానీ, ఏదైనా ఫలాన్ని ఆశించి గానీ ఇచ్చే దానం రాజసం. మనసు ఒప్పక అయిష్టంగా ఇచ్చే దానం కూడా రాజసమే.",
+  "note": "Śaṅkara understands parikliṣṭam as giving accompanied by distress or reluctance. Rāmānuja takes it to describe a gift of unsuitable things."
+ },
+ {
+  "id": "bg17-22",
+  "num": 22,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అదేశకాలే యద్దానమపాత్రేభ్యశ్చ దీయతే",
+    "iast": "adeśakāle yaddānamapātrebhyaśca dīyate",
+    "meaning": "A gift given at the wrong place and time, and to unsuitable recipients…"
+   },
+   {
+    "te": "అసత్కృతమవజ్ఞాతం తత్తామసముదాహృతమ్",
+    "iast": "asatkṛtamavajñātaṁ tattāmasamudāhṛtam",
+    "meaning": "…without respect and with contempt, is called tāmasa."
+   }
+  ],
+  "words": [
+   {
+    "te": "అదేశ కాలే",
+    "iast": "adeśa-kāle",
+    "meaning": "at an unsuitable place and time"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which"
+   },
+   {
+    "te": "దానమ్",
+    "iast": "dānam",
+    "meaning": "gift; act of giving"
+   },
+   {
+    "te": "అపాత్రేభ్యః",
+    "iast": "apātrebhyaḥ",
+    "meaning": "to unsuitable recipients"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "దీయతే",
+    "iast": "dīyate",
+    "meaning": "is given"
+   },
+   {
+    "te": "అసత్ కృతమ్",
+    "iast": "asat-kṛtam",
+    "meaning": "without showing respect"
+   },
+   {
+    "te": "అవజ్ఞాతమ్",
+    "iast": "avajñātam",
+    "meaning": "with contempt"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "తామసమ్",
+    "iast": "tāmasam",
+    "meaning": "tāmasa; of the nature of tamas"
+   },
+   {
+    "te": "ఉదాహృతమ్",
+    "iast": "udāhṛtam",
+    "meaning": "is called; is described as"
+   }
+  ],
+  "summary": "Kṛṣṇa calls giving tāmasa when it takes place at an unsuitable time or place or is directed to an unsuitable recipient. Giving with disrespect or contempt also falls into this category.",
+  "tatparyam": "తగని చోట, తగని సమయంలో, దానం అందుకోవడానికి అర్హత లేనివారికి గౌరవం చూపకుండా, చిన్నచూపుతో ఇచ్చే దానం తామసం.",
+  "note": "Verse 17.20 uses the same three criteria of place, time, and recipient. Asatkṛtam and avajñātam specify the way the giver treats the recipient."
+ },
+ {
+  "id": "bg17-23",
+  "num": 23,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఓం తత్సదితి నిర్దేశో బ్రహ్మణస్త్రివిధః స్మృతః",
+    "iast": "oṁ tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ",
+    "meaning": "“Oṁ tat sat” is recognized as the threefold designation of brahman."
+   },
+   {
+    "te": "బ్రాహ్మణాస్తేన వేదాశ్చ యజ్ఞాశ్చ విహితాః పురా",
+    "iast": "brāhmaṇāstena vedāśca yajñāśca vihitāḥ purā",
+    "meaning": "By it, the Brahmins, the Vedas, and sacrifices were ordained long ago."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఓమ్",
+    "iast": "om",
+    "meaning": "the sacred syllable oṁ"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "సత్",
+    "iast": "sat",
+    "meaning": "being; the good"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "నిర్దేశః",
+    "iast": "nirdeśaḥ",
+    "meaning": "designation; name"
+   },
+   {
+    "te": "బ్రహ్మణః",
+    "iast": "brahmaṇaḥ",
+    "meaning": "of brahman"
+   },
+   {
+    "te": "త్రి విధః",
+    "iast": "tri-vidhaḥ",
+    "meaning": "of three kinds"
+   },
+   {
+    "te": "స్మృతః",
+    "iast": "smṛtaḥ",
+    "meaning": "is known; is recognized"
+   },
+   {
+    "te": "బ్రాహ్మణాః",
+    "iast": "brāhmaṇāḥ",
+    "meaning": "Brahmins"
+   },
+   {
+    "te": "తేన",
+    "iast": "tena",
+    "meaning": "by that designation"
+   },
+   {
+    "te": "వేదాః",
+    "iast": "vedāḥ",
+    "meaning": "the Vedas"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "యజ్ఞాః",
+    "iast": "yajñāḥ",
+    "meaning": "sacrifices"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "విహితాః",
+    "iast": "vihitāḥ",
+    "meaning": "ordained; instituted"
+   },
+   {
+    "te": "పురా",
+    "iast": "purā",
+    "meaning": "long ago; of old"
+   }
+  ],
+  "summary": "Kṛṣṇa introduces “oṁ tat sat” as a threefold designation of brahman. He connects it with the ancient institution of Brahmins, the Vedas, and sacrifices before explaining each word’s use.",
+  "tatparyam": "బ్రహ్మాన్ని “ఓంకారం”, “తత్”, “సత్” అనే మూడు పేర్లతో సూచిస్తారు. పూర్వం ఆ పేర్లతో బ్రాహ్మణులు, వేదాలు, యజ్ఞాలు ఏర్పాటయ్యాయి.",
+  "note": "Śaṅkara reads the three words as names of brahman. Rāmānuja takes brahman here to mean the Veda and explains how the three words are connected with Vedic practice."
+ },
+ {
+  "id": "bg17-24",
+  "num": 24,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తస్మాదోమిత్యుదాహృత్య యజ్ఞదానతపఃక్రియాః",
+    "iast": "tasmādomityudāhṛtya yajñadānatapaḥkriyāḥ",
+    "meaning": "Therefore, with “oṁ” spoken first, acts of sacrifice, giving, and austerity…"
+   },
+   {
+    "te": "ప్రవర్తంతే విధానోక్తాః సతతం బ్రహ్మవాదినామ్",
+    "iast": "pravartante vidhānoktāḥ satataṁ brahmavādinām",
+    "meaning": "…laid down in the rules are always begun by those who expound the Veda."
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore; for that reason"
+   },
+   {
+    "te": "ఓమ్",
+    "iast": "om",
+    "meaning": "the sacred syllable oṁ"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "ఉదాహృత్య",
+    "iast": "udāhṛtya",
+    "meaning": "having uttered"
+   },
+   {
+    "te": "యజ్ఞ దాన తపః క్రియాః",
+    "iast": "yajña-dāna-tapaḥ-kriyāḥ",
+    "meaning": "acts of sacrifice, giving, and austerity"
+   },
+   {
+    "te": "ప్రవర్తంతే",
+    "iast": "pravartante",
+    "meaning": "begin; are set in motion"
+   },
+   {
+    "te": "విధాన ఉక్తాః",
+    "iast": "vidhāna-uktāḥ",
+    "meaning": "laid down by the rules"
+   },
+   {
+    "te": "సతతమ్",
+    "iast": "satatam",
+    "meaning": "always"
+   },
+   {
+    "te": "బ్రహ్మ వాదినామ్",
+    "iast": "brahma-vādinām",
+    "meaning": "of those who expound the Veda"
+   }
+  ],
+  "summary": "Kṛṣṇa explains the first word of “oṁ tat sat.” Those who expound the Veda pronounce “oṁ” before beginning the prescribed acts of sacrifice, giving, and austerity.",
+  "tatparyam": "అందుకే బ్రహ్మం గురించి చెప్పేవారు నియమాల ప్రకారం చేసే యజ్ఞాన్నీ, దానాన్నీ, తపస్సునూ ప్రతిసారీ ఓంకారం పలికి మొదలుపెడతారు.",
+  "note": "In 8.13, oṁ is uttered while remembering Kṛṣṇa. In 9.17, Kṛṣṇa identifies himself with oṁ."
+ },
+ {
+  "id": "bg17-25",
+  "num": 25,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తదిత్యనభిసంధాయ ఫలం యజ్ఞతపఃక్రియాః",
+    "iast": "tadityanabhisandhāya phalaṁ yajñatapaḥkriyāḥ",
+    "meaning": "With the word “tat” and without aiming at a reward, acts of sacrifice and austerity…"
+   },
+   {
+    "te": "దానక్రియాశ్చ వివిధాః క్రియంతే మోక్షకాంక్షిభిః",
+    "iast": "dānakriyāśca vividhāḥ kriyante mokṣakāṅkṣibhiḥ",
+    "meaning": "…and various acts of giving are carried out by those who seek liberation."
+   }
+  ],
+  "words": [
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "అనభిసంధాయ",
+    "iast": "anabhisandhāya",
+    "meaning": "without aiming at"
+   },
+   {
+    "te": "ఫలమ్",
+    "iast": "phalam",
+    "meaning": "the result; reward"
+   },
+   {
+    "te": "యజ్ఞ తపః క్రియాః",
+    "iast": "yajña-tapaḥ-kriyāḥ",
+    "meaning": "acts of sacrifice and austerity"
+   },
+   {
+    "te": "దాన క్రియాః",
+    "iast": "dāna-kriyāḥ",
+    "meaning": "acts of giving"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "వివిధాః",
+    "iast": "vividhāḥ",
+    "meaning": "of various kinds"
+   },
+   {
+    "te": "క్రియంతే",
+    "iast": "kriyante",
+    "meaning": "are carried out"
+   },
+   {
+    "te": "మోక్ష కాంక్షిభిః",
+    "iast": "mokṣa-kāṅkṣibhiḥ",
+    "meaning": "by those who seek liberation"
+   }
+  ],
+  "summary": "Kṛṣṇa explains the use of “tat.” People seeking liberation say it as they carry out sacrifices, austerities, and various acts of giving without aiming at a reward for those acts.",
+  "tatparyam": "మోక్షాన్ని కోరేవారు “తత్” అని పలికి యజ్ఞాలు చేస్తారు, తపస్సు చేస్తారు, రకరకాల దానాలు ఇస్తారు. ఆ కర్మలకు ప్రతిఫలం రావాలని వారు ఆశించరు.",
+  "note": "Tat ordinarily means “that.” The instruction to act without aiming at the reward echoes the descriptions of sāttvika sacrifice and austerity in 17.11 and 17.17."
+ },
+ {
+  "id": "bg17-26",
+  "num": 26,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సద్భావే సాధుభావే చ సదిత్యేతత్ప్రయుజ్యతే",
+    "iast": "sadbhāve sādhubhāve ca sadityetatprayujyate",
+    "meaning": "The word “sat” is used for what exists and for what is good."
+   },
+   {
+    "te": "ప్రశస్తే కర్మణి తథా సచ్ఛబ్దః పార్థ యుజ్యతే",
+    "iast": "praśaste karmaṇi tathā sacchabdaḥ pārtha yujyate",
+    "meaning": "It is also applied to a commendable act, O Pārtha (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "సత్ భావే",
+    "iast": "sat-bhāve",
+    "meaning": "in the sense of existence"
+   },
+   {
+    "te": "సాధు భావే",
+    "iast": "sādhu-bhāve",
+    "meaning": "in the sense of goodness"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సత్",
+    "iast": "sat",
+    "meaning": "“sat”; what exists or is good"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this word"
+   },
+   {
+    "te": "ప్రయుజ్యతే",
+    "iast": "prayujyate",
+    "meaning": "is used"
+   },
+   {
+    "te": "ప్రశస్తే",
+    "iast": "praśaste",
+    "meaning": "commendable; worthy of approval"
+   },
+   {
+    "te": "కర్మణి",
+    "iast": "karmaṇi",
+    "meaning": "in an act"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise"
+   },
+   {
+    "te": "సత్ శబ్దః",
+    "iast": "sat-śabdaḥ",
+    "meaning": "the word “sat”"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "యుజ్యతే",
+    "iast": "yujyate",
+    "meaning": "is applied"
+   }
+  ],
+  "summary": "Kṛṣṇa explains the uses of “sat,” the last word in the formula. It can point to existence or goodness, and it can also describe an action that deserves approval.",
+  "tatparyam": "అర్జునా, ఏదైనా ఉందని చెప్పడానికీ, అది మంచిదని చెప్పడానికీ “సత్” అనే మాట వాడతారు. మెచ్చుకోదగిన పనిని కూడా “సత్” అంటారు.",
+  "note": "Sat comes from the verb as, “to be.” The forms sad in sadbhāve and sac in sacchabdaḥ show how its final sound changes before different consonants in recitation."
+ },
+ {
+  "id": "bg17-27",
+  "num": 27,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యజ్ఞే తపసి దానే చ స్థితిః సదితి చోచ్యతే",
+    "iast": "yajñe tapasi dāne ca sthitiḥ saditi cocyate",
+    "meaning": "Steadfastness in sacrifice, austerity, and giving is also called “sat.”"
+   },
+   {
+    "te": "కర్మ చైవ తదర్థీయం సదిత్యేవాభిధీయతే",
+    "iast": "karma caiva tadarthīyaṁ sadityevābhidhīyate",
+    "meaning": "Acts done in support of these practices are likewise called “sat.”"
+   }
+  ],
+  "words": [
+   {
+    "te": "యజ్ఞే",
+    "iast": "yajñe",
+    "meaning": "in sacrifice"
+   },
+   {
+    "te": "తపసి",
+    "iast": "tapasi",
+    "meaning": "in austerity"
+   },
+   {
+    "te": "దానే",
+    "iast": "dāne",
+    "meaning": "in giving"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "స్థితిః",
+    "iast": "sthitiḥ",
+    "meaning": "steadfastness; constancy"
+   },
+   {
+    "te": "సత్",
+    "iast": "sat",
+    "meaning": "“sat”; good or worthy"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "also"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   },
+   {
+    "te": "కర్మ",
+    "iast": "karma",
+    "meaning": "an act; work"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; also"
+   },
+   {
+    "te": "తత్ అర్థీయమ్",
+    "iast": "tat-arthīyam",
+    "meaning": "done for that purpose"
+   },
+   {
+    "te": "సత్",
+    "iast": "sat",
+    "meaning": "“sat”; good or worthy"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; just so"
+   },
+   {
+    "te": "అభిధీయతే",
+    "iast": "abhidhīyate",
+    "meaning": "is called; is designated"
+   }
+  ],
+  "summary": "Kṛṣṇa applies “sat” to steadiness in the three practices discussed throughout the chapter. The term extends to the work done to support those practices.",
+  "tatparyam": "యజ్ఞం, తపస్సు, దానం చేయడంలో నిలకడగా ఉండడాన్ని కూడా “సత్” అంటారు. ఆ పనులకు తోడ్పడే కర్మను కూడా “సత్” అంటారని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Śaṅkara takes tadarthīyam either as work supporting the three practices or as work done for the Lord. Rāmānuja reads it as Vedic acts for people of the first three varṇas."
+ },
+ {
+  "id": "bg17-28",
+  "num": 28,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అశ్రద్ధయా హుతం దత్తం తపస్తప్తం కృతం చ యత్",
+    "iast": "aśraddhayā hutaṁ dattaṁ tapastaptaṁ kṛtaṁ ca yat",
+    "meaning": "Whatever is offered, given, undertaken as austerity, or otherwise done without faith…"
+   },
+   {
+    "te": "అసదిత్యుచ్యతే పార్థ న చ తత్ప్రేత్య నో ఇహ",
+    "iast": "asadityucyate pārtha na ca tatpretya no iha",
+    "meaning": "…is called “asat,” O Pārtha (Arjuna). It bears no fruit after death or in this life."
+   }
+  ],
+  "words": [
+   {
+    "te": "అశ్రద్ధయా",
+    "iast": "aśraddhayā",
+    "meaning": "without faith"
+   },
+   {
+    "te": "హుతమ్",
+    "iast": "hutam",
+    "meaning": "offered into the sacrificial fire"
+   },
+   {
+    "te": "దత్తమ్",
+    "iast": "dattam",
+    "meaning": "given"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity"
+   },
+   {
+    "te": "తప్తమ్",
+    "iast": "taptam",
+    "meaning": "practiced; undertaken"
+   },
+   {
+    "te": "కృతమ్",
+    "iast": "kṛtam",
+    "meaning": "done; performed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "అసత్",
+    "iast": "asat",
+    "meaning": "“asat”; without worth"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "ఉచ్యతే",
+    "iast": "ucyate",
+    "meaning": "is called"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that act"
+   },
+   {
+    "te": "ప్రేత్య",
+    "iast": "pretya",
+    "meaning": "after death"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; nor"
+   },
+   {
+    "te": "ఉ",
+    "iast": "u",
+    "meaning": "indeed; also"
+   },
+   {
+    "te": "ఇహ",
+    "iast": "iha",
+    "meaning": "here; in this life"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the chapter by returning to faith. An offering, gift, austerity, or other act done without faith is called “asat” and bears no fruit either here or after death.",
+  "tatparyam": "అర్జునా, శ్రద్ధ లేకుండా చేసే హోమం, దానం, తపస్సు లేదా మరే పని అయినా “అసత్” అంటారు. దానివల్ల ఈ జీవితంలోగానీ, మరణించిన తర్వాతగానీ ఏ ఫలమూ ఉండదు.",
+  "note": "Hutam refers to an offering made into the sacrificial fire. The closing kṛtam ca yat extends the statement to whatever else is done without faith."
+ }
+]

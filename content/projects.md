@@ -63,7 +63,7 @@ A page for learning the Sri Venkateswara Suprabhatam verse by verse. It shows th
 
 ## Bhagavad Gita
 
-Pages for learning the Bhagavad Gita chapter by chapter, to chant and understand it. Each has Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice. Chapters 1 to 9 are up so far.
+Pages for learning all 18 chapters of the Bhagavad Gita, to chant and understand them. Each has Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.
 
 [Open the Bhagavad Gita](/bhagavad-gita/)
 

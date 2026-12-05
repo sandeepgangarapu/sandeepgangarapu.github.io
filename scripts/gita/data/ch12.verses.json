@@ -1,0 +1,1669 @@
+[
+ {
+  "id": "bg12-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "ఏవం సతతయుక్తా యే భక్తాస్త్వాం పర్యుపాసతే",
+    "iast": "evaṁ satatayuktā ye bhaktāstvāṁ paryupāsate",
+    "meaning": "Some devotees worship you in this way with steady dedication…"
+   },
+   {
+    "te": "యేచాప్యక్షరమవ్యక్తం తేషాం కే యోగవిత్తమాః",
+    "iast": "yecāpyakṣaramavyaktaṁ teṣāṁ ke yogavittamāḥ",
+    "meaning": "…and others worship the imperishable, the unmanifest. Which of them know yoga best?"
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "సతత యుక్తాః",
+    "iast": "satata-yuktāḥ",
+    "meaning": "steadily devoted"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "భక్తాః",
+    "iast": "bhaktāḥ",
+    "meaning": "devotees"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "పర్యుపాసతే",
+    "iast": "paryupāsate",
+    "meaning": "worship devotedly"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also"
+   },
+   {
+    "te": "అక్షరమ్",
+    "iast": "akṣaram",
+    "meaning": "the imperishable"
+   },
+   {
+    "te": "అవ్యక్తమ్",
+    "iast": "avyaktam",
+    "meaning": "the unmanifest"
+   },
+   {
+    "te": "తేషామ్",
+    "iast": "teṣām",
+    "meaning": "among them"
+   },
+   {
+    "te": "కే",
+    "iast": "ke",
+    "meaning": "which ones"
+   },
+   {
+    "te": "యోగ విత్తమాః",
+    "iast": "yoga-vittamāḥ",
+    "meaning": "those who know yoga best"
+   }
+  ],
+  "summary": "Arjuna opens the chapter by asking who knows yoga best: devotees who steadily worship Kṛṣṇa in his manifest form, or those who worship the imperishable, unmanifest reality.",
+  "tatparyam": "“కృష్ణా, కొందరు నిన్ను ఇలా ఎప్పుడూ భక్తితో ఆరాధిస్తారు, మరికొందరు ఎన్నటికీ నశించని అవ్యక్తాన్ని ఆరాధిస్తారు. ఈ రెండు వర్గాల్లో ఎవరికి యోగం బాగా తెలుసు?” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "The words “in this way” pick up 11.55, where Kṛṣṇa describes a devotee who works for him, takes him as the highest goal, and has no enmity toward any being."
+ },
+ {
+  "id": "bg12-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "మయ్యావేశ్య మనో యే మాం నిత్యయుక్తా ఉపాసతే",
+    "iast": "mayyāveśya mano ye māṁ nityayuktā upāsate",
+    "meaning": "Those who set their minds on me and worship me with steady dedication…"
+   },
+   {
+    "te": "శ్రద్ధయా పరయోపేతాస్తే మే యుక్తతమా మతాః",
+    "iast": "śraddhayā parayopetāste me yuktatamā matāḥ",
+    "meaning": "…endowed with the highest faith, are in my view the most firmly grounded in yoga."
+   }
+  ],
+  "words": [
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "on me; in me"
+   },
+   {
+    "te": "ఆవేశ్య",
+    "iast": "āveśya",
+    "meaning": "having fixed; having placed"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "the mind"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "నిత్య యుక్తాః",
+    "iast": "nitya-yuktāḥ",
+    "meaning": "steadily devoted"
+   },
+   {
+    "te": "ఉపాసతే",
+    "iast": "upāsate",
+    "meaning": "worship"
+   },
+   {
+    "te": "శ్రద్ధయా",
+    "iast": "śraddhayā",
+    "meaning": "with faith"
+   },
+   {
+    "te": "పరయా",
+    "iast": "parayā",
+    "meaning": "highest; deepest"
+   },
+   {
+    "te": "ఉపేతాః",
+    "iast": "upetāḥ",
+    "meaning": "endowed with"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "by me; in my view"
+   },
+   {
+    "te": "యుక్తతమాః",
+    "iast": "yuktatamāḥ",
+    "meaning": "most firmly grounded in yoga"
+   },
+   {
+    "te": "మతాః",
+    "iast": "matāḥ",
+    "meaning": "considered; regarded"
+   }
+  ],
+  "summary": "Kṛṣṇa begins with the devotees who keep their minds on him and worship him steadily with the deepest faith. In his view, they are the most firmly grounded in yoga.",
+  "tatparyam": "“మనస్సును నా మీద నిలిపి, ఎప్పుడూ నన్నే అత్యంత శ్రద్ధతో ఆరాధించే భక్తులే యోగంలో అందరికంటే స్థిరంగా ఉన్నారని నా అభిప్రాయం” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Yuktatamāḥ echoes the superlative in Arjuna’s question. Arjuna asks who knows yoga best, and Kṛṣṇa describes those whose practice is most firmly established."
+ },
+ {
+  "id": "bg12-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యే త్వక్షరమనిర్దేశ్యమవ్యక్తం పర్యుపాసతే",
+    "iast": "ye tvakṣaramanirdeśyamavyaktaṁ paryupāsate",
+    "meaning": "But those who worship the imperishable, indefinable, unmanifest reality…"
+   },
+   {
+    "te": "సర్వత్రగమచింత్యం చ కూటస్థమచలం ధ్రువమ్",
+    "iast": "sarvatragamacintyaṁ ca kūṭasthamacalaṁ dhruvam",
+    "meaning": "…which is all-pervading, beyond thought, changeless, unmoving, and everlasting…"
+   }
+  ],
+  "words": [
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; as for"
+   },
+   {
+    "te": "అక్షరమ్",
+    "iast": "akṣaram",
+    "meaning": "the imperishable"
+   },
+   {
+    "te": "అనిర్దేశ్యమ్",
+    "iast": "anirdeśyam",
+    "meaning": "indefinable"
+   },
+   {
+    "te": "అవ్యక్తమ్",
+    "iast": "avyaktam",
+    "meaning": "unmanifest"
+   },
+   {
+    "te": "పర్యుపాసతే",
+    "iast": "paryupāsate",
+    "meaning": "worship devotedly"
+   },
+   {
+    "te": "సర్వత్ర గమ్",
+    "iast": "sarvatra-gam",
+    "meaning": "present everywhere; all-pervading"
+   },
+   {
+    "te": "అచింత్యమ్",
+    "iast": "acintyam",
+    "meaning": "beyond thought"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "కూట స్థమ్",
+    "iast": "kūṭa-stham",
+    "meaning": "changeless"
+   },
+   {
+    "te": "అచలమ్",
+    "iast": "acalam",
+    "meaning": "unmoving"
+   },
+   {
+    "te": "ధ్రువమ్",
+    "iast": "dhruvam",
+    "meaning": "constant; everlasting"
+   }
+  ],
+  "summary": "Kṛṣṇa turns to the other group in Arjuna’s question. He describes what they worship as imperishable and unmanifest, present everywhere, beyond thought, and always the same.",
+  "tatparyam": "కొందరు ఎన్నటికీ నశించని అవ్యక్తాన్ని ఆరాధిస్తారని శ్రీకృష్ణుడు చెబుతున్నాడు. దాన్ని మాటల్లో చెప్పలేం, ఆలోచనతోనూ గ్రహించలేం. అది అంతటా వ్యాపించి, మారకుండా, కదలకుండా ఎప్పటికీ ఉంటుంది.",
+  "note": "Śaṅkara identifies the unmanifest imperishable with brahman, Rāmānuja with the inner Self distinct from the body, and Madhva with conscious prakṛti, identified with Śrī."
+ },
+ {
+  "id": "bg12-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సన్నియమ్యేంద్రియగ్రామం సర్వత్ర సమబుద్ధయః",
+    "iast": "sanniyamyendriyagrāmaṁ sarvatra samabuddhayaḥ",
+    "meaning": "…holding all their senses in check and remaining even-minded in every situation…"
+   },
+   {
+    "te": "తే ప్రాప్నువంతి మామేవ సర్వభూతహితే రతాః",
+    "iast": "te prāpnuvanti māmeva sarvabhūtahite ratāḥ",
+    "meaning": "…they too reach me, devoted to the welfare of all beings."
+   }
+  ],
+  "words": [
+   {
+    "te": "సన్నియమ్య",
+    "iast": "sanniyamya",
+    "meaning": "having held in check"
+   },
+   {
+    "te": "ఇంద్రియ గ్రామమ్",
+    "iast": "indriya-grāmam",
+    "meaning": "the whole set of senses"
+   },
+   {
+    "te": "సర్వత్ర",
+    "iast": "sarvatra",
+    "meaning": "everywhere; in every situation"
+   },
+   {
+    "te": "సమ బుద్ధయః",
+    "iast": "sama-buddhayaḥ",
+    "meaning": "even-minded"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "ప్రాప్నువంతి",
+    "iast": "prāpnuvanti",
+    "meaning": "reach; attain"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed; the very one"
+   },
+   {
+    "te": "సర్వ భూత హితే",
+    "iast": "sarva-bhūta-hite",
+    "meaning": "in the welfare of all beings"
+   },
+   {
+    "te": "రతాః",
+    "iast": "ratāḥ",
+    "meaning": "devoted; actively engaged"
+   }
+  ],
+  "summary": "Kṛṣṇa says that those who worship the unmanifest reach him too. They restrain their senses, remain even-minded, and devote themselves to the welfare of all beings.",
+  "tatparyam": "“అవ్యక్తాన్ని ఆరాధిస్తూ తమ ఇంద్రియాలన్నిటినీ అదుపులో ఉంచుకుని, అన్నిటిపట్లా సమభావంతో ఉంటూ, అన్ని జీవుల మేలు కోసం పాటుపడేవారు కూడా నన్నే చేరుకుంటారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The phrase sarva-bhūta-hite ratāḥ also appears in 5.25. There it is part of the description of sages who attain liberation in brahman."
+ },
+ {
+  "id": "bg12-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "క్లేశోఽధికతరస్తేషామవ్యక్తాసక్తచేతసామ్",
+    "iast": "kleśo'dhikatarasteṣāmavyaktāsaktacetasām",
+    "meaning": "The difficulty is greater for those whose minds are attached to the unmanifest."
+   },
+   {
+    "te": "అవ్యక్తా హి గతిర్దుఃఖం దేహవద్భిరవాప్యతే",
+    "iast": "avyaktā hi gatirduḥkhaṁ dehavadbhiravāpyate",
+    "meaning": "For embodied beings reach the unmanifest goal only with difficulty."
+   }
+  ],
+  "words": [
+   {
+    "te": "క్లేశః",
+    "iast": "kleśaḥ",
+    "meaning": "difficulty; hardship"
+   },
+   {
+    "te": "అధికతరః",
+    "iast": "adhikataraḥ",
+    "meaning": "greater"
+   },
+   {
+    "te": "తేషామ్",
+    "iast": "teṣām",
+    "meaning": "for those"
+   },
+   {
+    "te": "అవ్యక్త ఆసక్త చేతసామ్",
+    "iast": "avyakta-āsakta-cetasām",
+    "meaning": "whose minds are attached to the unmanifest"
+   },
+   {
+    "te": "అవ్యక్తా",
+    "iast": "avyaktā",
+    "meaning": "unmanifest"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "గతిః",
+    "iast": "gatiḥ",
+    "meaning": "goal; destination"
+   },
+   {
+    "te": "దుఃఖమ్",
+    "iast": "duḥkham",
+    "meaning": "with difficulty"
+   },
+   {
+    "te": "దేహవద్భిః",
+    "iast": "dehavadbhiḥ",
+    "meaning": "by embodied beings"
+   },
+   {
+    "te": "అవాప్యతే",
+    "iast": "avāpyate",
+    "meaning": "is attained"
+   }
+  ],
+  "summary": "Kṛṣṇa explains why the second way of worship is harder. Those whose minds are set on the unmanifest face greater hardship because the unmanifest goal is difficult for embodied beings to reach.",
+  "tatparyam": "శరీరం ఉన్నవారికి అవ్యక్తాన్ని చేరుకోవడం కష్టం. అందుకే దానిపై మనస్సు నిలిపేవారికి శ్రమ ఎక్కువని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Gatiḥ can mean a way or a destination. Here it names what is reached, and duḥkham describes the difficulty of reaching it."
+ },
+ {
+  "id": "bg12-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యే తు సర్వాణి కర్మాణి మయి సన్న్యస్య మత్పరాః",
+    "iast": "ye tu sarvāṇi karmāṇi mayi sannyasya matparāḥ",
+    "meaning": "But those who offer all their actions to me and take me as their highest goal…"
+   },
+   {
+    "te": "అనన్యేనైవ యోగేన మాం ధ్యాయంత ఉపాసతే",
+    "iast": "ananyenaiva yogena māṁ dhyāyanta upāsate",
+    "meaning": "…and who meditate on me and worship me through yoga directed to me alone…"
+   }
+  ],
+  "words": [
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; as for"
+   },
+   {
+    "te": "సర్వాణి",
+    "iast": "sarvāṇi",
+    "meaning": "all"
+   },
+   {
+    "te": "కర్మాణి",
+    "iast": "karmāṇi",
+    "meaning": "actions; deeds"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "in me; to me"
+   },
+   {
+    "te": "సన్న్యస్య",
+    "iast": "sannyasya",
+    "meaning": "having entrusted; having offered"
+   },
+   {
+    "te": "మత్ పరాః",
+    "iast": "mat-parāḥ",
+    "meaning": "taking me as their highest goal"
+   },
+   {
+    "te": "అనన్యేన",
+    "iast": "ananyena",
+    "meaning": "undivided; directed to no other"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; only"
+   },
+   {
+    "te": "యోగేన",
+    "iast": "yogena",
+    "meaning": "through yoga"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ధ్యాయంతః",
+    "iast": "dhyāyantaḥ",
+    "meaning": "meditating on"
+   },
+   {
+    "te": "ఉపాసతే",
+    "iast": "upāsate",
+    "meaning": "worship"
+   }
+  ],
+  "summary": "Kṛṣṇa returns to the practice of those who worship him directly. They offer every action to him, make him their highest goal, and keep their meditation and worship focused on him.",
+  "tatparyam": "“కొందరు తాము చేసే పనులన్నీ నాకు అర్పిస్తారు. నన్నే పరమ లక్ష్యంగా పెట్టుకుని, మనస్సు మరెక్కడికీ పోకుండా నన్ను ధ్యానిస్తూ ఆరాధిస్తారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Ananya means “directed to no other” in this context and also describes devotion in 11.54. The offering of everyday actions recalls 9.27."
+ },
+ {
+  "id": "bg12-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తేషామహం సముద్ధర్తా మృత్యుసంసారసాగరాత్",
+    "iast": "teṣāmahaṁ samuddhartā mṛtyusaṁsārasāgarāt",
+    "meaning": "…I am the one who lifts them out of the ocean of death and rebirth…"
+   },
+   {
+    "te": "భవామి నచిరాత్పార్థ మయ్యావేశితచేతసామ్",
+    "iast": "bhavāmi nacirātpārtha mayyāveśitacetasām",
+    "meaning": "…and I do so without delay, O Pārtha (Arjuna), for those whose minds are set on me."
+   }
+  ],
+  "words": [
+   {
+    "te": "తేషామ్",
+    "iast": "teṣām",
+    "meaning": "for them"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I myself"
+   },
+   {
+    "te": "సముద్ధర్తా",
+    "iast": "samuddhartā",
+    "meaning": "one who lifts out; rescuer"
+   },
+   {
+    "te": "మృత్యు సంసార సాగరాత్",
+    "iast": "mṛtyu-saṁsāra-sāgarāt",
+    "meaning": "from the ocean of death and rebirth"
+   },
+   {
+    "te": "భవామి",
+    "iast": "bhavāmi",
+    "meaning": "I become"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "చిరాత్",
+    "iast": "cirāt",
+    "meaning": "after a long time"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā (Arjuna)"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "on me; in me"
+   },
+   {
+    "te": "ఆవేశిత చేతసామ్",
+    "iast": "āveśita-cetasām",
+    "meaning": "of those whose minds are set"
+   }
+  ],
+  "summary": "Kṛṣṇa completes his promise to the devotees described in 12.6. He says that he himself will soon lift those whose minds are set on him out of the cycle of death and rebirth.",
+  "tatparyam": "“అర్జునా, నా మీదే మనస్సు నిలిపిన ఆ భక్తులను చావూ పునర్జన్మా పదే పదే ఎదురయ్యే సంసారమనే సముద్రం నుంచి నేనే త్వరలో బయటకు తీస్తాను.”",
+  "note": "Saṁsāra means the recurring cycle of birth and death. The compound pictures it as an ocean, and samuddhartā names the one who lifts someone out of it."
+ },
+ {
+  "id": "bg12-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మయ్యేవ మన ఆధత్స్వ మయి బుద్ధిం నివేశయ",
+    "iast": "mayyeva mana ādhatsva mayi buddhiṁ niveśaya",
+    "meaning": "Set your mind on me alone and direct your understanding toward me."
+   },
+   {
+    "te": "నివసిష్యసి మయ్యేవ అత ఊర్ధ్వం న సంశయః",
+    "iast": "nivasiṣyasi mayyeva ata ūrdhvaṁ na saṁśayaḥ",
+    "meaning": "From then on you will dwell in me alone. There is no doubt of it."
+   }
+  ],
+  "words": [
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "on me; in me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; only"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "the mind"
+   },
+   {
+    "te": "ఆధత్స్వ",
+    "iast": "ādhatsva",
+    "meaning": "set; fix"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "on me; in me"
+   },
+   {
+    "te": "బుద్ధిమ్",
+    "iast": "buddhim",
+    "meaning": "understanding; discernment"
+   },
+   {
+    "te": "నివేశయ",
+    "iast": "niveśaya",
+    "meaning": "direct; place"
+   },
+   {
+    "te": "నివసిష్యసి",
+    "iast": "nivasiṣyasi",
+    "meaning": "you will dwell"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "in me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; only"
+   },
+   {
+    "te": "అతః",
+    "iast": "ataḥ",
+    "meaning": "from this; from here"
+   },
+   {
+    "te": "ఊర్ధ్వమ్",
+    "iast": "ūrdhvam",
+    "meaning": "onward; thereafter"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "no; not"
+   },
+   {
+    "te": "సంశయః",
+    "iast": "saṁśayaḥ",
+    "meaning": "doubt"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from describing his devotees to instructing Arjuna directly. He asks Arjuna to place both mind and understanding in him and says that Arjuna will then dwell in him.",
+  "tatparyam": "“నీ మనస్సును నా మీదే నిలుపు. నీ బుద్ధిని కూడా నా వైపే మళ్లించు. అలా చేస్తే ఇకపై నువ్వు నాలోనే ఉంటావు, అందులో సందేహం లేదు” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Manas here is the mind that attends and considers. Buddhi is the faculty that discerns and decides. Kṛṣṇa asks Arjuna to direct both toward him."
+ },
+ {
+  "id": "bg12-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అథ చిత్తం సమాధాతుం న శక్నోషి మయి స్థిరమ్",
+    "iast": "atha cittaṁ samādhātuṁ na śaknoṣi mayi sthiram",
+    "meaning": "If you cannot keep your mind steadily fixed on me…"
+   },
+   {
+    "te": "అభ్యాసయోగేన తతో మామిచ్ఛాప్తుం ధనంజయ",
+    "iast": "abhyāsayogena tato māmicchāptuṁ dhanañjaya",
+    "meaning": "…then seek to reach me through repeated practice, O Dhanañjaya (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "if now; then"
+   },
+   {
+    "te": "చిత్తమ్",
+    "iast": "cittam",
+    "meaning": "the mind; attention"
+   },
+   {
+    "te": "సమాధాతుమ్",
+    "iast": "samādhātum",
+    "meaning": "to fix; to settle"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "శక్నోషి",
+    "iast": "śaknoṣi",
+    "meaning": "you are able"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "on me; in me"
+   },
+   {
+    "te": "స్థిరమ్",
+    "iast": "sthiram",
+    "meaning": "steadily; firmly"
+   },
+   {
+    "te": "అభ్యాస యోగేన",
+    "iast": "abhyāsa-yogena",
+    "meaning": "through the discipline of repeated practice"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then; in that case"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "ఇచ్ఛ",
+    "iast": "iccha",
+    "meaning": "seek; aspire"
+   },
+   {
+    "te": "ఆప్తుమ్",
+    "iast": "āptum",
+    "meaning": "to reach"
+   },
+   {
+    "te": "ధనంజయ",
+    "iast": "dhanañjaya",
+    "meaning": "O winner of wealth (Arjuna)"
+   }
+  ],
+  "summary": "Kṛṣṇa offers a way forward if Arjuna cannot keep his mind steadily on him. Arjuna can seek the same goal by repeatedly bringing his attention back to Kṛṣṇa.",
+  "tatparyam": "“అర్జునా, నీ మనస్సును నా మీద స్థిరంగా నిలపలేకపోతే, దాన్ని పదే పదే నా వైపు మళ్లించే సాధన చేయి. ఆ సాధనతో నన్ను చేరుకోవడానికి ప్రయత్నించు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Abhyāsa means sustained repetition. In 6.26 Kṛṣṇa describes bringing the wandering mind back each time it strays, and in 6.35 he names practice as a way to steady it."
+ },
+ {
+  "id": "bg12-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అభ్యాసేఽప్యసమర్థోఽసి మత్కర్మపరమో భవ",
+    "iast": "abhyāse'pyasamartho'si matkarmaparamo bhava",
+    "meaning": "If you cannot manage even this practice, make work for me your priority."
+   },
+   {
+    "te": "మదర్థమపి కర్మాణి కుర్వన్ సిద్ధిమవాప్స్యసి",
+    "iast": "madarthamapi karmāṇi kurvan siddhimavāpsyasi",
+    "meaning": "Even by doing your actions for my sake, you will attain perfection."
+   }
+  ],
+  "words": [
+   {
+    "te": "అభ్యాసే",
+    "iast": "abhyāse",
+    "meaning": "in repeated practice"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అసమర్థః",
+    "iast": "asamarthaḥ",
+    "meaning": "unable"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "మత్ కర్మ పరమః",
+    "iast": "mat-karma-paramaḥ",
+    "meaning": "making work for me your priority"
+   },
+   {
+    "te": "భవ",
+    "iast": "bhava",
+    "meaning": "become; be"
+   },
+   {
+    "te": "మద్ అర్థమ్",
+    "iast": "mad-artham",
+    "meaning": "for my sake"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even; also"
+   },
+   {
+    "te": "కర్మాణి",
+    "iast": "karmāṇi",
+    "meaning": "actions; deeds"
+   },
+   {
+    "te": "కుర్వన్",
+    "iast": "kurvan",
+    "meaning": "doing; carrying out"
+   },
+   {
+    "te": "సిద్ధిమ్",
+    "iast": "siddhim",
+    "meaning": "perfection; fulfillment"
+   },
+   {
+    "te": "అవాప్స్యసి",
+    "iast": "avāpsyasi",
+    "meaning": "you will attain"
+   }
+  ],
+  "summary": "If repeated practice is also beyond Arjuna’s ability, Kṛṣṇa tells him to make action for Kṛṣṇa’s sake his priority. That too can bring him to fulfillment.",
+  "tatparyam": "“ఆ సాధన కూడా నీ వల్ల కాకపోతే, నా కోసం పని చేయడానికే ప్రాధాన్యం ఇవ్వు. నీ పనులు నా కోసం చేయడం వల్ల కూడా నువ్వు పరిపూర్ణతను పొందుతావు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Mat-karma means activity undertaken for Kṛṣṇa. The same phrase appears in 11.55 in mat-karma-kṛt, describing a person who does work for him."
+ },
+ {
+  "id": "bg12-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అథైతదప్యశక్తోఽసి కర్తుం మద్యోగమాశ్రితః",
+    "iast": "athaitadapyaśakto'si kartuṁ madyogamāśritaḥ",
+    "meaning": "If you cannot do even this, with my yoga as your refuge…"
+   },
+   {
+    "te": "సర్వకర్మఫలత్యాగం తతః కురు యతాత్మవాన్",
+    "iast": "sarvakarmaphalatyāgaṁ tataḥ kuru yatātmavān",
+    "meaning": "…then, with self-control, relinquish the fruits of all your actions."
+   }
+  ],
+  "words": [
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "if now; then"
+   },
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అశక్తః",
+    "iast": "aśaktaḥ",
+    "meaning": "unable"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "కర్తుమ్",
+    "iast": "kartum",
+    "meaning": "to do"
+   },
+   {
+    "te": "మద్ యోగమ్",
+    "iast": "mad-yogam",
+    "meaning": "my yoga; the yoga centered on me"
+   },
+   {
+    "te": "ఆశ్రితః",
+    "iast": "āśritaḥ",
+    "meaning": "having taken refuge in; relying on"
+   },
+   {
+    "te": "సర్వ కర్మ ఫల త్యాగమ్",
+    "iast": "sarva-karma-phala-tyāgam",
+    "meaning": "relinquishment of the fruits of all actions"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then; in that case"
+   },
+   {
+    "te": "కురు",
+    "iast": "kuru",
+    "meaning": "do; carry out"
+   },
+   {
+    "te": "యత ఆత్మవాన్",
+    "iast": "yata-ātmavān",
+    "meaning": "exercising self-control"
+   }
+  ],
+  "summary": "Kṛṣṇa offers another step if Arjuna cannot make work for him his priority. Relying on Kṛṣṇa’s yoga and exercising self-control, Arjuna can let go of the fruits of all his actions.",
+  "tatparyam": "“అది కూడా నీ వల్ల కాకపోతే, నా యోగాన్ని ఆశ్రయించి, నిన్ను నువ్వు అదుపులో ఉంచుకుని, నీ కర్మలన్నిటి ఫలాలనూ వదులుకో” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Karma-phala means the result or reward of an action. Compare 2.47, where Kṛṣṇa tells Arjuna to act without making the fruits of action his motive."
+ },
+ {
+  "id": "bg12-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "శ్రేయో హి జ్ఞానమభ్యాసాజ్జ్ఞానాద్ధ్యానం విశిష్యతే",
+    "iast": "śreyo hi jñānamabhyāsājjñānāddhyānaṁ viśiṣyate",
+    "meaning": "Knowledge is indeed better than practice, and meditation surpasses knowledge."
+   },
+   {
+    "te": "ధ్యానాత్కర్మఫలత్యాగస్త్యాగాచ్ఛాంతిరనంతరమ్",
+    "iast": "dhyānātkarmaphalatyāgastyāgācchāntiranantaram",
+    "meaning": "Giving up the fruits of action is better than meditation. Peace follows relinquishment at once."
+   }
+  ],
+  "words": [
+   {
+    "te": "శ్రేయః",
+    "iast": "śreyaḥ",
+    "meaning": "better; more beneficial"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed; for"
+   },
+   {
+    "te": "జ్ఞానమ్",
+    "iast": "jñānam",
+    "meaning": "knowledge"
+   },
+   {
+    "te": "అభ్యాసాత్",
+    "iast": "abhyāsāt",
+    "meaning": "than repeated practice"
+   },
+   {
+    "te": "జ్ఞానాత్",
+    "iast": "jñānāt",
+    "meaning": "than knowledge"
+   },
+   {
+    "te": "ధ్యానమ్",
+    "iast": "dhyānam",
+    "meaning": "meditation"
+   },
+   {
+    "te": "విశిష్యతే",
+    "iast": "viśiṣyate",
+    "meaning": "excels; surpasses"
+   },
+   {
+    "te": "ధ్యానాత్",
+    "iast": "dhyānāt",
+    "meaning": "than meditation"
+   },
+   {
+    "te": "కర్మ ఫల త్యాగః",
+    "iast": "karma-phala-tyāgaḥ",
+    "meaning": "relinquishment of the fruits of action"
+   },
+   {
+    "te": "త్యాగాత్",
+    "iast": "tyāgāt",
+    "meaning": "from relinquishment"
+   },
+   {
+    "te": "శాంతిః",
+    "iast": "śāntiḥ",
+    "meaning": "peace"
+   },
+   {
+    "te": "అనంతరమ్",
+    "iast": "anantaram",
+    "meaning": "immediately afterward"
+   }
+  ],
+  "summary": "Kṛṣṇa places knowledge above practice, meditation above knowledge, and giving up the fruits of action above meditation. He concludes the sequence by saying that peace follows relinquishment immediately.",
+  "tatparyam": "సాధన కంటే జ్ఞానం, జ్ఞానం కంటే ధ్యానం మేలని శ్రీకృష్ణుడు చెబుతున్నాడు. ధ్యానం కంటే కర్మల ఫలాలను వదులుకోవడం మేలు. అలా వదులుకున్న వెంటనే శాంతి కలుగుతుంది.",
+  "note": "Śaṅkara reads the comparison with meditation as praise for relinquishment. Madhva also reads it as praise and says meditation is stronger when joined with relinquishment. Rāmānuja explains how work without seeking rewards quiets the mind for meditation on the Self."
+ },
+ {
+  "id": "bg12-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అద్వేష్టా సర్వభూతానాం మైత్రః కరుణ ఏవ చ",
+    "iast": "adveṣṭā sarvabhūtānāṁ maitraḥ karuṇa eva ca",
+    "meaning": "One who hates no being, who is friendly and compassionate…"
+   },
+   {
+    "te": "నిర్మమో నిరహంకారః సమదుఃఖసుఖః క్షమీ",
+    "iast": "nirmamo nirahaṅkāraḥ samaduḥkhasukhaḥ kṣamī",
+    "meaning": "…free from possessiveness and ego, steady in pain and pleasure, and forgiving…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అద్వేష్టా",
+    "iast": "adveṣṭā",
+    "meaning": "one who hates no one"
+   },
+   {
+    "te": "సర్వ భూతానామ్",
+    "iast": "sarva-bhūtānām",
+    "meaning": "toward all beings"
+   },
+   {
+    "te": "మైత్రః",
+    "iast": "maitraḥ",
+    "meaning": "friendly"
+   },
+   {
+    "te": "కరుణః",
+    "iast": "karuṇaḥ",
+    "meaning": "compassionate"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "నిర్ మమః",
+    "iast": "nir-mamaḥ",
+    "meaning": "free from possessiveness"
+   },
+   {
+    "te": "నిర్ అహంకారః",
+    "iast": "nir-ahaṅkāraḥ",
+    "meaning": "free from ego"
+   },
+   {
+    "te": "సమ దుఃఖ సుఖః",
+    "iast": "sama-duḥkha-sukhaḥ",
+    "meaning": "steady in pain and pleasure"
+   },
+   {
+    "te": "క్షమీ",
+    "iast": "kṣamī",
+    "meaning": "forgiving; patient"
+   }
+  ],
+  "summary": "Kṛṣṇa begins describing the devotee who is dear to him. Such a person hates no being, is friendly and compassionate, is free from possessiveness and ego, stays steady in pain and pleasure, and is forgiving.",
+  "tatparyam": "శ్రీకృష్ణుడు తనకు ప్రియమైన భక్తుడి లక్షణాలు చెబుతున్నాడు. అలాంటి భక్తుడు ఏ జీవినీ ద్వేషించడు, అందరితో స్నేహంగా ఉంటాడు, దయ చూపుతాడు. నాది అనే భావమూ అహంకారమూ లేకుండా, సుఖదుఃఖాలను సమంగా తీసుకుంటూ, ఓర్పుతో క్షమిస్తాడు.",
+  "note": "The prefix nir- expresses absence in both terms. Mama means “mine,” and ahaṅkāra, literally “I-making,” is the sense of “I.”"
+ },
+ {
+  "id": "bg12-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సంతుష్టః సతతం యోగీ యతాత్మా దృఢనిశ్చయః",
+    "iast": "santuṣṭaḥ satataṁ yogī yatātmā dṛḍhaniścayaḥ",
+    "meaning": "…a yogin always content, self-controlled, and firm in resolve…"
+   },
+   {
+    "te": "మయ్యర్పితమనోబుద్ధిర్యో మద్భక్తః స మే ప్రియః",
+    "iast": "mayyarpitamanobuddhiryo madbhaktaḥ sa me priyaḥ",
+    "meaning": "…who offers mind and understanding to me, such a devotee of mine is dear to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "సంతుష్టః",
+    "iast": "santuṣṭaḥ",
+    "meaning": "content; satisfied"
+   },
+   {
+    "te": "సతతమ్",
+    "iast": "satatam",
+    "meaning": "always; continually"
+   },
+   {
+    "te": "యోగీ",
+    "iast": "yogī",
+    "meaning": "one who practices yoga"
+   },
+   {
+    "te": "యత ఆత్మా",
+    "iast": "yata-ātmā",
+    "meaning": "self-controlled"
+   },
+   {
+    "te": "దృఢ నిశ్చయః",
+    "iast": "dṛḍha-niścayaḥ",
+    "meaning": "firm in resolve"
+   },
+   {
+    "te": "మయి",
+    "iast": "mayi",
+    "meaning": "to me; in me"
+   },
+   {
+    "te": "అర్పిత మనో బుద్ధిః",
+    "iast": "arpita-mano-buddhiḥ",
+    "meaning": "with mind and understanding offered"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; one who"
+   },
+   {
+    "te": "మద్ భక్తః",
+    "iast": "mad-bhaktaḥ",
+    "meaning": "my devotee"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "dear"
+   }
+  ],
+  "summary": "Kṛṣṇa completes the portrait begun in 12.13. The devotee who is always content, exercises self-control, stands firm in resolve, and offers mind and understanding to him is dear to him.",
+  "tatparyam": "“ఎప్పుడూ సంతృప్తిగా ఉండే యోగి తనను తాను అదుపులో ఉంచుకుంటాడు, తన నిర్ణయానికి కట్టుబడి ఉంటాడు. మనస్సునూ బుద్ధినీ నాకు అర్పించిన అలాంటి భక్తుడు నాకు ప్రియమైనవాడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The offering of mind and understanding recalls the instruction in 12.8. The phrase “dear to me” also recalls 7.17, where Kṛṣṇa describes a closeness that goes both ways."
+ },
+ {
+  "id": "bg12-15",
+  "num": 15,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యస్మాన్నోద్విజతే లోకో లోకాన్నోద్విజతే చ యః",
+    "iast": "yasmānnodvijate loko lokānnodvijate ca yaḥ",
+    "meaning": "One who does not disturb others and is not disturbed by them…"
+   },
+   {
+    "te": "హర్షామర్షభయోద్వేగైర్ముక్తో యః స చ మే ప్రియః",
+    "iast": "harṣāmarṣabhayodvegairmukto yaḥ sa ca me priyaḥ",
+    "meaning": "…who is free from elation, resentment, fear, and agitation, is also dear to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యస్మాత్",
+    "iast": "yasmāt",
+    "meaning": "from whom; on whose account"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ఉద్విజతే",
+    "iast": "udvijate",
+    "meaning": "is disturbed; is unsettled"
+   },
+   {
+    "te": "లోకః",
+    "iast": "lokaḥ",
+    "meaning": "the world; other people"
+   },
+   {
+    "te": "లోకాత్",
+    "iast": "lokāt",
+    "meaning": "by the world; by other people"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ఉద్విజతే",
+    "iast": "udvijate",
+    "meaning": "is disturbed; is unsettled"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; one who"
+   },
+   {
+    "te": "హర్ష అమర్ష భయ ఉద్వేగైః",
+    "iast": "harṣa-amarṣa-bhaya-udvegaiḥ",
+    "meaning": "from elation, resentment, fear, and agitation"
+   },
+   {
+    "te": "ముక్తః",
+    "iast": "muktaḥ",
+    "meaning": "free; released"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; one who"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "also; and"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "dear"
+   }
+  ],
+  "summary": "Kṛṣṇa extends the portrait to the devotee’s dealings with others. The person who causes no distress, remains undisturbed by others, and is free of elation, resentment, fear, and agitation is also dear to him.",
+  "tatparyam": "“తన వల్ల ఇతరులకు కలత కలగదు, ఇతరుల వల్ల తనకూ కలత కలగదు. అతను ఆనందంతో పొంగిపోడు, అసహనానికీ భయానికీ ఆందోళనకూ లోనవడు. అలాంటి భక్తుడు నాకు ప్రియమైనవాడు” అని శ్రీకృష్ణుడు ఇంకా చెబుతున్నాడు.",
+  "note": "Udvijate appears twice, with the direction reversed. First others are the ones who might be disturbed, and then the devotee is."
+ },
+ {
+  "id": "bg12-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనపేక్షః శుచిర్దక్ష ఉదాసీనో గతవ్యథః",
+    "iast": "anapekṣaḥ śucirdakṣa udāsīno gatavyathaḥ",
+    "meaning": "One who is free of expectations, pure, capable, impartial, and untroubled…"
+   },
+   {
+    "te": "సర్వారంభపరిత్యాగీ యో మద్భక్తః స మే ప్రియః",
+    "iast": "sarvārambhaparityāgī yo madbhaktaḥ sa me priyaḥ",
+    "meaning": "…who gives up all undertakings, such a devotee of mine is dear to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనపేక్షః",
+    "iast": "anapekṣaḥ",
+    "meaning": "free of expectations"
+   },
+   {
+    "te": "శుచిః",
+    "iast": "śuciḥ",
+    "meaning": "pure; clean"
+   },
+   {
+    "te": "దక్షః",
+    "iast": "dakṣaḥ",
+    "meaning": "capable; skillful"
+   },
+   {
+    "te": "ఉదాసీనః",
+    "iast": "udāsīnaḥ",
+    "meaning": "impartial; detached"
+   },
+   {
+    "te": "గత వ్యథః",
+    "iast": "gata-vyathaḥ",
+    "meaning": "untroubled; free of distress"
+   },
+   {
+    "te": "సర్వ ఆరంభ పరిత్యాగీ",
+    "iast": "sarva-ārambha-parityāgī",
+    "meaning": "one who gives up all undertakings"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; one who"
+   },
+   {
+    "te": "మద్ భక్తః",
+    "iast": "mad-bhaktaḥ",
+    "meaning": "my devotee"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "dear"
+   }
+  ],
+  "summary": "Kṛṣṇa calls the devotee who is free of expectations, pure, capable, impartial, and untroubled dear to him. He includes the giving up of undertakings among these qualities.",
+  "tatparyam": "“ఏమీ ఆశించడు, శుచిగా ఉంటాడు, పనిలో నేర్పు చూపుతాడు, ఎవరి పక్షమూ తీసుకోడు, కలత చెందడు. పనులు తలపెట్టడం మానుకుంటాడు. అలాంటి భక్తుడు నాకు ప్రియమైనవాడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The same phrase, sarvārambha-parityāgī, appears in 14.25. In 18.11, Kṛṣṇa says that embodied beings cannot give up action entirely and calls one who gives up its fruits a renouncer."
+ },
+ {
+  "id": "bg12-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యో న హృష్యతి న ద్వేష్టి న శోచతి న కాంక్షతి",
+    "iast": "yo na hṛṣyati na dveṣṭi na śocati na kāṅkṣati",
+    "meaning": "One who neither exults nor hates, neither grieves nor longs…"
+   },
+   {
+    "te": "శుభాశుభపరిత్యాగీ భక్తిమాన్యః స మే ప్రియః",
+    "iast": "śubhāśubhaparityāgī bhaktimānyaḥ sa me priyaḥ",
+    "meaning": "…who lets go of both the auspicious and the inauspicious, and is devoted, is dear to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; one who"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "హృష్యతి",
+    "iast": "hṛṣyati",
+    "meaning": "rejoices; becomes elated"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "ద్వేష్టి",
+    "iast": "dveṣṭi",
+    "meaning": "hates; feels aversion"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "శోచతి",
+    "iast": "śocati",
+    "meaning": "grieves"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "కాంక్షతి",
+    "iast": "kāṅkṣati",
+    "meaning": "longs; desires"
+   },
+   {
+    "te": "శుభ అశుభ పరిత్యాగీ",
+    "iast": "śubha-aśubha-parityāgī",
+    "meaning": "one who gives up the auspicious and inauspicious"
+   },
+   {
+    "te": "భక్తిమాన్",
+    "iast": "bhaktimān",
+    "meaning": "devoted; endowed with devotion"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; one who"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "dear"
+   }
+  ],
+  "summary": "Kṛṣṇa continues the description with a devotee who stays free of elation, hatred, grief, and longing, and who lets go of the auspicious and the inauspicious alike. Such a devotee is dear to him.",
+  "tatparyam": "“ఆనందంతో పొంగిపోడు, ద్వేషించడు, దుఃఖించడు, దేనికోసమూ ఆశపడడు. శుభం, అశుభం రెండింటినీ వదిలిన అలాంటి భక్తుడు నాకు ప్రియమైనవాడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The pair śubha and aśubha also occurs in 2.57, where Kṛṣṇa describes steady wisdom by the way a person receives both favorable and unfavorable things."
+ },
+ {
+  "id": "bg12-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "సమః శత్రౌ చ మిత్రే చ తథా మానాపమానయోః",
+    "iast": "samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ",
+    "meaning": "One who remains even toward foe and friend, and in honor and insult…"
+   },
+   {
+    "te": "శీతోష్ణసుఖదుఃఖేషు సమః సంగవివర్జితః",
+    "iast": "śītoṣṇasukhaduḥkheṣu samaḥ saṅgavivarjitaḥ",
+    "meaning": "…even in cold and heat, pleasure and pain, and free from attachment…"
+   }
+  ],
+  "words": [
+   {
+    "te": "సమః",
+    "iast": "samaḥ",
+    "meaning": "even; steady"
+   },
+   {
+    "te": "శత్రౌ",
+    "iast": "śatrau",
+    "meaning": "toward a foe"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "మిత్రే",
+    "iast": "mitre",
+    "meaning": "toward a friend"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; as well"
+   },
+   {
+    "te": "మాన అపమానయోః",
+    "iast": "māna-apamānayoḥ",
+    "meaning": "in honor and insult"
+   },
+   {
+    "te": "శీత ఉష్ణ సుఖ దుఃఖేషు",
+    "iast": "śīta-uṣṇa-sukha-duḥkheṣu",
+    "meaning": "in cold and heat, pleasure and pain"
+   },
+   {
+    "te": "సమః",
+    "iast": "samaḥ",
+    "meaning": "even; steady"
+   },
+   {
+    "te": "సంగ వివర్జితః",
+    "iast": "saṅga-vivarjitaḥ",
+    "meaning": "free from attachment"
+   }
+  ],
+  "summary": "Kṛṣṇa describes a devotee who meets friend and foe alike, stays steady amid honor and insult, heat and cold, pleasure and pain, and remains free of attachment.",
+  "tatparyam": "భక్తుడు శత్రువునీ మిత్రుడినీ సమంగా చూస్తాడు. గౌరవం దక్కినా అవమానం ఎదురైనా, చలైనా వేడైనా, సుఖమైనా దుఃఖమైనా ఒకేలా ఉంటాడు. దేనిపైనా అతనికి మమకారం ఉండదు.",
+  "note": "Compare 14.24–25, where the description of one who has gone beyond the three guṇas also includes steadiness in honor and insult and toward friends and enemies."
+ },
+ {
+  "id": "bg12-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తుల్యనిందాస్తుతిర్మౌనీ సంతుష్టో యేనకేనచిత్",
+    "iast": "tulyanindāstutirmaunī santuṣṭo yenakenacit",
+    "meaning": "…who takes blame and praise alike, is restrained in speech, and is content with whatever comes…"
+   },
+   {
+    "te": "అనికేతః స్థిరమతిర్భక్తిమాన్మే ప్రియో నరః",
+    "iast": "aniketaḥ sthiramatirbhaktimānme priyo naraḥ",
+    "meaning": "…who has no fixed home and remains steady in mind, such a devoted person is dear to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "తుల్య నిందా స్తుతిః",
+    "iast": "tulya-nindā-stutiḥ",
+    "meaning": "taking blame and praise alike"
+   },
+   {
+    "te": "మౌనీ",
+    "iast": "maunī",
+    "meaning": "restrained in speech"
+   },
+   {
+    "te": "సంతుష్టః",
+    "iast": "santuṣṭaḥ",
+    "meaning": "content; satisfied"
+   },
+   {
+    "te": "యేన",
+    "iast": "yena",
+    "meaning": "with what; with that which"
+   },
+   {
+    "te": "కేన",
+    "iast": "kena",
+    "meaning": "with which thing"
+   },
+   {
+    "te": "చిత్",
+    "iast": "cit",
+    "meaning": "at all; makes the expression indefinite"
+   },
+   {
+    "te": "అనికేతః",
+    "iast": "aniketaḥ",
+    "meaning": "without a fixed dwelling"
+   },
+   {
+    "te": "స్థిర మతిః",
+    "iast": "sthira-matiḥ",
+    "meaning": "with a steady mind"
+   },
+   {
+    "te": "భక్తిమాన్",
+    "iast": "bhaktimān",
+    "meaning": "devoted; endowed with devotion"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "dear"
+   },
+   {
+    "te": "నరః",
+    "iast": "naraḥ",
+    "meaning": "a person"
+   }
+  ],
+  "summary": "Kṛṣṇa completes the description begun in 12.18. The devotee who takes praise and blame alike, is restrained in speech, is content with whatever comes, has no fixed home, and remains steady in mind is dear to him.",
+  "tatparyam": "“నిందనూ పొగడ్తనూ సమంగా తీసుకుంటాడు, మౌనం పాటిస్తాడు, దొరికినదానితో సంతృప్తిగా ఉంటాడు. అతనికి స్థిరమైన నివాసం ఉండదు, మనస్సు నిలకడగా ఉంటుంది. అలాంటి భక్తుడు నాకు ప్రియమైనవాడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Śaṅkara reads aniketaḥ as having no fixed dwelling, while Rāmānuja takes it as freedom from attachment to a dwelling."
+ },
+ {
+  "id": "bg12-20",
+  "num": 20,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యే తు ధర్మ్యామృతమిదం యథోక్తం పర్యుపాసతే",
+    "iast": "ye tu dharmyāmṛtamidaṁ yathoktaṁ paryupāsate",
+    "meaning": "But those who follow this nectar of dharma as it has been taught…"
+   },
+   {
+    "te": "శ్రద్దధానా మత్పరమా భక్తాస్తేఽతీవ మే ప్రియాః",
+    "iast": "śraddadhānā matparamā bhaktāste'tīva me priyāḥ",
+    "meaning": "…those faithful devotees who take me as their highest goal are very dear to me."
+   }
+  ],
+  "words": [
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; as for"
+   },
+   {
+    "te": "ధర్మ్య అమృతమ్",
+    "iast": "dharmya-amṛtam",
+    "meaning": "the nectar of righteous teaching"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "యథా ఉక్తమ్",
+    "iast": "yathā-uktam",
+    "meaning": "as it has been taught"
+   },
+   {
+    "te": "పర్యుపాసతే",
+    "iast": "paryupāsate",
+    "meaning": "follow devotedly; put into practice"
+   },
+   {
+    "te": "శ్రద్దధానాః",
+    "iast": "śraddadhānāḥ",
+    "meaning": "having faith; faithful"
+   },
+   {
+    "te": "మత్ పరమాః",
+    "iast": "mat-paramāḥ",
+    "meaning": "taking me as their highest goal"
+   },
+   {
+    "te": "భక్తాః",
+    "iast": "bhaktāḥ",
+    "meaning": "devotees"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "అతీవ",
+    "iast": "atīva",
+    "meaning": "very; exceedingly"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "ప్రియాః",
+    "iast": "priyāḥ",
+    "meaning": "dear"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the chapter by saying that the devotees who faithfully live by the teaching he has just given and take him as their highest goal are very dear to him.",
+  "tatparyam": "“ఈ ధర్మామృతాన్ని నేను చెప్పినట్టుగా శ్రద్ధతో ఆచరిస్తూ, నన్నే పరమ లక్ష్యంగా పెట్టుకునే భక్తులు నాకు ఎంతో ప్రియమైనవారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Amṛta means nectar or immortality. Here it describes the teaching just given, and atīva intensifies the chapter’s recurring phrase “dear to me.”"
+ }
+]

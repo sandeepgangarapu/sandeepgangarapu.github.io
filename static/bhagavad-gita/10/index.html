@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#171a45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gītā 10">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Bhagavad Gītā, Chapter 10: learn to chant and understand it</title>
+<meta name="description" content="Learn Chapter 10 of the Bhagavad Gita, Vibhuti Yoga, verse by verse: Telugu script, transliteration, line-by-line meaning, word meanings, per-line audio and memorization practice.">
+<meta property="og:title" content="శ్రీమద్భగవద్గీత · విభూతియోగః · Learn to chant and understand it">
+<meta property="og:description" content="All 42 verses of Chapter 10 with Telugu script, transliteration, meanings, audio and practice modes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:wght@400;500;700&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<style>
+@property --sky-top { syntax: "<color>"; inherits: true; initial-value: #1f2a5e; }
+@property --sky-low { syntax: "<color>"; inherits: true; initial-value: #c77d57; }
+
+html { background: var(--background, #f5f4f8); -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+@media (prefers-color-scheme: dark) { html { background: var(--background, #121329); } }
+
+.app {
+  --bg: var(--background, #f5f4f8);
+  --ink: var(--foreground, #23213b);
+  --ink-soft: var(--muted-foreground, #626078);
+  --rule: var(--border, #dcd9e6);
+  --surface: var(--card, #ffffff);
+  --r: var(--radius, 14px);
+  --night: #171a45;
+  --night-deep: #10133a;
+  --camphor: #f6f3ea;
+  --turmeric: #e8b23a;
+  --turmeric-soft: #f3d58c;
+  --kumkum: #c0303a;
+  --te: "Tiro Telugu", "Noto Serif Telugu", "Gautami", serif;
+  --lat: "Alegreya", "Noto Serif", Georgia, serif;
+  --ui: "Alegreya Sans", var(--font-sans, system-ui), sans-serif;
+  color: var(--ink);
+  font-family: var(--lat);
+  font-size: 17px;
+  line-height: 1.55;
+  padding: 4px 0 40px;
+}
+@media (prefers-color-scheme: dark) {
+  .app { --bg: var(--background, #121329); --ink: var(--foreground, #ecebf5); --ink-soft: var(--muted-foreground, #a6a4bf); --rule: var(--border, #2d2f52); --surface: var(--card, #1a1c38); }
+  .stage { box-shadow: 0 0 0 1px rgba(246,243,234,.07); }
+}
+.app *, .app *::before, .app *::after { box-sizing: border-box; }
+/* Zero-specificity reset, so component rules (e.g. dark text on the gold buttons) still win. */
+.app :where(button) { font: inherit; color: inherit; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.app :focus-visible { outline: 2px solid var(--turmeric); outline-offset: 2px; }
+
+/* Masthead */
+.masthead h1 { margin: 0; font-weight: 400; }
+.masthead .kicker { display: block; font-family: var(--te); font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+.masthead .kicker a { color: inherit; text-decoration: none; }
+.masthead .kicker a:hover { text-decoration: underline; text-decoration-color: var(--turmeric); }
+.masthead .title-te { display: block; font-family: var(--te); font-size: 34px; line-height: 1.35; }
+.masthead .title-en { display: block; font-family: var(--lat); font-style: italic; font-size: 19px; color: var(--ink-soft); margin-top: 2px; }
+.masthead p { margin: 12px 0 0; max-width: 62ch; color: var(--ink-soft); font-size: 16px; }
+
+/* Parts */
+.parts { display: grid; grid-template-columns: repeat(var(--part-cols, 4), 1fr); gap: 6px; margin: 24px 0 14px; }
+.part {
+  text-align: left; background: none; border: 1px solid var(--rule); border-radius: calc(var(--r) - 4px);
+  padding: 8px 12px 9px; cursor: pointer; display: flex; flex-direction: column; gap: 1px; min-width: 0;
+}
+.part .p-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.part .p-te { font-family: var(--te); font-size: 17px; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.part .p-count { font-family: var(--ui); font-size: 12.5px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.part .p-en { font-family: var(--ui); font-size: 13.5px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.part:disabled { opacity: .5; cursor: default; }
+.part[aria-selected="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.part:hover { border-color: var(--ink-soft); }
+
+/* Verse chips */
+.chips { position: relative; display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 14px; }
+.chip {
+  width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--rule); background: none;
+  font-family: var(--ui); font-size: 13px; cursor: pointer; display: grid; place-items: center; padding: 0;
+  font-variant-numeric: tabular-nums;
+}
+.chip:hover { border-color: var(--ink-soft); }
+.chip.learned { background: var(--turmeric); border-color: var(--turmeric); color: #1d1a10; }
+.chip[aria-current="true"] { border: 2px solid var(--ink); font-weight: 700; }
+
+/* Stage */
+.stage { border-radius: var(--r); overflow: hidden; background: var(--night); color: var(--camphor); scroll-margin-top: calc(env(safe-area-inset-top) + 8px); }
+.sky {
+  position: relative; height: 128px; overflow: hidden;
+  background: linear-gradient(to bottom, var(--sky-top) 0 44%, var(--sky-low));
+  transition: --sky-top 1.4s ease, --sky-low 1.4s ease;
+}
+.sun {
+  position: absolute; left: 68%; width: 54px; height: 54px; border-radius: 50%;
+  bottom: var(--sun-y, 6px);
+  background: radial-gradient(circle at 50% 50%, #fff4cf 0 34%, var(--sun-c, #ffb347) 60%, transparent 72%);
+  box-shadow: 0 0 60px 18px color-mix(in srgb, var(--sun-c, #ffb347) 45%, transparent);
+  transition: bottom 1.4s ease, opacity 1.4s ease;
+}
+.army { position: absolute; bottom: 8px; width: 42%; height: 56px; display: block; }
+.army-l { left: 0; }
+.army-r { right: 0; }
+.ground { position: absolute; left: 0; bottom: -1px; width: 100%; height: 14px; display: block; }
+.chariot {
+  position: absolute; bottom: 3px; left: var(--chariot-x, 73%); width: 60px; height: 44px;
+  transform: translateX(-50%); transition: left 1.8s ease-in-out; overflow: visible;
+}
+.chariot .bow { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .9s ease, opacity .9s ease; }
+.chariot[data-pose="rest"] .bow { transform: rotate(-34deg); }
+.chariot[data-pose="down"] .bow { transform: rotate(-80deg); opacity: 0; }
+.chariot .arjuna { transition: transform .9s ease; }
+.chariot[data-pose="down"] .arjuna { transform: translateY(5px); }
+/* Chapter 11: the cosmic form fills the sky. The glow stays low so the verse label above remains readable. */
+.sky::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 1.4s ease;
+  background: radial-gradient(ellipse 70% 85% at 50% 100%, rgba(255,248,222,.95), rgba(255,222,140,.55) 38%, rgba(255,200,110,0) 72%);
+}
+.sky[data-glow]::before { opacity: 1; }
+.sky[data-glow] .sun { opacity: 0; }
+.sky-meta { position: absolute; top: 14px; left: 22px; right: 22px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.where { font-family: var(--ui); font-size: 14px; line-height: 1.35; text-shadow: 0 1px 2px rgba(16,19,58,.5), 0 0 12px rgba(16,19,58,.45); }
+.where b { display: block; font-size: 16px; font-weight: 500; }
+.where span { opacity: .9; }
+.nav { display: flex; gap: 6px; }
+.nav button {
+  width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(246,243,234,.35);
+  background: rgba(16,19,58,.35); color: var(--camphor); cursor: pointer; display: grid; place-items: center; padding: 0;
+}
+.nav button:hover { background: rgba(16,19,58,.6); }
+.nav button:disabled { opacity: .3; cursor: default; }
+.nav svg { width: 16px; height: 16px; }
+
+.verse { padding: 6px 28px 28px; }
+.line { padding: 12px 0 12px; border-bottom: 1px solid rgba(246,243,234,.09); }
+.line:last-child { border-bottom: 0; }
+.line.has-audio { position: relative; padding-right: 50px; }
+.line-audio {
+  position: absolute; top: 12px; right: 0; width: 40px; height: 40px; padding: 0;
+  border: 1px solid rgba(246,243,234,.35); border-radius: 50%; background: rgba(16,19,58,.35);
+  color: var(--camphor); cursor: pointer; display: grid; place-items: center;
+}
+.line-audio:hover { background: rgba(246,243,234,.1); }
+.line-audio[aria-pressed="true"] { color: var(--turmeric); border-color: var(--turmeric); }
+.line-audio svg { width: 18px; height: 18px; }
+.line-audio[aria-busy="true"]::after {
+  content: ""; position: absolute; bottom: 3px; width: 4px; height: 4px; border-radius: 50%;
+  background: var(--turmeric); animation: audio-pulse .7s ease-in-out infinite alternate;
+}
+@keyframes audio-pulse { to { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .line-audio[aria-busy="true"]::after { animation: none; } }
+.l-sp { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-bottom: 2px; color: var(--turmeric); }
+.l-sp [lang="sa-Telu"] { font-family: var(--te); font-size: 16px; line-height: 1.5; }
+.l-sp [lang="sa-Latn"] { font-family: var(--lat); font-style: italic; font-size: 15px; }
+.l-te { font-family: var(--te); font-size: 25px; line-height: 1.6; overflow-wrap: anywhere; }
+.l-ia { font-family: var(--lat); font-style: italic; font-size: 18px; line-height: 1.45; color: rgba(246,243,234,.78); overflow-wrap: anywhere; }
+.l-te + .l-ia { margin-top: 2px; }
+.l-mn { font-family: var(--ui); font-size: 15.5px; line-height: 1.45; color: var(--turmeric-soft); margin-top: 6px; max-width: 60ch; }
+.dots { letter-spacing: .12em; opacity: .4; }
+.l-ia .g { font-weight: 700; font-style: italic; color: var(--camphor); }
+.l-ia .l { opacity: .62; }
+.recall {
+  width: 100%; text-align: left; background: rgba(246,243,234,.04); border: 1px dashed rgba(246,243,234,.28);
+  border-radius: 10px; color: rgba(246,243,234,.7); padding: 14px 16px; cursor: pointer; font-family: var(--ui); font-size: 15px;
+}
+.recall:hover { background: rgba(246,243,234,.08); }
+.recall kbd { font-family: var(--ui); font-size: 12px; border: 1px solid rgba(246,243,234,.3); border-radius: 4px; padding: 0 5px; margin-left: 4px; }
+
+/* Controls */
+.controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 14px 0 6px; font-family: var(--ui); }
+.ctl { display: flex; align-items: center; gap: 8px; }
+.ctl > .lbl { font-size: 13px; color: var(--ink-soft); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; padding: 2px; }
+.seg button { border: 0; background: none; border-radius: 999px; padding: 4px 11px; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.seg .te-btn { font-family: var(--te); font-size: 15px; line-height: 1.2; }
+.toggle { border: 1px solid var(--rule); background: none; border-radius: 999px; padding: 5px 12px; font-size: 14px; cursor: pointer; }
+.toggle[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.toggle[aria-pressed="true"]::before { content: "✓ "; }
+.stage-foot { display: flex; justify-content: flex-end; padding: 0 28px 22px; }
+.learn-btn {
+  border: 0; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 500; cursor: pointer;
+  background: var(--turmeric); color: #1d1a10;
+}
+.learn-btn[aria-pressed="true"] { background: none; color: var(--turmeric); box-shadow: inset 0 0 0 1px var(--turmeric); }
+.hint-text { font-family: var(--ui); font-size: 13.5px; color: var(--ink-soft); margin: 2px 0 0; min-height: 1.4em; }
+
+/* Understanding */
+.understand { margin-top: 26px; }
+.understand h2, .guide h2 { font-family: var(--lat); font-weight: 500; font-size: 21px; margin: 0 0 8px; }
+.understand h2.te-h { font-family: var(--te); font-weight: 400; }
+.meaning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.meaning-grid p { margin: 0; }
+.tatparyam { font-family: var(--te); font-size: 17.5px; line-height: 1.75; }
+.words { margin: 28px 0 0; }
+.wl { column-count: 2; column-gap: 32px; margin: 0; padding: 0; list-style: none; }
+.wl li { break-inside: avoid; padding: 7px 0 8px; border-top: 1px solid var(--rule); }
+.wl .w-te { font-family: var(--te); font-size: 18px; line-height: 1.45; margin-right: 8px; }
+.wl .w-ia { font-style: italic; font-size: 15px; color: var(--ink-soft); }
+.wl .w-mn { display: block; font-size: 16px; line-height: 1.4; }
+.note { margin: 26px 0 0; padding: 2px 0 2px 16px; border-left: 3px solid var(--kumkum); }
+.note h2 { font-size: 17px; margin-bottom: 4px; }
+.note p { margin: 0; color: var(--ink); }
+
+/* Sing-along */
+.singalong { margin-top: 32px; border-top: 1px solid var(--rule); padding-top: 8px; }
+.singalong summary { cursor: pointer; font-family: var(--lat); font-size: 21px; font-weight: 500; padding: 10px 0; list-style-position: outside; }
+.singalong summary small { font-family: var(--ui); font-weight: 400; font-size: 14px; color: var(--ink-soft); margin-left: 6px; }
+.sa-verse { display: grid; grid-template-columns: 34px 1fr; gap: 4px 8px; padding: 10px 10px 10px 0; border-radius: 10px; cursor: pointer; border-left: 3px solid transparent; }
+.sa-verse:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.sa-verse.current { border-left-color: var(--turmeric); background: color-mix(in srgb, var(--turmeric) 10%, transparent); }
+.sa-num { font-family: var(--ui); font-size: 13px; color: var(--ink-soft); text-align: right; padding-top: 6px; font-variant-numeric: tabular-nums; }
+.sa-te { font-family: var(--te); font-size: 19px; line-height: 1.6; }
+.sa-ia { font-style: italic; font-size: 16px; color: var(--ink-soft); line-height: 1.45; }
+.sa-te + .sa-ia { margin-top: 4px; }
+.sa-sp { font-size: .8em; color: var(--kumkum); }
+@media (prefers-color-scheme: dark) { .sa-sp { color: var(--turmeric); } }
+
+/* Guide */
+.guide { margin-top: 36px; border-top: 1px solid var(--rule); padding-top: 22px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 32px; }
+.guide ol { margin: 0; padding-left: 20px; }
+.guide li { margin: 0 0 8px; }
+.guide p { margin: 0 0 10px; }
+.guide a { color: inherit; text-decoration-color: var(--turmeric); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.colophon { margin: 4px 0 16px; padding: 12px 14px 10px; border: 1px solid var(--rule); border-radius: calc(var(--r) - 4px); }
+.colophon h3 { margin: 0 0 4px; font-family: var(--ui); font-size: 13px; font-weight: 500; letter-spacing: .04em; color: var(--ink-soft); }
+.colophon .c-text { position: relative; }
+.colophon .c-text.has-audio { padding-right: 50px; }
+.colophon .line-audio { top: 0; color: var(--ink); border-color: var(--rule); background: none; }
+.colophon .line-audio:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.colophon .line-audio[aria-pressed="true"] { color: var(--kumkum); border-color: var(--kumkum); }
+.colophon .c-te { font-family: var(--te); font-size: 18px; line-height: 1.6; }
+.colophon .c-ia { font-style: italic; font-size: 15.5px; color: var(--ink-soft); line-height: 1.45; margin-top: 2px; }
+.colophon .c-mn { font-size: 15.5px; margin: 6px 0 0; }
+.chapter-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: var(--ui); font-size: 15px; margin: 18px 0 12px; }
+.keys { font-family: var(--ui); font-size: 14px; color: var(--ink-soft); }
+.keys kbd { font-family: var(--ui); font-size: 12px; border: 1px solid var(--rule); border-radius: 4px; padding: 0 5px; color: var(--ink); }
+
+.dock { display: none; }
+@media (max-width: 640px) {
+  .app { font-size: 16px; padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+  .masthead .kicker { font-size: 14px; }
+  .masthead .title-te { font-size: 25px; }
+  .masthead .title-en { font-size: 16px; }
+  .masthead p { display: none; }
+  .parts { grid-template-columns: 1fr 1fr; margin: 14px 0 10px; }
+  .part { padding: 8px 12px; }
+  .part .p-en { display: none; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding: 2px 0 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip { flex: 0 0 auto; width: 40px; height: 40px; font-size: 14px; }
+  .sky { height: 92px; }
+  .army { height: 40px; }
+  .chariot { width: 46px; height: 34px; }
+  .sky-meta { top: 12px; left: 16px; right: 16px; }
+  .nav { display: none; }
+  .verse { padding: 0 16px 12px; }
+  .line { padding: 10px 0; }
+  .line-audio { top: 10px; }
+  .l-te { font-size: 21px; line-height: 1.55; }
+  .l-ia { font-size: 16px; }
+  .l-mn { font-size: 14.5px; }
+  .stage-foot { display: none; }
+  .controls { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+  .ctl { grid-column: 1 / -1; }
+  .ctl > .lbl { width: 56px; flex: none; }
+  .seg { flex: 1; }
+  .seg button { flex: 1; padding: 8px 4px; }
+  .toggle { padding: 9px 10px; }
+  .understand { margin-top: 22px; }
+  .meaning-grid, .guide { grid-template-columns: 1fr; gap: 22px; }
+  .wl { column-count: 1; }
+  .sa-verse { grid-template-columns: 26px 1fr; }
+
+  .dock {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    display: grid; grid-template-columns: 52px 1fr 52px; gap: 10px; align-items: center;
+    padding: 10px max(14px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+    background: color-mix(in srgb, var(--bg) 84%, transparent);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-top: 1px solid var(--rule); font-family: var(--ui);
+  }
+  .dock .round {
+    width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--rule); background: var(--surface);
+    display: grid; place-items: center; padding: 0; cursor: pointer;
+  }
+  .dock .round svg { width: 20px; height: 20px; }
+  .dock .round:disabled { opacity: .35; }
+  .dock-main { height: 52px; border: 0; border-radius: 999px; font-size: 16.5px; font-weight: 500; cursor: pointer; background: var(--turmeric); color: #1d1a10; }
+  .dock-main[data-action="learn"][aria-pressed="true"] { background: none; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--turmeric); }
+  .dock-main[data-action="reveal"] { background: var(--night); color: var(--camphor); }
+}
+@media (hover: none) {
+  .recall kbd, .keys { display: none; }
+}
+
+/* Opened on its own (not embedded): give the page its own margins. */
+html.standalone .app { max-width: 780px; margin: 0 auto; padding: 32px max(20px, env(safe-area-inset-right)) 48px max(20px, env(safe-area-inset-left)); }
+@media (max-width: 640px) {
+  html.standalone .app { padding: calc(env(safe-area-inset-top) + 16px) max(14px, env(safe-area-inset-right)) calc(100px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left)); }
+  html.standalone .chips { margin-left: -14px; margin-right: -14px; padding-left: 14px; padding-right: 14px; }
+}
+/* The first render shows the scene as it is; only later verse changes animate. */
+html.no-anim .sky, html.no-anim .sky::before, html.no-anim .sun, html.no-anim .chariot, html.no-anim .chariot .bow, html.no-anim .chariot .arjuna { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .sky, .sky::before, .sun, .chariot, .chariot .bow, .chariot .arjuna { transition: none; }
+}
+</style>
+</head>
+<body>
+<main class="app" id="app">
+  <header class="masthead">
+    <h1><span class="kicker"><a href="../">శ్రీమద్భగవద్గీత</a> · దశమోఽధ్యాయః</span><span class="title-te">విభూతియోగః</span><span class="title-en">Bhagavad Gītā, Chapter 10: Divine Glories</span></h1>
+    <p>Kṛṣṇa tells Arjuna that he is the source of everything. Arjuna, moved, asks him to describe his glories, and Kṛṣṇa names the best of every kind: among lights the sun, among rivers the Gaṅgā, among letters the a. It has 42 verses in five scenes. Work through it one verse at a time: read the meaning, learn the lines, then test yourself.</p>
+  </header>
+
+  <div class="parts" role="tablist" aria-label="Scenes of the chapter" id="parts"></div>
+  <div class="chips" id="chips" aria-label="Verses in this scene"></div>
+
+  <section class="stage" id="stage" aria-live="polite">
+    <div class="sky" id="sky">
+      <div class="sun" aria-hidden="true"></div>
+      <svg class="army army-l" viewBox="0 0 320 60" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><g fill="none" stroke="#262a68" stroke-width="1.1"><path d="M3 44.7V31M10.2 44.9V30.2M15.4 45.1V28.9M23.1 45.4V29.4M30.9 45.6V33.1M37.3 45.8V35.4M44.5 46.1V35.9M49.7 46.3V35.2M55.3 46.4V34.5M60.5 46.6V37M66 46.8V36.6M72.3 47V37.4M80.3 47.3V33.9M85.9 47.5V36.5M92.1 47.7V36M97.5 47.9V33.1M106 48.2V36M112.7 48.4V38.8M118 48.6V37.4M124 48.8V34.6M129.5 49V39.9M137.9 49.3V37.1M143.4 49.5V37.3M148.5 49.7V37.6M156.9 49.9V36M164.3 50.2V40M170.6 50.4V40.9M178.3 50.7V39.1M186 51V40.6M191.8 51.2V38.1M200.3 51.5V38.3M208.1 51.8V38.9M215.7 52.1V42.7M222.5 52.3V42.3M227.6 52.5V44.4M233.6 52.8V43.4M241 53.1V39.9M247.6 53.3V40.4M256 53.6V40.8M262.3 54.5V45.8M268.1 55.4V47.2M273.8 56.4V46.4M281.9 57.8V47.3M288.6 59V49.8M296.4 60.5V54.2"/><path stroke-width="1.5" d="M24.9 45.4V11.9M81.4 47.3V18.2M125.3 48.8V18M172.7 50.5V20.9M234 52.8V28.3M282.9 58V33.3"/></g><g fill="#262a68"><path d="M1.7 31.4L3 27.6L4.3 31.4ZM8.9 30.6L10.2 26.8L11.5 30.6ZM14.1 29.3L15.4 25.5L16.7 29.3ZM21.8 29.8L23.1 26L24.4 29.8ZM29.6 33.5L30.9 29.7L32.2 33.5ZM36 35.8L37.3 32L38.6 35.8ZM43.2 36.3L44.5 32.5L45.8 36.3ZM48.4 35.6L49.7 31.8L51 35.6ZM54 34.9L55.3 31.1L56.6 34.9ZM59.2 37.4L60.5 33.6L61.8 37.4ZM64.7 37L66 33.2L67.3 37ZM71 37.8L72.3 34L73.6 37.8ZM79 34.3L80.3 30.5L81.6 34.3ZM84.6 36.9L85.9 33.1L87.2 36.9ZM90.8 36.4L92.1 32.6L93.4 36.4ZM96.2 33.5L97.5 29.7L98.8 33.5ZM104.7 36.4L106 32.6L107.3 36.4ZM111.4 39.2L112.7 35.4L114 39.2ZM116.7 37.8L118 34L119.3 37.8ZM122.7 35L124 31.2L125.3 35ZM128.2 40.3L129.5 36.5L130.8 40.3ZM136.6 37.5L137.9 33.7L139.2 37.5ZM142.1 37.7L143.4 33.9L144.7 37.7ZM147.2 38L148.5 34.2L149.8 38ZM155.6 36.4L156.9 32.6L158.2 36.4ZM163 40.4L164.3 36.6L165.6 40.4ZM169.3 41.3L170.6 37.5L171.9 41.3ZM177 39.5L178.3 35.7L179.6 39.5ZM184.7 41L186 37.2L187.3 41ZM190.5 38.5L191.8 34.7L193.1 38.5ZM199 38.7L200.3 34.9L201.6 38.7ZM206.8 39.3L208.1 35.5L209.4 39.3ZM214.4 43.1L215.7 39.3L217 43.1ZM221.2 42.7L222.5 38.9L223.8 42.7ZM226.3 44.8L227.6 41L228.9 44.8ZM232.3 43.8L233.6 40L234.9 43.8ZM239.7 40.3L241 36.5L242.3 40.3ZM246.3 40.8L247.6 37L248.9 40.8ZM254.7 41.2L256 37.4L257.3 41.2ZM261 46.2L262.3 42.4L263.6 46.2ZM266.8 47.6L268.1 43.8L269.4 47.6ZM272.5 46.8L273.8 43L275.1 46.8ZM280.6 47.7L281.9 43.9L283.2 47.7ZM287.3 50.2L288.6 46.4L289.9 50.2ZM295.1 54.6L296.4 50.8L297.7 54.6Z"/><path d="M24.9 11.9l14 4-14 4ZM125.3 18l14 4-14 4ZM172.7 20.9h13l-4 3.6 4 3.6h-13ZM282.9 33.3h13l-4 3.6 4 3.6h-13Z"/><path d="M75.4 24.2A6 6 0 0 1 87.4 24.2ZM228 34.3A6 6 0 0 1 240 34.3Z"/></g><g fill="#1b1e4f"><path d="M0 60V42.6Q2.6 39.5 5.1 42.8Q8 39.9 10.9 43Q13.7 39.6 16.5 43.1Q18.8 39.5 21.1 43.3Q23.4 39.8 25.7 43.5Q28 40.5 30.4 43.6Q33 39.5 35.7 43.8Q38.1 40.6 40.4 43.9Q43.3 39.7 46.2 44.1Q49 40.7 51.9 44.3Q55.1 41.5 58.3 44.5Q61.4 41.3 64.5 44.8Q66.9 41.7 69.3 44.9Q71.9 40.9 74.4 45.1Q76.9 41.4 79.3 45.3Q82.2 41.9 85.1 45.5Q87.9 42.5 90.7 45.6Q93 42.5 95.3 45.8Q98.2 42.4 101.1 46Q103.7 42.3 106.3 46.2Q109 42.9 111.7 46.4Q114.7 42.5 117.8 46.6Q120.3 42.9 122.8 46.7Q125.5 42.6 128.3 46.9Q131.3 43.7 134.3 47.2Q137.5 44.2 140.7 47.4Q143.4 43.4 146.1 47.6Q148.5 44 150.9 47.7Q153.2 43.9 155.4 47.9Q158.5 44.3 161.5 48.1Q164.6 44.9 167.7 48.3Q170.7 44.7 173.6 48.5Q176.4 45.1 179.3 48.8Q182.4 44.6 185.5 49Q188.2 45.2 190.9 49.2Q193.2 45.3 195.5 49.3Q198.4 45.1 201.3 49.6Q204.4 46.4 207.5 49.8Q210.1 46 212.7 50Q215 46.5 217.3 50.1Q219.7 47.2 222.1 50.3Q224.4 46.4 226.7 50.5Q229.1 47.3 231.5 50.7Q234.1 46.6 236.8 50.9Q239.1 47.4 241.4 51.1Q244.2 47 247 51.3Q250.1 47.2 253.2 51.5Q255.7 48.1 258.2 51.8Q260.8 48.3 263.4 52.7Q266.7 50.5 269.9 53.7Q272.3 51.2 274.7 54.6Q277.2 51.7 279.7 55.4Q282.5 53 285.4 56.4Q287.6 53.6 289.9 57.2Q292.5 54.4 295.1 58.2Q297.6 55.6 300 59.6V60Z"/><path transform="translate(66 60) scale(0.9 0.9)" d="M-12 -3Q-12.6-15-2-16.4q4-.6 7.4.4l.2-3.6h-1.2v-1.6q-3-.2-3.8-3.4h-6.8q-.8 3.2-3.8 3.4v1.6h-1.2v3.2M-2-16.4q8-1 11.6 3.4 3.2 4 2.6 9.4l-.8 3.6h-1.6l.6-4.2q-.6-1.8-2.2-.6l-.6 4.8H4.2V-4H-6v4h-3V-3Z"/><path transform="translate(174 60) scale(0.8 0.8)" d="M-12 -3Q-12.6-15-2-16.4q4-.6 7.4.4l.2-3.6h-1.2v-1.6q-3-.2-3.8-3.4h-6.8q-.8 3.2-3.8 3.4v1.6h-1.2v3.2M-2-16.4q8-1 11.6 3.4 3.2 4 2.6 9.4l-.8 3.6h-1.6l.6-4.2q-.6-1.8-2.2-.6l-.6 4.8H4.2V-4H-6v4h-3V-3Z"/></g></svg>
+      <svg class="army army-r" viewBox="0 0 320 60" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><g fill="none" stroke="#262a68" stroke-width="1.1"><path d="M23 60.6V51.7M31.3 59V51.8M39.6 57.5V46.7M46.7 56.3V47.2M52.1 55.4V48M60.5 54V45.1M67.9 53.5V44.3M75.8 53.2V42.1M81.8 52.9V44.1M89.4 52.7V44.3M95.2 52.4V41.3M103.1 52.1V40.5M109.1 51.9V38.5M114.8 51.7V43.4M120.8 51.5V40.6M126 51.3V41.9M132.3 51.1V39.3M137.7 50.9V40.3M145.9 50.6V36.2M153.2 50.3V37.5M160.2 50.1V40.5M165.3 49.9V41.1M173.5 49.6V36.5M181.9 49.3V40.3M189.1 49V37.1M196.7 48.8V37.8M205.2 48.5V38.9M212.1 48.2V34.4M220.2 48V34M227.7 47.7V33.3M235.9 47.4V35.8M243.3 47.2V31.8M251.3 46.9V34.6M259.1 46.6V31.3M266.1 46.4V32.6M272.4 46.2V32.5M279.6 45.9V35.6M286.8 45.7V29.1M294.9 45.4V30.5M301.3 45.2V30.2M308.3 45V31.9M316.2 44.7V34.1"/><path stroke-width="1.5" d="M34.4 58.4V36.5M84.9 52.8V29.7M140.3 50.8V24M193.8 48.9V16.9M239.4 47.3V22.6M286.1 45.7V13.5"/></g><g fill="#262a68"><path d="M21.7 52.1L23 48.3L24.3 52.1ZM30 52.2L31.3 48.4L32.6 52.2ZM38.3 47.1L39.6 43.3L40.9 47.1ZM45.4 47.6L46.7 43.8L48 47.6ZM50.8 48.4L52.1 44.6L53.4 48.4ZM59.2 45.5L60.5 41.7L61.8 45.5ZM66.6 44.7L67.9 40.9L69.2 44.7ZM74.5 42.5L75.8 38.7L77.1 42.5ZM80.5 44.5L81.8 40.7L83.1 44.5ZM88.1 44.7L89.4 40.9L90.7 44.7ZM93.9 41.7L95.2 37.9L96.5 41.7ZM101.8 40.9L103.1 37.1L104.4 40.9ZM107.8 38.9L109.1 35.1L110.4 38.9ZM113.5 43.8L114.8 40L116.1 43.8ZM119.5 41L120.8 37.2L122.1 41ZM124.7 42.3L126 38.5L127.3 42.3ZM131 39.7L132.3 35.9L133.6 39.7ZM136.4 40.7L137.7 36.9L139 40.7ZM144.6 36.6L145.9 32.8L147.2 36.6ZM151.9 37.9L153.2 34.1L154.5 37.9ZM158.9 40.9L160.2 37.1L161.5 40.9ZM164 41.5L165.3 37.7L166.6 41.5ZM172.2 36.9L173.5 33.1L174.8 36.9ZM180.6 40.7L181.9 36.9L183.2 40.7ZM187.8 37.5L189.1 33.7L190.4 37.5ZM195.4 38.2L196.7 34.4L198 38.2ZM203.9 39.3L205.2 35.5L206.5 39.3ZM210.8 34.8L212.1 31L213.4 34.8ZM218.9 34.4L220.2 30.6L221.5 34.4ZM226.4 33.7L227.7 29.9L229 33.7ZM234.6 36.2L235.9 32.4L237.2 36.2ZM242 32.2L243.3 28.4L244.6 32.2ZM250 35L251.3 31.2L252.6 35ZM257.8 31.7L259.1 27.9L260.4 31.7ZM264.8 33L266.1 29.2L267.4 33ZM271.1 32.9L272.4 29.1L273.7 32.9ZM278.3 36L279.6 32.2L280.9 36ZM285.5 29.5L286.8 25.7L288.1 29.5ZM293.6 30.9L294.9 27.1L296.2 30.9ZM300 30.6L301.3 26.8L302.6 30.6ZM307 32.3L308.3 28.5L309.6 32.3ZM314.9 34.5L316.2 30.7L317.5 34.5Z"/><path d="M34.4 36.5l14 4-14 4ZM140.3 24l14 4-14 4ZM193.8 16.9h13l-4 3.6 4 3.6h-13ZM286.1 13.5h13l-4 3.6 4 3.6h-13Z"/><path d="M78.9 35.7A6 6 0 0 1 90.9 35.7ZM233.4 28.6A6 6 0 0 1 245.4 28.6Z"/></g><g fill="#1b1e4f"><path d="M20 60V59.6Q22.7 54.3 25.4 58.1Q28.6 53.2 31.8 56.9Q34.5 52 37.3 55.9Q39.7 51.3 42.1 55.1Q45 49.9 47.9 54.1Q50.2 49.9 52.6 53.3Q54.9 48.3 57.3 52.5Q60.2 48.6 63.2 51.7Q66.4 47 69.6 51.4Q72.5 47.3 75.4 51.2Q77.8 48 80.2 51Q83 47.7 85.8 50.8Q88.2 47.2 90.7 50.6Q93 46.7 95.2 50.4Q97.9 46 100.6 50.2Q103.4 46.1 106.2 50Q108.9 45.8 111.7 49.8Q114.4 46.2 117.1 49.6Q120.3 44.9 123.6 49.4Q126.7 45.1 129.7 49.2Q132.3 45.6 134.9 49Q137.4 45.7 140 48.8Q143 45 146 48.6Q149.1 44.8 152.2 48.3Q155.4 43.8 158.6 48.1Q160.8 44.6 163.1 47.9Q166.3 44 169.4 47.7Q172.7 43.9 175.9 47.5Q178.2 43.4 180.5 47.3Q183.6 43.7 186.6 47.1Q188.9 43.5 191.3 47Q194.5 42.6 197.7 46.7Q200.1 43.2 202.4 46.6Q204.8 43.3 207.1 46.4Q210.2 42.9 213.2 46.2Q216 42.3 218.8 46Q221.3 41.7 223.7 45.8Q226.1 41.7 228.5 45.7Q230.8 41.9 233.2 45.5Q235.7 41.9 238.1 45.3Q241.4 40.9 244.6 45.1Q247.1 40.6 249.7 45Q252.2 41.2 254.6 44.8Q257.7 40.6 260.8 44.6Q263.2 39.9 265.5 44.4Q268 40.9 270.4 44.2Q273.5 40.6 276.5 44Q279 40.8 281.6 43.9Q283.9 39.8 286.3 43.7Q288.8 39.7 291.3 43.6Q293.9 39.7 296.5 43.4Q299.7 39.4 302.9 43.2Q305.7 38.7 308.6 43Q311 39.6 313.4 42.8Q316.6 38.4 319.7 42.6Q319.9 39.3 320 42.6V60Z"/><path transform="translate(86 60) scale(-0.8 0.8)" d="M-12 -3Q-12.6-15-2-16.4q4-.6 7.4.4l.2-3.6h-1.2v-1.6q-3-.2-3.8-3.4h-6.8q-.8 3.2-3.8 3.4v1.6h-1.2v3.2M-2-16.4q8-1 11.6 3.4 3.2 4 2.6 9.4l-.8 3.6h-1.6l.6-4.2q-.6-1.8-2.2-.6l-.6 4.8H4.2V-4H-6v4h-3V-3Z"/><path transform="translate(194 60) scale(-0.9 0.9)" d="M-12 -3Q-12.6-15-2-16.4q4-.6 7.4.4l.2-3.6h-1.2v-1.6q-3-.2-3.8-3.4h-6.8q-.8 3.2-3.8 3.4v1.6h-1.2v3.2M-2-16.4q8-1 11.6 3.4 3.2 4 2.6 9.4l-.8 3.6h-1.6l.6-4.2q-.6-1.8-2.2-.6l-.6 4.8H4.2V-4H-6v4h-3V-3Z"/></g></svg>
+      <svg class="ground" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true"><path fill="#171a45" d="M0 20V9C200 6 400 11 500 9 650 6 800 10 1000 8V20Z"/></svg>
+      <svg class="chariot" id="chariot" viewBox="0 0 64 44" aria-hidden="true"><defs><g id="bg-horse"><path d="M2.4 21.6 6.2 16.6 7 14.8l1.2 1.6q3.2 2.8 5.4 7.2l11-.2q3.4.2 3.6 3.6l-.6 4 1 11.6h-1.4L25.8 33l-1 9.6h-1.4l-.2-11h-8.8l-.6 11h-1.4L12 33l-1.4 9.6H9.2l1-12.6q-1.6-2.4-.6-5L5.4 22.4l-2 .6Z"/><path fill="none" stroke-width="1.1" d="M28 24.6q3 2 2.4 8"/></g></defs><g stroke="#10133a" stroke-width=".8" stroke-linejoin="round"><use href="#bg-horse" x="5" y="-1.6" fill="#d8d1c1"/><use href="#bg-horse" fill="#f1ece0"/></g><g fill="#10133a"><path d="M14 28.6h22v1.8H14z"/><circle cx="39" cy="14.6" r="2.3"/><path d="M36.5 22v-4.6q2.5-2 5 0V22Z"/><g class="arjuna"><circle cx="50" cy="13.4" r="2.4"/><path d="M47.3 22v-5.6q2.7-2.2 5.4 0V22Z"/></g><path d="M34.5 21.5h24.5l-2.4 9.6H37Z"/><circle cx="45" cy="35" r="1.8"/></g><g class="bow" fill="none" stroke="#10133a"><path stroke-width="1.4" d="M45.6 4.6q-4.4 8.2 0 16.4"/><path stroke-width=".6" d="M45.6 4.6v16.4"/></g><g fill="none" stroke="#10133a"><circle cx="45" cy="35" r="7.8" stroke-width="1.7"/><path stroke-width="1" d="M45 27.2v15.6M37.2 35h15.6m-13.3-5.5 11 11m0-11-11 11"/><path stroke-width="1.4" d="M56.5 22V1.6"/></g><path fill="#e8b23a" d="M56.5 2.1 64 5l-7.5 3Z"/></svg>
+      <div class="sky-meta">
+        <div class="where" id="where"></div>
+        <div class="nav">
+          <button type="button" id="prev" aria-label="Previous verse"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3 5 8l5 5"/></svg></button>
+          <button type="button" id="next" aria-label="Next verse"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 3 5 5-5 5"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="verse" id="verse"></div>
+    <div class="stage-foot"><button type="button" class="learn-btn" id="learn">Mark as learned</button></div>
+  </section>
+
+  <div class="controls">
+    <div class="ctl"><span class="lbl">Script</span>
+      <div class="seg" data-key="script">
+        <button type="button" data-val="te" class="te-btn">తెలుగు</button><button type="button" data-val="en">English</button><button type="button" data-val="both">Both</button>
+      </div>
+    </div>
+    <div class="ctl"><span class="lbl">Practice</span>
+      <div class="seg" data-key="mode">
+        <button type="button" data-val="read">Read</button><button type="button" data-val="hints">Hints</button><button type="button" data-val="recall">Recall</button>
+      </div>
+    </div>
+    <button type="button" class="toggle" data-toggle="meanings">Meanings</button>
+    <button type="button" class="toggle" data-toggle="rhythm">Long syllables</button>
+  </div>
+  <p class="hint-text" id="hint-text"></p>
+
+  <section class="understand" id="understand"></section>
+
+  <details class="singalong" id="singalong">
+    <summary id="sa-summary"></summary>
+    <div id="sa-list"></div>
+  </details>
+
+  <section class="guide">
+    <div>
+      <h2>How to learn it</h2>
+      <ol>
+        <li>Listen first. The speaker button next to each line plays that line from Swami Brahmananda’s chanting, the recitation used by the Gita Supersite at IIT Kanpur. Every verse in this chapter is in the anuṣṭubh meter and is chanted to the same tune, so once the first few verses are in your ear, the rest follow.</li>
+        <li>Know who is speaking. Arjuna speaks in verses 12–18; Kṛṣṇa speaks the rest. A gold label marks the line where a new speaker begins. Chant it as part of that line: <i>śrībhagavānuvāca</i> means “the Lord said” and <i>arjuna uvāca</i> “Arjuna said.”</li>
+        <li>From verse 20 on, each line names a few of Kṛṣṇa’s glories. Read the glossary as you go; many of the names are gods, sages and heroes worth knowing.</li>
+        <li>Learn one line at a time. Read it, switch to Hints, then to Recall and say each line before you tap it.</li>
+        <li>Turn on Long syllables while learning to pronounce. Hold the bold syllables about twice as long as the others.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>About the chapter</h2>
+      <p>The Bhagavad Gītā is a conversation between Kṛṣṇa and the warrior Arjuna, set in the Mahābhārata just before the great war at Kurukṣetra. The blind king Dhṛtarāṣṭra hears it from his minister Sañjaya, to whom the sage Vyāsa has given the sight to watch the battle from afar.</p>
+      <p>Chapter 10 grows out of the devotion of chapter 9. Kṛṣṇa explains that he is the origin of the gods and sages and of every state of mind, and that he lights the lamp of knowledge in those devoted to him. When Arjuna asks how to think of him, he lists his outstanding manifestations, and ends by saying that all of them are only a spark of his splendour: he holds up the whole universe with a single fraction of himself.</p>
+      <div class="colophon">
+        <h3>Closing words, chanted after verse 42</h3>
+        <div class="c-text" id="colophon-text">
+          <div class="c-te" lang="sa-Telu">ఓం తత్సదితి శ్రీమద్భగవద్గీతాసు ఉపనిషత్సు బ్రహ్మవిద్యాయాం యోగశాస్త్రే శ్రీకృష్ణార్జునసంవాదే విభూతియోగో నామ దశమోఽధ్యాయః</div>
+          <div class="c-ia" lang="sa-Latn">oṁ tatsaditi śrīmadbhagavadgītāsu upaniṣatsu brahmavidyāyāṁ yogaśāstre śrīkṛṣṇārjunasaṁvāde vibhūtiyogo nāma daśamo'dhyāyaḥ</div>
+        </div>
+        <p class="c-mn">Oṁ tat sat. So ends the tenth chapter, called the Yoga of Divine Glories, in the Upaniṣad of the glorious Bhagavad Gītā: the knowledge of Brahman, the scripture of yoga, the dialogue between Śrī Kṛṣṇa and Arjuna.</p>
+      </div>
+      <p>Audio: Swami Brahmananda, <i>Geeta Chanting</i> (Chinmaya Mission).</p>
+            <p class="chapter-nav"><a href="../9/">← Chapter 9</a><a href="../">All chapters</a><a href="../11/">Chapter 11 →</a></p>
+      <p class="keys"><kbd>←</kbd> <kbd>→</kbd> previous or next verse · <kbd>Space</kbd> reveal the next line in Recall · <kbd>L</kbd> mark as learned</p>
+    </div>
+  </section>
+
+  <nav class="dock" aria-label="Verse controls">
+    <button type="button" class="round" id="dock-prev" aria-label="Previous verse"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 3 5 8l5 5"/></svg></button>
+    <button type="button" class="dock-main" id="dock-main">Mark as learned</button>
+    <button type="button" class="round" id="dock-next" aria-label="Next verse"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 3 5 5-5 5"/></svg></button>
+  </nav>
+</main>
+
+<script>
+const DATA = [{"id":"bg10-01","num":1,"meter":"Anuṣṭubh","lines":[{"speaker":"bhagavan","te":"భూయ ఏవ మహాబాహో శృణు మే పరమం వచః","iast":"bhūya eva mahābāho śṛṇu me paramaṁ vacaḥ","meaning":"Listen again, O Mahābāhu (Arjuna), to my highest teaching…"},{"te":"యత్తేఽహం ప్రీయమాణాయ వక్ష్యామి హితకామ్యయా","iast":"yatte'haṁ prīyamāṇāya vakṣyāmi hitakāmyayā","meaning":"…which I will share with you as you take delight in it, because I wish you well."}],"words":[{"te":"భూయః","iast":"bhūyaḥ","meaning":"again"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"మహా బాహో","iast":"mahā-bāho","meaning":"O mighty-armed one, Arjuna"},{"te":"శృణు","iast":"śṛṇu","meaning":"listen"},{"te":"మే","iast":"me","meaning":"my"},{"te":"పరమమ్","iast":"paramam","meaning":"highest"},{"te":"వచః","iast":"vacaḥ","meaning":"words; teaching"},{"te":"యత్","iast":"yat","meaning":"which"},{"te":"తే","iast":"te","meaning":"to you"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ప్రీయమాణాయ","iast":"prīyamāṇāya","meaning":"to you who take delight"},{"te":"వక్ష్యామి","iast":"vakṣyāmi","meaning":"I will speak"},{"te":"హిత కామ్యయా","iast":"hita-kāmyayā","meaning":"with a wish for your well-being"}],"summary":"Kṛṣṇa asks Arjuna to listen again as he resumes his teaching. Seeing that Arjuna takes delight in hearing it, Kṛṣṇa says he wishes to speak for Arjuna’s good.","tatparyam":"“అర్జునా, నేను చెప్పే అత్యంత ముఖ్యమైన మాటలు మరోసారి విను. నువ్వు నా మాటలను ఆనందంగా వింటున్నావు. నీకు మేలు చేయాలనే ఉద్దేశంతో ఇవి చెబుతున్నాను” అని శ్రీకృష్ణుడు అంటున్నాడు.","note":"Mahābāhu means “mighty-armed.” Kṛṣṇa uses the same address in 6.35 when he acknowledges how hard it is to steady the mind."},{"id":"bg10-02","num":2,"meter":"Anuṣṭubh","lines":[{"te":"న మే విదుః సురగణాః ప్రభవం న మహర్షయః","iast":"na me viduḥ suragaṇāḥ prabhavaṁ na maharṣayaḥ","meaning":"Neither the hosts of gods nor the great sages know my origin."},{"te":"అహమాదిర్హి దేవానాం మహర్షీణాం చ సర్వశః","iast":"ahamādirhi devānāṁ maharṣīṇāṁ ca sarvaśaḥ","meaning":"For I am the source of the gods and the great sages in every way."}],"words":[{"te":"న","iast":"na","meaning":"not"},{"te":"మే","iast":"me","meaning":"my"},{"te":"విదుః","iast":"viduḥ","meaning":"they know"},{"te":"సుర గణాః","iast":"sura-gaṇāḥ","meaning":"the hosts of gods"},{"te":"ప్రభవమ్","iast":"prabhavam","meaning":"origin"},{"te":"న","iast":"na","meaning":"nor"},{"te":"మహా ఋషయః","iast":"mahā-ṛṣayaḥ","meaning":"the great sages"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఆదిః","iast":"ādiḥ","meaning":"the source; the beginning"},{"te":"హి","iast":"hi","meaning":"for; indeed"},{"te":"దేవానామ్","iast":"devānām","meaning":"of the gods"},{"te":"మహా ఋషీణామ్","iast":"mahā-ṛṣīṇām","meaning":"of the great sages"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"సర్వశః","iast":"sarvaśaḥ","meaning":"in every respect"}],"summary":"Kṛṣṇa says that even the gods and great sages do not know his origin, since they themselves come from him. He goes on to describe himself as without beginning.","tatparyam":"“దేవతల సమూహాలకూ మహర్షులకూ నా ఆవిర్భావం తెలియదు. ఎందుకంటే దేవతలకూ మహర్షులకూ అన్ని విధాలా నేనే మూలం” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.","note":"Prabhava can mean “origin.” Rāmānuja takes it here as Kṛṣṇa’s greatness, including his nature and deeds. The next verse calls Kṛṣṇa “unborn” and “without beginning.”"},{"id":"bg10-03","num":3,"meter":"Anuṣṭubh","lines":[{"te":"యో మామజమనాదిం చ వేత్తి లోకమహేశ్వరమ్","iast":"yo māmajamanādiṁ ca vetti lokamaheśvaram","meaning":"Whoever knows me as unborn, without beginning, and the great Lord of the worlds…"},{"te":"అసమ్మూఢః స మర్త్యేషు సర్వపాపైః ప్రముచ్యతే","iast":"asammūḍhaḥ sa martyeṣu sarvapāpaiḥ pramucyate","meaning":"…is free from delusion among mortals and is released from all sin."}],"words":[{"te":"యః","iast":"yaḥ","meaning":"whoever"},{"te":"మామ్","iast":"mām","meaning":"me"},{"te":"అజమ్","iast":"ajam","meaning":"unborn"},{"te":"అనాదిమ్","iast":"anādim","meaning":"without beginning"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"వేత్తి","iast":"vetti","meaning":"knows"},{"te":"లోక మహా ఈశ్వరమ్","iast":"loka-mahā-īśvaram","meaning":"the great Lord of the worlds"},{"te":"అసమ్మూఢః","iast":"asammūḍhaḥ","meaning":"free from delusion"},{"te":"సః","iast":"saḥ","meaning":"that person"},{"te":"మర్త్యేషు","iast":"martyeṣu","meaning":"among mortals"},{"te":"సర్వ పాపైః","iast":"sarva-pāpaiḥ","meaning":"from all sins"},{"te":"ప్రముచ్యతే","iast":"pramucyate","meaning":"is set free"}],"summary":"Kṛṣṇa says that the mortal who knows him as unborn, without beginning, and Lord of the worlds is free from delusion and released from all sin.","tatparyam":"“నాకు పుట్టుకా ఆరంభమూ లేవని, లోకాలన్నిటికీ నేనే ప్రభువునని తెలుసుకున్న మనిషి భ్రమలకు లోనుకాడు. అలాంటి వ్యక్తి అన్ని పాపాల నుంచీ విముక్తి పొందుతాడు” అని శ్రీకృష్ణుడు అంటున్నాడు.","note":"Aja also appears in 4.6, where Kṛṣṇa speaks of how he comes into the world even though he is unborn."},{"id":"bg10-04","num":4,"meter":"Anuṣṭubh","lines":[{"te":"బుద్ధిర్జ్ఞానమసమ్మోహః క్షమా సత్యం దమః శమః","iast":"buddhirjñānamasammohaḥ kṣamā satyaṁ damaḥ śamaḥ","meaning":"Discernment, knowledge, clarity, patience, truthfulness, restraint of the senses, and calmness of mind…"},{"te":"సుఖం దుఃఖం భవోఽభావో భయం చాభయమేవ చ","iast":"sukhaṁ duḥkhaṁ bhavo'bhāvo bhayaṁ cābhayameva ca","meaning":"…pleasure and pain, coming into being and passing away, fear and fearlessness…"}],"words":[{"te":"బుద్ధిః","iast":"buddhiḥ","meaning":"discernment; understanding"},{"te":"జ్ఞానమ్","iast":"jñānam","meaning":"knowledge"},{"te":"అసమ్మోహః","iast":"asammohaḥ","meaning":"clarity; freedom from confusion"},{"te":"క్షమా","iast":"kṣamā","meaning":"patience; forbearance"},{"te":"సత్యమ్","iast":"satyam","meaning":"truthfulness"},{"te":"దమః","iast":"damaḥ","meaning":"restraint of the senses"},{"te":"శమః","iast":"śamaḥ","meaning":"calmness of mind"},{"te":"సుఖమ్","iast":"sukham","meaning":"pleasure; happiness"},{"te":"దుఃఖమ్","iast":"duḥkham","meaning":"pain; sorrow"},{"te":"భవః","iast":"bhavaḥ","meaning":"coming into being"},{"te":"అభావః","iast":"abhāvaḥ","meaning":"passing away"},{"te":"భయమ్","iast":"bhayam","meaning":"fear"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అభయమ్","iast":"abhayam","meaning":"fearlessness"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"చ","iast":"ca","meaning":"and"}],"summary":"Kṛṣṇa begins a list of qualities and experiences that arise from him. It includes capacities such as discernment, as well as contrasting experiences such as pleasure and pain.","tatparyam":"బుద్ధి, జ్ఞానం, అయోమయం లేకపోవడం, ఓర్పు, నిజం చెప్పడం, ఇంద్రియాలను అదుపులో ఉంచుకోవడం, మనస్సు ప్రశాంతంగా ఉండడం, సుఖం, దుఃఖం, పుట్టుక, మరణం, భయం, నిర్భయం అన్నీ తన నుంచే వస్తాయని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Dama is restraint of the outward senses, while śama is quieting the mind. The verb that completes this list, bhavanti, comes in 10.5."},{"id":"bg10-05","num":5,"meter":"Anuṣṭubh","lines":[{"te":"అహింసా సమతా తుష్టిస్తపో దానం యశోఽయశః","iast":"ahiṁsā samatā tuṣṭistapo dānaṁ yaśo'yaśaḥ","meaning":"…nonviolence, equanimity, contentment, austerity, giving, good repute and ill repute…"},{"te":"భవంతి భావా భూతానాం మత్త ఏవ పృథగ్విధాః","iast":"bhavanti bhāvā bhūtānāṁ matta eva pṛthagvidhāḥ","meaning":"…these varied qualities and states of beings arise from me alone."}],"words":[{"te":"అహింసా","iast":"ahiṁsā","meaning":"nonviolence; refraining from harm"},{"te":"సమతా","iast":"samatā","meaning":"equanimity; evenness"},{"te":"తుష్టిః","iast":"tuṣṭiḥ","meaning":"contentment"},{"te":"తపః","iast":"tapaḥ","meaning":"austerity; disciplined practice"},{"te":"దానమ్","iast":"dānam","meaning":"giving; generosity"},{"te":"యశః","iast":"yaśaḥ","meaning":"good repute"},{"te":"అయశః","iast":"ayaśaḥ","meaning":"ill repute"},{"te":"భవంతి","iast":"bhavanti","meaning":"they arise"},{"te":"భావాః","iast":"bhāvāḥ","meaning":"qualities and states"},{"te":"భూతానామ్","iast":"bhūtānām","meaning":"of living beings"},{"te":"మత్తః","iast":"mattaḥ","meaning":"from me"},{"te":"ఏవ","iast":"eva","meaning":"alone"},{"te":"పృథక్ విధాః","iast":"pṛthak-vidhāḥ","meaning":"of various kinds"}],"summary":"Kṛṣṇa finishes the list with qualities such as nonviolence and contentment, and outcomes such as good and ill repute. All these varied states of living beings, he says, arise from him alone.","tatparyam":"అహింస, సమభావం, తృప్తి, తపస్సు, దానం, మంచి పేరు, చెడ్డ పేరు ఇలా జీవుల్లో కనిపించే రకరకాల గుణాలూ స్థితులూ తన నుంచే వస్తాయని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Samatā is evenness of mind. In 2.48 Kṛṣṇa uses the related word samatva for staying even-minded in success and failure."},{"id":"bg10-06","num":6,"meter":"Anuṣṭubh","lines":[{"te":"మహర్షయః సప్త పూర్వే చత్వారో మనవస్తథా","iast":"maharṣayaḥ sapta pūrve catvāro manavastathā","meaning":"The seven great sages of old and the four Manus as well…"},{"te":"మద్భావా మానసా జాతా యేషాం లోక ఇమాః ప్రజాః","iast":"madbhāvā mānasā jātā yeṣāṁ loka imāḥ prajāḥ","meaning":"…were born of my mind with their minds set on me. From them descend these creatures of the world."}],"words":[{"te":"మహా ఋషయః","iast":"mahā-ṛṣayaḥ","meaning":"the great sages"},{"te":"సప్త","iast":"sapta","meaning":"seven"},{"te":"పూర్వే","iast":"pūrve","meaning":"of old; earlier"},{"te":"చత్వారః","iast":"catvāraḥ","meaning":"four"},{"te":"మనవః","iast":"manavaḥ","meaning":"the Manus, ancestral figures"},{"te":"తథా","iast":"tathā","meaning":"as well"},{"te":"మత్ భావాః","iast":"mat-bhāvāḥ","meaning":"with their minds set on me"},{"te":"మానసాః","iast":"mānasāḥ","meaning":"of the mind"},{"te":"జాతాః","iast":"jātāḥ","meaning":"born"},{"te":"యేషామ్","iast":"yeṣām","meaning":"of whom"},{"te":"లోకే","iast":"loke","meaning":"in the world"},{"te":"ఇమాః","iast":"imāḥ","meaning":"these"},{"te":"ప్రజాః","iast":"prajāḥ","meaning":"offspring; creatures"}],"summary":"Kṛṣṇa traces the beings of the world back to the seven ancient sages and four Manus. He says that these ancestors, too, owe their origin to him, having arisen from his mind.","tatparyam":"“పూర్వకాలపు ఏడుగురు మహర్షులూ, నలుగురు మనువులూ నా మనస్సు నుంచే పుట్టారు. వాళ్ల మనస్సు నాపైనే నిలిచింది. ఈ లోకంలోని జీవులన్నీ వాళ్ల నుంచే వచ్చాయి” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"The Manus are ancestral figures associated with ages of the world. Śaṅkara takes “four” to count the Manus, while Śrīdhara takes it to count four earlier sages, beginning with Sanaka."},{"id":"bg10-07","num":7,"meter":"Anuṣṭubh","lines":[{"te":"ఏతాం విభూతిం యోగం చ మమ యో వేత్తి తత్త్వతః","iast":"etāṁ vibhūtiṁ yogaṁ ca mama yo vetti tattvataḥ","meaning":"Whoever truly knows this manifestation of mine and my power…"},{"te":"సోఽవికంపేన యోగేన యుజ్యతే నాత్ర సంశయః","iast":"so'vikampena yogena yujyate nātra saṁśayaḥ","meaning":"…comes to be grounded in unwavering yoga. There is no doubt about it."}],"words":[{"te":"ఏతామ్","iast":"etām","meaning":"this"},{"te":"విభూతిమ్","iast":"vibhūtim","meaning":"manifestation; divine glory"},{"te":"యోగమ్","iast":"yogam","meaning":"power to manifest"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"మమ","iast":"mama","meaning":"my; of mine"},{"te":"యః","iast":"yaḥ","meaning":"whoever"},{"te":"వేత్తి","iast":"vetti","meaning":"knows"},{"te":"తత్త్వతః","iast":"tattvataḥ","meaning":"truly; as it really is"},{"te":"సః","iast":"saḥ","meaning":"that person"},{"te":"అవికంపేన","iast":"avikampena","meaning":"unwavering"},{"te":"యోగేన","iast":"yogena","meaning":"in yoga"},{"te":"యుజ్యతే","iast":"yujyate","meaning":"becomes established; is joined"},{"te":"న","iast":"na","meaning":"no; not"},{"te":"అత్ర","iast":"atra","meaning":"here; about this"},{"te":"సంశయః","iast":"saṁśayaḥ","meaning":"doubt"}],"summary":"Kṛṣṇa links understanding his manifestations and power with steadiness in yoga. He says that anyone who knows their true nature becomes firmly grounded in that practice.","tatparyam":"“నా ఈ విభూతినీ, నా యోగశక్తినీ ఉన్నదున్నట్టుగా తెలుసుకున్నవాళ్లు యోగంలో చలించకుండా నిలుస్తారు. ఇందులో సందేహం లేదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Yoga has two senses here. In the first line it is Kṛṣṇa’s power, paired with vibhūti, a manifestation of that power. In the second it is the practice in which the person becomes steady."},{"id":"bg10-08","num":8,"meter":"Anuṣṭubh","lines":[{"te":"అహం సర్వస్య ప్రభవో మత్తః సర్వం ప్రవర్తతే","iast":"ahaṁ sarvasya prabhavo mattaḥ sarvaṁ pravartate","meaning":"I am the source of all things. From me everything unfolds."},{"te":"ఇతి మత్వా భజంతే మాం బుధా భావసమన్వితాః","iast":"iti matvā bhajante māṁ budhā bhāvasamanvitāḥ","meaning":"Knowing this, the wise worship me with heartfelt devotion."}],"words":[{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"సర్వస్య","iast":"sarvasya","meaning":"of everything"},{"te":"ప్రభవః","iast":"prabhavaḥ","meaning":"source; origin"},{"te":"మత్తః","iast":"mattaḥ","meaning":"from me"},{"te":"సర్వమ్","iast":"sarvam","meaning":"everything"},{"te":"ప్రవర్తతే","iast":"pravartate","meaning":"springs forth; proceeds"},{"te":"ఇతి","iast":"iti","meaning":"thus; this"},{"te":"మత్వా","iast":"matvā","meaning":"having understood"},{"te":"భజంతే","iast":"bhajante","meaning":"they worship"},{"te":"మామ్","iast":"mām","meaning":"me"},{"te":"బుధాః","iast":"budhāḥ","meaning":"the wise"},{"te":"భావ సమన్వితాః","iast":"bhāva-samanvitāḥ","meaning":"filled with heartfelt devotion"}],"summary":"Kṛṣṇa says that he is the source of everything and that the wise respond to this understanding with wholehearted devotion. He then describes what this devotion looks like.","tatparyam":"“అన్నిటికీ నేనే మూలం. నా వల్లే అంతా నడుస్తుంది. ఇది తెలుసుకున్న జ్ఞానులు మనస్ఫూర్తిగా నన్ను ఆరాధిస్తారు” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.","note":"Verses 10.8–10.11 form a sequence. They move from knowing Kṛṣṇa as the source to the life of devotion and the understanding he gives those who worship him."},{"id":"bg10-09","num":9,"meter":"Anuṣṭubh","lines":[{"te":"మచ్చిత్తా మద్గతప్రాణా బోధయంతః పరస్పరమ్","iast":"maccittā madgataprāṇā bodhayantaḥ parasparam","meaning":"With their minds on me and their lives devoted to me, they teach one another…"},{"te":"కథయంతశ్చ మాం నిత్యం తుష్యంతి చ రమంతి చ","iast":"kathayantaśca māṁ nityaṁ tuṣyanti ca ramanti ca","meaning":"…and speak of me continually, finding contentment and joy."}],"words":[{"te":"మత్ చిత్తాః","iast":"mat-cittāḥ","meaning":"with their minds fixed on me"},{"te":"మత్ గత ప్రాణాః","iast":"mat-gata-prāṇāḥ","meaning":"with their lives devoted to me"},{"te":"బోధయంతః","iast":"bodhayantaḥ","meaning":"helping others understand; teaching"},{"te":"పరస్పరమ్","iast":"parasparam","meaning":"one another"},{"te":"కథయంతః","iast":"kathayantaḥ","meaning":"speaking about"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"మామ్","iast":"mām","meaning":"me"},{"te":"నిత్యమ్","iast":"nityam","meaning":"continually"},{"te":"తుష్యంతి","iast":"tuṣyanti","meaning":"they find contentment"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"రమంతి","iast":"ramanti","meaning":"they take delight"},{"te":"చ","iast":"ca","meaning":"and"}],"summary":"Kṛṣṇa describes how the devotion of the wise shapes their daily lives. With their minds and lives centered on him, they help one another understand and find joy in speaking of him.","tatparyam":"“నాపైనే మనస్సు పెట్టి జీవితాన్ని నాకే అంకితం చేసినవాళ్లు నా గురించి ఒకరికొకరు తెలియజెప్పుకుంటారు. ఎప్పుడూ నా గురించే మాట్లాడుకుంటూ తృప్తీ ఆనందమూ పొందుతారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"The word prāṇa can mean “breath” or “life.” Here mat-gata-prāṇāḥ conveys how fully the devotees give themselves to what they contemplate."},{"id":"bg10-10","num":10,"meter":"Anuṣṭubh","lines":[{"te":"తేషాం సతతయుక్తానాం భజతాం ప్రీతిపూర్వకమ్","iast":"teṣāṁ satatayuktānāṁ bhajatāṁ prītipūrvakam","meaning":"To those who are continually devoted and worship me with love…"},{"te":"దదామి బుద్ధియోగం తం యేన మాముపయాంతి తే","iast":"dadāmi buddhiyogaṁ taṁ yena māmupayānti te","meaning":"…I give the yoga of understanding by which they come to me."}],"words":[{"te":"తేషామ్","iast":"teṣām","meaning":"to those"},{"te":"సతత యుక్తానామ్","iast":"satata-yuktānām","meaning":"who remain steadily devoted"},{"te":"భజతామ్","iast":"bhajatām","meaning":"who worship"},{"te":"ప్రీతి పూర్వకమ్","iast":"prīti-pūrvakam","meaning":"with love"},{"te":"దదామి","iast":"dadāmi","meaning":"I give"},{"te":"బుద్ధి యోగమ్","iast":"buddhi-yogam","meaning":"the yoga of understanding"},{"te":"తమ్","iast":"tam","meaning":"that"},{"te":"యేన","iast":"yena","meaning":"by which"},{"te":"మామ్","iast":"mām","meaning":"to me"},{"te":"ఉపయాంతి","iast":"upayānti","meaning":"they come; they reach"},{"te":"తే","iast":"te","meaning":"they"}],"summary":"Kṛṣṇa turns from what the devotees do to what he gives them. He grants those who worship him steadily and lovingly the understanding by which they come to him.","tatparyam":"“ఎప్పుడూ నాపై మనస్సు నిలిపి ప్రేమతో నన్ను భజించేవాళ్లకు బుద్ధియోగాన్ని నేనే ఇస్తాను. ఆ అవగాహనతో వాళ్లు నన్ను చేరుకుంటారు” అని శ్రీకృష్ణుడు అంటున్నాడు.","note":"Buddhi-yoga also occurs in 2.49, where it guides action. Here the term refers to the understanding that Kṛṣṇa gives as a way to reach him."},{"id":"bg10-11","num":11,"meter":"Anuṣṭubh","lines":[{"te":"తేషామేవానుకంపార్థమహమజ్ఞానజం తమః","iast":"teṣāmevānukampārthamahamajñānajaṁ tamaḥ","meaning":"Out of compassion for those very people, the darkness born of ignorance…"},{"te":"నాశయామ్యాత్మభావస్థో జ్ఞానదీపేన భాస్వతా","iast":"nāśayāmyātmabhāvastho jñānadīpena bhāsvatā","meaning":"…I dispel with the shining lamp of knowledge, dwelling within them."}],"words":[{"te":"తేషామ్","iast":"teṣām","meaning":"for them"},{"te":"ఏవ","iast":"eva","meaning":"very; precisely"},{"te":"అనుకంపా అర్థమ్","iast":"anukampā-artham","meaning":"out of compassion"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"అజ్ఞాన జమ్","iast":"ajñāna-jam","meaning":"born of ignorance"},{"te":"తమః","iast":"tamaḥ","meaning":"darkness"},{"te":"నాశయామి","iast":"nāśayāmi","meaning":"I dispel; I destroy"},{"te":"ఆత్మ భావ స్థః","iast":"ātma-bhāva-sthaḥ","meaning":"dwelling in their inner being"},{"te":"జ్ఞాన దీపేన","iast":"jñāna-dīpena","meaning":"with the lamp of knowledge"},{"te":"భాస్వతా","iast":"bhāsvatā","meaning":"shining; radiant"}],"summary":"Kṛṣṇa says that compassion moves him to dispel his devotees’ ignorance from within. The image of a shining lamp brings his account of devotion and understanding to a close.","tatparyam":"“వాళ్లపై దయతో, వాళ్లలోనే ఉంటూ, అజ్ఞానం వల్ల ఏర్పడిన చీకటిని ప్రకాశించే జ్ఞానదీపంతో పోగొడతాను” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.","note":"Jñāna-dīpa joins jñāna, “knowledge,” and dīpa, “lamp.” In 5.16 the Gītā compares knowledge that dispels ignorance to the light of the sun."},{"id":"bg10-12","num":12,"meter":"Anuṣṭubh","lines":[{"speaker":"arjuna","te":"పరం బ్రహ్మ పరం ధామ పవిత్రం పరమం భవాన్","iast":"paraṁ brahma paraṁ dhāma pavitraṁ paramaṁ bhavān","meaning":"You are the supreme Brahman, the supreme light, and the highest purifier."},{"te":"పురుషం శాశ్వతం దివ్యమాదిదేవమజం విభుమ్","iast":"puruṣaṁ śāśvataṁ divyamādidevamajaṁ vibhum","meaning":"The eternal, divine Person, the primal God, unborn and present everywhere…"}],"words":[{"te":"పరమ్","iast":"param","meaning":"supreme"},{"te":"బ్రహ్మ","iast":"brahma","meaning":"Brahman, the ultimate reality"},{"te":"పరమ్","iast":"param","meaning":"supreme"},{"te":"ధామ","iast":"dhāma","meaning":"light; abode"},{"te":"పవిత్రమ్","iast":"pavitram","meaning":"purifier"},{"te":"పరమమ్","iast":"paramam","meaning":"highest"},{"te":"భవాన్","iast":"bhavān","meaning":"you, respectfully"},{"te":"పురుషమ్","iast":"puruṣam","meaning":"the Person; the divine being"},{"te":"శాశ్వతమ్","iast":"śāśvatam","meaning":"eternal"},{"te":"దివ్యమ్","iast":"divyam","meaning":"divine"},{"te":"ఆది దేవమ్","iast":"ādi-devam","meaning":"the primal God"},{"te":"అజమ్","iast":"ajam","meaning":"unborn"},{"te":"విభుమ్","iast":"vibhum","meaning":"present everywhere"}],"summary":"Arjuna responds to Kṛṣṇa by calling him the supreme Brahman and praising him as eternal, unborn, and present everywhere. The next verse invokes the sages who describe him in these terms.","tatparyam":"“నువ్వే పరబ్రహ్మం, పరమజ్యోతివి, అత్యంత పవిత్రుడివి. నువ్వు శాశ్వతుడైన దివ్య పురుషుడివి, ఆదిదేవుడివి. నీకు పుట్టుక లేదు, నువ్వు అంతటా ఉన్నావు” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.","note":"Dhāma can mean “light” or “abode.” In 8.21 Kṛṣṇa calls the destination from which there is no return his highest abode."},{"id":"bg10-13","num":13,"meter":"Anuṣṭubh","lines":[{"te":"ఆహుస్త్వామృషయః సర్వే దేవర్షిర్నారదస్తథా","iast":"āhustvāmṛṣayaḥ sarve devarṣirnāradastathā","meaning":"…that is how all the sages describe you, as does Nārada, the divine sage."},{"te":"అసితో దేవలో వ్యాసః స్వయం చైవ బ్రవీషి మే","iast":"asito devalo vyāsaḥ svayaṁ caiva bravīṣi me","meaning":"Asita Devala and Vyāsa say so too, and you yourself tell me the same."}],"words":[{"te":"ఆహుః","iast":"āhuḥ","meaning":"they say; they call"},{"te":"త్వామ్","iast":"tvām","meaning":"you"},{"te":"ఋషయః","iast":"ṛṣayaḥ","meaning":"the sages"},{"te":"సర్వే","iast":"sarve","meaning":"all"},{"te":"దేవ ఋషిః","iast":"deva-ṛṣiḥ","meaning":"a celestial sage"},{"te":"నారదః","iast":"nāradaḥ","meaning":"Nārada, a celestial sage"},{"te":"తథా","iast":"tathā","meaning":"likewise; as well"},{"te":"అసితః","iast":"asitaḥ","meaning":"Asita, the first part of the name Asita Devala"},{"te":"దేవలః","iast":"devalaḥ","meaning":"Devala, also known as Asita Devala"},{"te":"వ్యాసః","iast":"vyāsaḥ","meaning":"Vyāsa, the sage traditionally credited with the Mahābhārata"},{"te":"స్వయమ్","iast":"svayam","meaning":"yourself"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"బ్రవీషి","iast":"bravīṣi","meaning":"you say"},{"te":"మే","iast":"me","meaning":"to me"}],"summary":"Arjuna appeals to the testimony of the sages, naming Nārada, Asita Devala, and Vyāsa. He adds that the titles he has just used agree with what Kṛṣṇa himself tells him.","tatparyam":"“ఋషులందరూ నిన్ను ఇలాగే వర్ణిస్తారు. దేవర్షి నారదుడు, అసిత దేవలుడు, వ్యాసుడు కూడా నీ గురించి ఇదే చెప్పారు. ఇప్పుడు నువ్వే స్వయంగా నాకు ఇదే చెబుతున్నావు” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.","note":"The Mahābhārata calls one sage Asita Devala in the story of Jaigīṣavya. Śaṅkara and Rāmānuja list Asita and Devala separately in this verse."},{"id":"bg10-14","num":14,"meter":"Anuṣṭubh","lines":[{"te":"సర్వమేతదృతం మన్యే యన్మాం వదసి కేశవ","iast":"sarvametadṛtaṁ manye yanmāṁ vadasi keśava","meaning":"I take everything you tell me, O Keśava (Kṛṣṇa), to be true."},{"te":"న హి తే భగవన్ వ్యక్తిం విదుర్దేవా న దానవాః","iast":"na hi te bhagavan vyaktiṁ vidurdevā na dānavāḥ","meaning":"For neither the gods nor the Dānavas know how you manifest yourself, O Lord."}],"words":[{"te":"సర్వమ్","iast":"sarvam","meaning":"all"},{"te":"ఏతత్","iast":"etat","meaning":"this"},{"te":"ఋతమ్","iast":"ṛtam","meaning":"true; truth"},{"te":"మన్యే","iast":"manye","meaning":"I take to be; I consider"},{"te":"యత్","iast":"yat","meaning":"what; that which"},{"te":"మామ్","iast":"mām","meaning":"me; to me"},{"te":"వదసి","iast":"vadasi","meaning":"you tell"},{"te":"కేశవ","iast":"keśava","meaning":"O Keśava, a name of Kṛṣṇa"},{"te":"న","iast":"na","meaning":"not"},{"te":"హి","iast":"hi","meaning":"for; indeed"},{"te":"తే","iast":"te","meaning":"your"},{"te":"భగవన్","iast":"bhagavan","meaning":"O Lord"},{"te":"వ్యక్తిమ్","iast":"vyaktim","meaning":"manifestation; coming into view"},{"te":"విదుః","iast":"viduḥ","meaning":"they know"},{"te":"దేవాః","iast":"devāḥ","meaning":"the gods"},{"te":"న","iast":"na","meaning":"nor"},{"te":"దానవాః","iast":"dānavāḥ","meaning":"the Dānavas, descendants of Danu"}],"summary":"Arjuna accepts Kṛṣṇa’s words as true. He acknowledges that neither the gods nor the Dānavas know how Kṛṣṇa manifests himself, leading into his appeal to Kṛṣṇa’s own knowledge.","tatparyam":"“కృష్ణా, నువ్వు నాకు చెబుతున్నదంతా నిజమని నమ్ముతున్నాను. నువ్వు ఎలా వ్యక్తమవుతావో దేవతలకూ దానవులకూ తెలియదు” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.","note":"The Dānavas are a group of asuras named for their ancestor Danu. Arjuna’s reference to the gods’ lack of knowledge echoes Kṛṣṇa’s words in 10.2."},{"id":"bg10-15","num":15,"meter":"Anuṣṭubh","lines":[{"te":"స్వయమేవాత్మనాత్మానం వేత్థ త్వం పురుషోత్తమ","iast":"svayamevātmanātmānaṁ vettha tvaṁ puruṣottama","meaning":"You alone, O Puruṣottama (Kṛṣṇa), know your own nature through your own understanding…"},{"te":"భూతభావన భూతేశ దేవదేవ జగత్పతే","iast":"bhūtabhāvana bhūteśa devadeva jagatpate","meaning":"…O creator of beings, Lord of beings, God of gods, and Lord of the world."}],"words":[{"te":"స్వయమ్","iast":"svayam","meaning":"yourself"},{"te":"ఏవ","iast":"eva","meaning":"alone; indeed"},{"te":"ఆత్మనా","iast":"ātmanā","meaning":"by yourself"},{"te":"ఆత్మానమ్","iast":"ātmānam","meaning":"yourself"},{"te":"వేత్థ","iast":"vettha","meaning":"you know"},{"te":"త్వమ్","iast":"tvam","meaning":"you"},{"te":"పురుష ఉత్తమ","iast":"puruṣa-uttama","meaning":"O highest Person, Kṛṣṇa"},{"te":"భూత భావన","iast":"bhūta-bhāvana","meaning":"O creator of beings"},{"te":"భూత ఈశ","iast":"bhūta-īśa","meaning":"O Lord of beings"},{"te":"దేవ దేవ","iast":"deva-deva","meaning":"O God of gods"},{"te":"జగత్ పతే","iast":"jagat-pate","meaning":"O Lord of the world"}],"summary":"Arjuna says that only Kṛṣṇa knows his own nature fully. He addresses him as the source and Lord of beings, preparing to ask Kṛṣṇa himself to describe his divine manifestations.","tatparyam":"“పురుషోత్తముడివైన కృష్ణా, నీ స్వరూపం నీకు మాత్రమే తెలుసు. జీవులను పుట్టించేదీ వాటిని పాలించేదీ నువ్వే. నువ్వు దేవతలకు దేవుడివి, ఈ జగత్తంతటికీ ప్రభువువి” అని అర్జునుడు అంటున్నాడు.","note":"Puruṣottama joins puruṣa, “person,” and uttama, “highest.” The title returns in 15.18, where Kṛṣṇa explains why he is called by it."},{"id":"bg10-16","num":16,"meter":"Anuṣṭubh","lines":[{"te":"వక్తుమర్హస్యశేషేణ దివ్యా హ్యాత్మవిభూతయః","iast":"vaktumarhasyaśeṣeṇa divyā hyātmavibhūtayaḥ","meaning":"Please tell me in full of your own divine glories…"},{"te":"యాభిర్విభూతిభిర్లోకానిమాంస్త్వం వ్యాప్య తిష్ఠసి","iast":"yābhirvibhūtibhirlokānimāṁstvaṁ vyāpya tiṣṭhasi","meaning":"…through which you pervade these worlds and remain present."}],"words":[{"te":"వక్తుమ్","iast":"vaktum","meaning":"to tell; to describe"},{"te":"అర్హసి","iast":"arhasi","meaning":"you should; please"},{"te":"అశేషేణ","iast":"aśeṣeṇa","meaning":"in full; without leaving anything out"},{"te":"దివ్యాః","iast":"divyāḥ","meaning":"divine"},{"te":"హి","iast":"hi","meaning":"for; indeed"},{"te":"ఆత్మ విభూతయః","iast":"ātma-vibhūtayaḥ","meaning":"your own manifestations"},{"te":"యాభిః","iast":"yābhiḥ","meaning":"by which"},{"te":"విభూతిభిః","iast":"vibhūtibhiḥ","meaning":"by the manifestations"},{"te":"లోకాన్","iast":"lokān","meaning":"the worlds"},{"te":"ఇమాన్","iast":"imān","meaning":"these"},{"te":"త్వమ్","iast":"tvam","meaning":"you"},{"te":"వ్యాప్య","iast":"vyāpya","meaning":"having pervaded"},{"te":"తిష్ఠసి","iast":"tiṣṭhasi","meaning":"you stand; you remain"}],"summary":"Arjuna asks Kṛṣṇa to describe in full the divine manifestations through which he pervades the worlds. His request turns the praise of the preceding verses into a question about how Kṛṣṇa is present.","tatparyam":"“కృష్ణా, ఈ లోకాలన్నిటా నువ్వు ఏ దివ్య విభూతుల ద్వారా వ్యాపించి ఉన్నావో వాటన్నిటినీ నాకు వివరించు” అని అర్జునుడు అడుగుతున్నాడు.","note":"Vibhūti here means a distinctive manifestation of divine power. Kṛṣṇa returns to this term in 10.41, where he links exceptional splendor and power to his own radiance."},{"id":"bg10-17","num":17,"meter":"Anuṣṭubh","lines":[{"te":"కథం విద్యామహం యోగింస్త్వాం సదా పరిచింతయన్","iast":"kathaṁ vidyāmahaṁ yogiṁstvāṁ sadā paricintayan","meaning":"How may I know you, O master of yoga (Kṛṣṇa), as I continually reflect on you?"},{"te":"కేషు కేషు చ భావేషు చింత్యోఽసి భగవన్మయా","iast":"keṣu keṣu ca bhāveṣu cintyo'si bhagavanmayā","meaning":"And in which forms should I contemplate you, O Lord?"}],"words":[{"te":"కథమ్","iast":"katham","meaning":"how"},{"te":"విద్యామ్","iast":"vidyām","meaning":"may I know"},{"te":"అహమ్","iast":"aham","meaning":"I (Arjuna)"},{"te":"యోగిన్","iast":"yogin","meaning":"O master of yoga, Kṛṣṇa"},{"te":"త్వామ్","iast":"tvām","meaning":"you"},{"te":"సదా","iast":"sadā","meaning":"always"},{"te":"పరిచింతయన్","iast":"paricintayan","meaning":"reflecting on; contemplating"},{"te":"కేషు","iast":"keṣu","meaning":"in which"},{"te":"కేషు","iast":"keṣu","meaning":"in which, repeated to ask for examples"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"భావేషు","iast":"bhāveṣu","meaning":"in forms; in manifestations"},{"te":"చింత్యః","iast":"cintyaḥ","meaning":"to be contemplated"},{"te":"అసి","iast":"asi","meaning":"you are"},{"te":"భగవన్","iast":"bhagavan","meaning":"O Lord"},{"te":"మయా","iast":"mayā","meaning":"by me"}],"summary":"Arjuna asks how he can come to know Kṛṣṇa through constant contemplation. He wants to know which particular forms he can think of when he turns his mind to Kṛṣṇa.","tatparyam":"“యోగివైన కృష్ణా, నిన్ను ఎప్పుడూ తలచుకుంటూ నీ స్వరూపాన్ని ఎలా తెలుసుకోగలను? ఏయే రూపాల్లో నిన్ను ధ్యానించాలి?” అని అర్జునుడు అడుగుతున్నాడు.","note":"In the chant, yogin joins tvām as yogiṁs tvām. The s is part of the sandhi. In the second line, repeating keṣu asks “in which particular forms?”"},{"id":"bg10-18","num":18,"meter":"Anuṣṭubh","lines":[{"te":"విస్తరేణాత్మనో యోగం విభూతిం చ జనార్దన","iast":"vistareṇātmano yogaṁ vibhūtiṁ ca janārdana","meaning":"In detail, O Janārdana (Kṛṣṇa), of your own power and manifestations…"},{"te":"భూయః కథయ తృప్తిర్హి శృణ్వతో నాస్తి మేఽమృతమ్","iast":"bhūyaḥ kathaya tṛptirhi śṛṇvato nāsti me'mṛtam","meaning":"…tell me again, for I never have enough of hearing this nectar."}],"words":[{"te":"విస్తరేణ","iast":"vistareṇa","meaning":"in detail"},{"te":"ఆత్మనః","iast":"ātmanaḥ","meaning":"of yourself; your own"},{"te":"యోగమ్","iast":"yogam","meaning":"power to manifest"},{"te":"విభూతిమ్","iast":"vibhūtim","meaning":"manifestation; divine glory"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"జనార్దన","iast":"janārdana","meaning":"O Janārdana, a name of Kṛṣṇa"},{"te":"భూయః","iast":"bhūyaḥ","meaning":"again; further"},{"te":"కథయ","iast":"kathaya","meaning":"tell; describe"},{"te":"తృప్తిః","iast":"tṛptiḥ","meaning":"satisfaction; having had enough"},{"te":"హి","iast":"hi","meaning":"for; indeed"},{"te":"శృణ్వతః","iast":"śṛṇvataḥ","meaning":"as I listen"},{"te":"న","iast":"na","meaning":"not"},{"te":"అస్తి","iast":"asti","meaning":"there is"},{"te":"మే","iast":"me","meaning":"for me"},{"te":"అమృతమ్","iast":"amṛtam","meaning":"nectar, here Kṛṣṇa’s words"}],"summary":"Arjuna asks to hear more about Kṛṣṇa’s power and manifestations, this time in detail. He likens the teaching to nectar and says that he never has enough of it.","tatparyam":"“కృష్ణా, నీ శక్తి గురించి, నీ విభూతుల గురించి ఇంకాస్త వివరంగా చెప్పు. అమృతంలాంటి నీ మాటలు ఎంత విన్నా నాకు ఇంకా వినాలనిపిస్తోంది” అని అర్జునుడు శ్రీకృష్ణుడిని అడుగుతున్నాడు.","note":"Amṛta is the nectar of immortality. Arjuna uses it as an image for Kṛṣṇa’s words, describing the experience of listening in terms of taste."},{"id":"bg10-19","num":19,"meter":"Anuṣṭubh","lines":[{"speaker":"bhagavan","te":"హంత తే కథయిష్యామి దివ్యా హ్యాత్మవిభూతయః","iast":"hanta te kathayiṣyāmi divyā hyātmavibhūtayaḥ","meaning":"Well then, I will tell you of my own divine glories…"},{"te":"ప్రాధాన్యతః కురుశ్రేష్ఠ నాస్త్యంతో విస్తరస్య మే","iast":"prādhānyataḥ kuruśreṣṭha nāstyanto vistarasya me","meaning":"…the foremost of them, O best of the Kurus (Arjuna), for there is no end to their extent."}],"words":[{"te":"హంత","iast":"hanta","meaning":"well then"},{"te":"తే","iast":"te","meaning":"to you"},{"te":"కథయిష్యామి","iast":"kathayiṣyāmi","meaning":"I will tell"},{"te":"దివ్యాః","iast":"divyāḥ","meaning":"divine"},{"te":"హి","iast":"hi","meaning":"indeed; for"},{"te":"ఆత్మ విభూతయః","iast":"ātma-vibhūtayaḥ","meaning":"my own manifestations"},{"te":"ప్రాధాన్యతః","iast":"prādhānyataḥ","meaning":"taking the foremost ones"},{"te":"కురు శ్రేష్ఠ","iast":"kuru-śreṣṭha","meaning":"O best of the Kurus, Arjuna"},{"te":"న","iast":"na","meaning":"not"},{"te":"అస్తి","iast":"asti","meaning":"there is"},{"te":"అంతః","iast":"antaḥ","meaning":"an end"},{"te":"విస్తరస్య","iast":"vistarasya","meaning":"to the extent"},{"te":"మే","iast":"me","meaning":"of mine"}],"summary":"Kṛṣṇa agrees to describe his divine manifestations. He chooses the foremost examples in answer to Arjuna’s request, explaining that his manifestations have no end.","tatparyam":"“సరే అర్జునా, నా దివ్యమైన విభూతుల్లో ముఖ్యమైన వాటిని నీకు చెబుతాను. నా విభూతులకు అంతు లేదు” అని శ్రీకృష్ణుడు జవాబిస్తాడు.","note":"Arjuna asked for a full account in 10.16. The word prādhānyataḥ signals a selection of the foremost examples, a point Kṛṣṇa returns to in 10.40."},{"id":"bg10-20","num":20,"meter":"Anuṣṭubh","lines":[{"te":"అహమాత్మా గుడాకేశ సర్వభూతాశయస్థితః","iast":"ahamātmā guḍākeśa sarvabhūtāśayasthitaḥ","meaning":"I am the Self, O Guḍākeśa (Arjuna), dwelling in the hearts of all beings."},{"te":"అహమాదిశ్చ మధ్యం చ భూతానామంత ఏవ చ","iast":"ahamādiśca madhyaṁ ca bhūtānāmanta eva ca","meaning":"I am the beginning, the middle, and the end of beings."}],"words":[{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఆత్మా","iast":"ātmā","meaning":"the Self"},{"te":"గుడాకేశ","iast":"guḍākeśa","meaning":"O conqueror of sleep, Arjuna"},{"te":"సర్వ భూత ఆశయ స్థితః","iast":"sarva-bhūta-āśaya-sthitaḥ","meaning":"dwelling in the hearts of all beings"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఆదిః","iast":"ādiḥ","meaning":"the beginning"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"మధ్యమ్","iast":"madhyam","meaning":"the middle"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"భూతానామ్","iast":"bhūtānām","meaning":"of beings"},{"te":"అంతః","iast":"antaḥ","meaning":"the end"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"చ","iast":"ca","meaning":"and"}],"summary":"Kṛṣṇa begins with the Self dwelling within all beings. He identifies himself with their beginning, middle, and end before naming particular manifestations in the world.","tatparyam":"“అర్జునా, జీవులందరి హృదయాల్లో ఉండే ఆత్మను నేనే. వాటి పుట్టుక, జీవనం, అంతం కూడా నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Guḍākeśa, traditionally understood as “conqueror of sleep,” also names Arjuna in 1.24, just after he asks Kṛṣṇa to place the chariot between the armies."},{"id":"bg10-21","num":21,"meter":"Anuṣṭubh","lines":[{"te":"ఆదిత్యానామహం విష్ణుర్జ్యోతిషాం రవిరంశుమాన్","iast":"ādityānāmahaṁ viṣṇurjyotiṣāṁ raviraṁśumān","meaning":"Among the Ādityas I am Viṣṇu, and among luminaries I am the radiant sun."},{"te":"మరీచిర్మరుతామస్మి నక్షత్రాణామహం శశీ","iast":"marīcirmarutāmasmi nakṣatrāṇāmahaṁ śaśī","meaning":"Among the Maruts I am Marīci, and among the constellations I am the moon."}],"words":[{"te":"ఆదిత్యానామ్","iast":"ādityānām","meaning":"among the Ādityas, the gods descended from Aditi"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"విష్ణుః","iast":"viṣṇuḥ","meaning":"Viṣṇu, one of the Ādityas"},{"te":"జ్యోతిషామ్","iast":"jyotiṣām","meaning":"among luminaries"},{"te":"రవిః","iast":"raviḥ","meaning":"the sun"},{"te":"అంశుమాన్","iast":"aṁśumān","meaning":"radiant; bearing rays"},{"te":"మరీచిః","iast":"marīciḥ","meaning":"Marīci, a deity among the Maruts"},{"te":"మరుతామ్","iast":"marutām","meaning":"among the Maruts, gods of wind and storm"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"నక్షత్రాణామ్","iast":"nakṣatrāṇām","meaning":"among the lunar constellations"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"శశీ","iast":"śaśī","meaning":"the moon"}],"summary":"Kṛṣṇa begins naming specific manifestations in response to Arjuna’s question about what to contemplate. He points to Viṣṇu among the Ādityas, Marīci among the Maruts, and the light of the sun and moon.","tatparyam":"“ఆదిత్యుల్లో నేనే విష్ణువుని. వెలుగునిచ్చేవాటిలో కిరణాలు వెదజల్లే సూర్యుణ్ని నేనే. మరుత్తుల్లో మరీచిని, నక్షత్రాల్లో చంద్రుణ్ని నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"The nakṣatras mark divisions along the moon’s path. Rāmānuja takes the phrase here to mean that the moon presides over the constellations."},{"id":"bg10-22","num":22,"meter":"Anuṣṭubh","lines":[{"te":"వేదానాం సామవేదోఽస్మి దేవానామస్మి వాసవః","iast":"vedānāṁ sāmavedo'smi devānāmasmi vāsavaḥ","meaning":"Among the Vedas I am the Sāma Veda, and among the gods I am Vāsava (Indra)."},{"te":"ఇంద్రియాణాం మనశ్చాస్మి భూతానామస్మి చేతనా","iast":"indriyāṇāṁ manaścāsmi bhūtānāmasmi cetanā","meaning":"Among the senses I am the mind, and in living beings I am awareness."}],"words":[{"te":"వేదానామ్","iast":"vedānām","meaning":"among the Vedas"},{"te":"సామ వేదః","iast":"sāma-vedaḥ","meaning":"the Sāma Veda, the Veda of chants"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"దేవానామ్","iast":"devānām","meaning":"among the gods"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"వాసవః","iast":"vāsavaḥ","meaning":"Vāsava, a name of Indra, king of the gods"},{"te":"ఇంద్రియాణామ్","iast":"indriyāṇām","meaning":"among the senses"},{"te":"మనః","iast":"manaḥ","meaning":"the mind"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"భూతానామ్","iast":"bhūtānām","meaning":"in living beings"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"చేతనా","iast":"cetanā","meaning":"awareness; consciousness"}],"summary":"Kṛṣṇa continues his list with the Sāma Veda and Indra, then turns to capacities closer to Arjuna’s own experience. He names the mind among the senses and awareness in living beings.","tatparyam":"వేదాల్లో సామవేదాన్నీ, దేవతల్లో ఇంద్రుణ్నీ నేనేనని శ్రీకృష్ణుడు చెబుతున్నాడు. ఇంద్రియాల్లో మనస్సు, జీవుల్లో చైతన్యం కూడా తన విభూతులని అంటున్నాడు.","note":"The Sāma Veda is especially associated with melodies sung in Vedic ritual. The Gītā also groups the mind with the senses in 15.7."},{"id":"bg10-23","num":23,"meter":"Anuṣṭubh","lines":[{"te":"రుద్రాణాం శంకరశ్చాస్మి విత్తేశో యక్షరక్షసామ్","iast":"rudrāṇāṁ śaṅkaraścāsmi vitteśo yakṣarakṣasām","meaning":"Among the Rudras I am Śaṅkara (Śiva), and among the Yakṣas and Rakṣasas I am the lord of wealth (Kubera)."},{"te":"వసూనాం పావకశ్చాస్మి మేరుః శిఖరిణామహమ్","iast":"vasūnāṁ pāvakaścāsmi meruḥ śikhariṇāmaham","meaning":"Among the Vasus I am Pāvaka (Agni), and among mountains with peaks I am Meru."}],"words":[{"te":"రుద్రాణామ్","iast":"rudrāṇām","meaning":"among the Rudras, a group of deities"},{"te":"శంకరః","iast":"śaṅkaraḥ","meaning":"Śaṅkara, a name of Śiva among the Rudras"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"విత్త ఈశః","iast":"vitta-īśaḥ","meaning":"Kubera, the lord of wealth"},{"te":"యక్ష రక్షసామ్","iast":"yakṣa-rakṣasām","meaning":"among Yakṣas and Rakṣasas, two classes of beings"},{"te":"వసూనామ్","iast":"vasūnām","meaning":"among the Vasus, a group of eight deities"},{"te":"పావకః","iast":"pāvakaḥ","meaning":"Pāvaka, a name of Agni, the fire god"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"మేరుః","iast":"meruḥ","meaning":"Meru, the sacred mountain"},{"te":"శిఖరిణామ్","iast":"śikhariṇām","meaning":"among mountains with peaks"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"}],"summary":"Kṛṣṇa names Śaṅkara, Kubera, and Agni as examples among distinct groups of beings. He places Meru alongside them as the outstanding example among mountains with peaks.","tatparyam":"“రుద్రుల్లో శంకరుణ్ని, యక్షుల్లోనూ రాక్షసుల్లోనూ ధనానికి అధిపతైన కుబేరుణ్ని నేనే. వసువుల్లో అగ్నిని, శిఖరాలున్న పర్వతాల్లో మేరుపర్వతాన్ని కూడా నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Vitteśa combines vitta, “wealth,” with īśa, “lord,” and identifies Kubera by his role. Pāvaka, an epithet of Agni, carries the sense of “purifier.”"},{"id":"bg10-24","num":24,"meter":"Anuṣṭubh","lines":[{"te":"పురోధసాం చ ముఖ్యం మాం విద్ధి పార్థ బృహస్పతిమ్","iast":"purodhasāṁ ca mukhyaṁ māṁ viddhi pārtha bṛhaspatim","meaning":"O Pārtha (Arjuna), know me as Bṛhaspati, the chief of royal priests."},{"te":"సేనానీనామహం స్కందః సరసామస్మి సాగరః","iast":"senānīnāmahaṁ skandaḥ sarasāmasmi sāgaraḥ","meaning":"Among commanders I am Skanda, and among bodies of water I am the ocean."}],"words":[{"te":"పురోధసామ్","iast":"purodhasām","meaning":"among royal priests"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"ముఖ్యమ్","iast":"mukhyam","meaning":"the chief; foremost"},{"te":"మామ్","iast":"mām","meaning":"me"},{"te":"విద్ధి","iast":"viddhi","meaning":"know; recognize"},{"te":"పార్థ","iast":"pārtha","meaning":"O Pārtha, son of Pṛthā (Arjuna)"},{"te":"బృహస్పతిమ్","iast":"bṛhaspatim","meaning":"Bṛhaspati, Indra’s priest"},{"te":"సేనానీనామ్","iast":"senānīnām","meaning":"among commanders"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"స్కందః","iast":"skandaḥ","meaning":"Skanda, commander of the gods’ army"},{"te":"సరసామ్","iast":"sarasām","meaning":"among bodies of water"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"సాగరః","iast":"sāgaraḥ","meaning":"the ocean"}],"summary":"Kṛṣṇa names Bṛhaspati and Skanda as examples from royal ritual and military command. He adds the ocean as an example drawn from the natural world.","tatparyam":"“అర్జునా, రాజపురోహితుల్లో అగ్రగణ్యుడైన బృహస్పతిని నేనేనని తెలుసుకో. సేనాధిపతుల్లో నేనే కుమారస్వామిని, జలాశయాల్లో నేనే సముద్రాన్ని” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Pārtha means “son of Pṛthā,” another name for Arjuna’s mother, Kuntī. Bṛhaspati serves Indra as priest, and Skanda leads the gods’ army."},{"id":"bg10-25","num":25,"meter":"Anuṣṭubh","lines":[{"te":"మహర్షీణాం భృగురహం గిరామస్మ్యేకమక్షరమ్","iast":"maharṣīṇāṁ bhṛgurahaṁ girāmasmyekamakṣaram","meaning":"Among the great sages I am Bhṛgu, and among utterances I am the single syllable (oṁ)."},{"te":"యజ్ఞానాం జపయజ్ఞోఽస్మి స్థావరాణాం హిమాలయః","iast":"yajñānāṁ japayajño'smi sthāvarāṇāṁ himālayaḥ","meaning":"Among sacrifices I am the sacrifice of recitation, and among immovable things I am the Himalayas."}],"words":[{"te":"మహా ఋషీణామ్","iast":"mahā-ṛṣīṇām","meaning":"among the great sages"},{"te":"భృగుః","iast":"bhṛguḥ","meaning":"Bhṛgu, a great seer"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"గిరామ్","iast":"girām","meaning":"among utterances"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"ఏకమ్","iast":"ekam","meaning":"one; single"},{"te":"అక్షరమ్","iast":"akṣaram","meaning":"syllable, here oṁ"},{"te":"యజ్ఞానామ్","iast":"yajñānām","meaning":"among sacrifices"},{"te":"జప యజ్ఞః","iast":"japa-yajñaḥ","meaning":"the sacrifice of repeated recitation"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"స్థావరాణామ్","iast":"sthāvarāṇām","meaning":"among immovable things"},{"te":"హిమ ఆలయః","iast":"hima-ālayaḥ","meaning":"the Himalayas, literally the abode of snow"}],"summary":"Kṛṣṇa brings together the sage Bhṛgu, the single syllable oṁ, the sacrifice of recitation, and the Himalayas. Sacred sound and a mountain range both furnish examples of his presence.","tatparyam":"“మహర్షుల్లో భృగువును, పలికే శబ్దాల్లో ఒక్క అక్షరం గల ఓంకారాన్ని నేనే. యజ్ఞాల్లో జపయజ్ఞాన్ని, కదలని వాటిలో హిమాలయాన్ని నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Japa means repeating a sacred utterance. Calling it a yajña treats the recitation itself as an offering. Compare 8.13, where the Gītā explicitly names oṁ as a single syllable."},{"id":"bg10-26","num":26,"meter":"Anuṣṭubh","lines":[{"te":"అశ్వత్థః సర్వవృక్షాణాం దేవర్షీణాం చ నారదః","iast":"aśvatthaḥ sarvavṛkṣāṇāṁ devarṣīṇāṁ ca nāradaḥ","meaning":"Among all trees I am the sacred fig, and among celestial sages I am Nārada."},{"te":"గంధర్వాణాం చిత్రరథః సిద్ధానాం కపిలో మునిః","iast":"gandharvāṇāṁ citrarathaḥ siddhānāṁ kapilo muniḥ","meaning":"Among Gandharvas I am Citraratha, and among accomplished beings I am the sage Kapila."}],"words":[{"te":"అశ్వత్థః","iast":"aśvatthaḥ","meaning":"the sacred fig tree; peepal"},{"te":"సర్వ వృక్షాణామ్","iast":"sarva-vṛkṣāṇām","meaning":"among all trees"},{"te":"దేవ ఋషీణామ్","iast":"deva-ṛṣīṇām","meaning":"among celestial sages"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"నారదః","iast":"nāradaḥ","meaning":"Nārada, a celestial sage"},{"te":"గంధర్వాణామ్","iast":"gandharvāṇām","meaning":"among the Gandharvas, heavenly musicians"},{"te":"చిత్ర రథః","iast":"citra-rathaḥ","meaning":"Citraratha, a leader of the Gandharvas"},{"te":"సిద్ధానామ్","iast":"siddhānām","meaning":"among those who have attained perfection"},{"te":"కపిలః","iast":"kapilaḥ","meaning":"Kapila, a sage counted among the siddhas"},{"te":"మునిః","iast":"muniḥ","meaning":"sage; contemplative"}],"summary":"The list turns from the sacred fig tree to figures known for different roles. Kṛṣṇa names Nārada among celestial sages, Citraratha among heavenly musicians, and Kapila among accomplished beings.","tatparyam":"చెట్లన్నిటిలో రావిచెట్టు, దేవర్షుల్లో నారదుడు తన విభూతులని శ్రీకృష్ణుడు చెబుతున్నాడు. గంధర్వుల్లో చిత్రరథుడు, సిద్ధుల్లో కపిలముని కూడా తన విభూతులే.","note":"Nārada has already appeared in 10.13, where Arjuna cites him among the sages who affirm Kṛṣṇa’s account. The word siddha refers to someone who has attained perfection."},{"id":"bg10-27","num":27,"meter":"Anuṣṭubh","lines":[{"te":"ఉచ్చైఃశ్రవసమశ్వానాం విద్ధి మామమృతోద్భవమ్","iast":"uccaiḥśravasamaśvānāṁ viddhi māmamṛtodbhavam","meaning":"Among horses, know me as Uccaiḥśravas, born when the ocean was churned for nectar…"},{"te":"ఐరావతం గజేంద్రాణాం నరాణాం చ నరాధిపమ్","iast":"airāvataṁ gajendrāṇāṁ narāṇāṁ ca narādhipam","meaning":"…among mighty elephants, as Airāvata, and among human beings, as the king."}],"words":[{"te":"ఉచ్చైః శ్రవసమ్","iast":"uccaiḥ-śravasam","meaning":"Uccaiḥśravas, the celestial horse"},{"te":"అశ్వానామ్","iast":"aśvānām","meaning":"among horses"},{"te":"విద్ధి","iast":"viddhi","meaning":"know; recognize"},{"te":"మామ్","iast":"mām","meaning":"me"},{"te":"అమృత ఉద్భవమ్","iast":"amṛta-udbhavam","meaning":"born at the churning for nectar"},{"te":"ఐరావతమ్","iast":"airāvatam","meaning":"Airāvata, Indra’s elephant"},{"te":"గజ ఇంద్రాణామ్","iast":"gaja-indrāṇām","meaning":"among mighty elephants"},{"te":"నరాణామ్","iast":"narāṇām","meaning":"among human beings"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"నర అధిపమ్","iast":"nara-adhipam","meaning":"the king; ruler of people"}],"summary":"Kṛṣṇa asks Arjuna to recognize him in the horse Uccaiḥśravas, the elephant Airāvata, and the human king. The horse’s birth recalls the story of the churning of the ocean for nectar.","tatparyam":"“గుర్రాల్లో అమృతంతో పాటు పుట్టిన ఉచ్చైశ్రవాన్ని నేనేనని తెలుసుకో. గజరాజుల్లో ఐరావతాన్ని, మనుషుల్లో రాజును నేనే” అని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.","note":"Amṛtodbhava here means “born at the churning for nectar.” It describes Uccaiḥśravas in the first line. Rāmānuja also applies it to Airāvata in the second."},{"id":"bg10-28","num":28,"meter":"Anuṣṭubh","lines":[{"te":"ఆయుధానామహం వజ్రం ధేనూనామస్మి కామధుక్","iast":"āyudhānāmahaṁ vajraṁ dhenūnāmasmi kāmadhuk","meaning":"Among weapons I am the thunderbolt, and among cows I am the wish-granting cow (Kāmadhenu)."},{"te":"ప్రజనశ్చాస్మి కందర్పః సర్పాణామస్మి వాసుకిః","iast":"prajanaścāsmi kandarpaḥ sarpāṇāmasmi vāsukiḥ","meaning":"I am Kandarpa (Kāma), who brings about procreation, and among serpents I am Vāsuki."}],"words":[{"te":"ఆయుధానామ్","iast":"āyudhānām","meaning":"among weapons"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"వజ్రమ్","iast":"vajram","meaning":"the thunderbolt, Indra’s weapon"},{"te":"ధేనూనామ్","iast":"dhenūnām","meaning":"among cows that give milk"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"కామ ధుక్","iast":"kāma-dhuk","meaning":"Kāmadhenu, the wish-granting cow"},{"te":"ప్రజనః","iast":"prajanaḥ","meaning":"one who brings about procreation"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"కందర్పః","iast":"kandarpaḥ","meaning":"Kandarpa, the god of love and desire"},{"te":"సర్పాణామ్","iast":"sarpāṇām","meaning":"among serpents"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"వాసుకిః","iast":"vāsukiḥ","meaning":"Vāsuki, a serpent king"}],"summary":"Kṛṣṇa names Indra’s thunderbolt, the wish-granting cow, Kandarpa, and Vāsuki. The examples range from the force of a weapon to the desire through which living beings reproduce.","tatparyam":"ఆయుధాల్లో వజ్రాయుధం, ఆవుల్లో కామధేనువు తన విభూతులని శ్రీకృష్ణుడు చెబుతున్నాడు. సంతానం కలగడానికి కారణమైన మన్మథుడు, సర్పాల్లో వాసుకి కూడా తన విభూతులే.","note":"In kāmadhuk, kāma means “wish” and dhuk comes from a verb for milking. The name evokes a cow who yields whatever one desires."},{"id":"bg10-29","num":29,"meter":"Anuṣṭubh","lines":[{"te":"అనంతశ్చాస్మి నాగానాం వరుణో యాదసామహమ్","iast":"anantaścāsmi nāgānāṁ varuṇo yādasāmaham","meaning":"Among the Nāgas I am Ananta, and among beings of the waters I am Varuṇa."},{"te":"పితౄణామర్యమా చాస్మి యమః సంయమతామహమ్","iast":"pitṝṇāmaryamā cāsmi yamaḥ saṁyamatāmaham","meaning":"Among the departed ancestors I am Aryaman, and among those who restrain I am Yama."}],"words":[{"te":"అనంతః","iast":"anantaḥ","meaning":"Ananta, also called Śeṣa, a king of the Nāgas"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"నాగానామ్","iast":"nāgānām","meaning":"among Nāgas, serpent beings"},{"te":"వరుణః","iast":"varuṇaḥ","meaning":"Varuṇa, lord of the waters"},{"te":"యాదసామ్","iast":"yādasām","meaning":"among beings of the waters"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"పితౄణామ్","iast":"pitṝṇām","meaning":"among the departed ancestors"},{"te":"అర్యమా","iast":"aryamā","meaning":"Aryaman, ruler of the departed ancestors"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"యమః","iast":"yamaḥ","meaning":"Yama, ruler of the dead"},{"te":"సంయమతామ్","iast":"saṁyamatām","meaning":"among those who restrain or discipline"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"}],"summary":"Kṛṣṇa names Ananta among the Nāgas, Varuṇa among beings of the waters, Aryaman among the ancestors, and Yama among those who restrain. Ananta follows Vāsuki, named among serpents in the preceding verse.","tatparyam":"“నాగుల్లో అనంతుడైన ఆదిశేషుణ్ని, జలచరాల్లో వరుణుణ్ని నేనే. పితృదేవతల్లో అర్యముణ్ని, అదుపు చేసేవారిలో యముణ్ని కూడా నేనే” అని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.","note":"The word pitṝṇām refers to departed ancestors. When chanting it, give the long vowel ṝ a syllable of its own in pi-tṝ-ṇām."},{"id":"bg10-30","num":30,"meter":"Anuṣṭubh","lines":[{"te":"ప్రహ్లాదశ్చాస్మి దైత్యానాం కాలః కలయతామహమ్","iast":"prahlādaścāsmi daityānāṁ kālaḥ kalayatāmaham","meaning":"Among the Daityas I am Prahlāda, and among those who reckon I am time."},{"te":"మృగాణాం చ మృగేంద్రోఽహం వైనతేయశ్చ పక్షిణామ్","iast":"mṛgāṇāṁ ca mṛgendro'haṁ vainateyaśca pakṣiṇām","meaning":"Among wild beasts I am the lion, and among birds I am Vainateya (Garuḍa)."}],"words":[{"te":"ప్రహ్లాదః","iast":"prahlādaḥ","meaning":"Prahlāda, the Daitya known for devotion to Viṣṇu"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"దైత్యానామ్","iast":"daityānām","meaning":"among the Daityas, descendants of Diti"},{"te":"కాలః","iast":"kālaḥ","meaning":"time"},{"te":"కలయతామ్","iast":"kalayatām","meaning":"among those who reckon or count"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"మృగాణామ్","iast":"mṛgāṇām","meaning":"among wild beasts"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"మృగ ఇంద్రః","iast":"mṛga-indraḥ","meaning":"lord of beasts; the lion"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"వైనతేయః","iast":"vainateyaḥ","meaning":"Vainateya, Garuḍa, son of Vinatā"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"పక్షిణామ్","iast":"pakṣiṇām","meaning":"among birds"}],"summary":"Kṛṣṇa includes Prahlāda among the Daityas and time among those who reckon. He then turns to the animal world, naming the lion among beasts and Garuḍa among birds.","tatparyam":"దైత్యుల్లో ప్రహ్లాదుడు, లెక్కగట్టేవారిలో కాలం తన విభూతులని శ్రీకృష్ణుడు చెబుతున్నాడు. అడవి జంతువుల్లో సింహం, పక్షుల్లో గరుత్మంతుడు కూడా తన విభూతులే.","note":"Vainateya identifies Garuḍa by his mother, Vinatā. The word mṛgendra is literally “lord of beasts,” traditionally understood here as the lion."},{"id":"bg10-31","num":31,"meter":"Anuṣṭubh","lines":[{"te":"పవనః పవతామస్మి రామః శస్త్రభృతామహమ్","iast":"pavanaḥ pavatāmasmi rāmaḥ śastrabhṛtāmaham","meaning":"Among purifiers I am the wind, and among those who bear weapons I am Rāma."},{"te":"ఝషాణాం మకరశ్చాస్మి స్రోతసామస్మి జాహ్నవీ","iast":"jhaṣāṇāṁ makaraścāsmi srotasāmasmi jāhnavī","meaning":"Among aquatic creatures I am the makara, and among flowing waters I am Jāhnavī (the Gaṅgā)."}],"words":[{"te":"పవనః","iast":"pavanaḥ","meaning":"the wind"},{"te":"పవతామ్","iast":"pavatām","meaning":"among purifiers"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"రామః","iast":"rāmaḥ","meaning":"Rāma, son of Daśaratha and hero of the Rāmāyaṇa"},{"te":"శస్త్ర భృతామ్","iast":"śastra-bhṛtām","meaning":"among those who bear weapons"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఝషాణామ్","iast":"jhaṣāṇām","meaning":"among fish and other aquatic creatures"},{"te":"మకరః","iast":"makaraḥ","meaning":"makara, a great aquatic creature"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"స్రోతసామ్","iast":"srotasām","meaning":"among flowing waters; rivers"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"జాహ్నవీ","iast":"jāhnavī","meaning":"Jāhnavī, the Gaṅgā river"}],"summary":"Kṛṣṇa continues with the wind and the warrior Rāma, then gives two examples from the waters. He names the makara among aquatic creatures and the Gaṅgā among rivers.","tatparyam":"శుద్ధి చేసేవాటిలో గాలిని, ఆయుధాలు ధరించేవారిలో శ్రీరాముణ్ని నేనేనని శ్రీకృష్ణుడు చెబుతున్నాడు. జలచరాల్లో మకరం, నదుల్లో గంగ కూడా తన విభూతులే.","note":"Śaṅkara identifies Rāma as Daśaratha’s son, and Śrīdhara also allows Paraśurāma. The name Jāhnavī recalls the Rāmāyaṇa’s story of Jahnu swallowing and releasing the Gaṅgā."},{"id":"bg10-32","num":32,"meter":"Anuṣṭubh","lines":[{"te":"సర్గాణామాదిరంతశ్చ మధ్యం చైవాహమర్జున","iast":"sargāṇāmādirantaśca madhyaṁ caivāhamarjuna","meaning":"O Arjuna, I am the beginning, the end, and the middle of all creation."},{"te":"అధ్యాత్మవిద్యా విద్యానాం వాదః ప్రవదతామహమ్","iast":"adhyātmavidyā vidyānāṁ vādaḥ pravadatāmaham","meaning":"Among branches of knowledge I am knowledge of the Self, and among those who debate I am reasoned discussion."}],"words":[{"te":"సర్గాణామ్","iast":"sargāṇām","meaning":"of all that is created"},{"te":"ఆదిః","iast":"ādiḥ","meaning":"the beginning"},{"te":"అంతః","iast":"antaḥ","meaning":"the end"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"మధ్యమ్","iast":"madhyam","meaning":"the middle"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"అర్జున","iast":"arjuna","meaning":"O Arjuna"},{"te":"అధ్యాత్మ విద్యా","iast":"adhyātma-vidyā","meaning":"knowledge of the Self"},{"te":"విద్యానామ్","iast":"vidyānām","meaning":"among branches of knowledge"},{"te":"వాదః","iast":"vādaḥ","meaning":"reasoned discussion aimed at finding the truth"},{"te":"ప్రవదతామ్","iast":"pravadatām","meaning":"among those who debate"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"}],"summary":"Kṛṣṇa returns to the pattern of beginning, middle, and end, applying it to all creation. He then names knowledge of the Self and reasoned discussion as glories within learning and debate.","tatparyam":"“అర్జునా, సృష్టికి ఆది, అంతం, మధ్య దశ అన్నీ నేనే. విద్యల్లో ఆత్మను తెలుసుకునే విద్య నేనే. చర్చల్లో నిజాన్ని తెలుసుకోవడానికి చేసే వాదం నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"Vāda here is a discussion aimed at establishing what is true. It is a technical term in Indian theories of debate, where the aim can also be to win or to refute an opponent."},{"id":"bg10-33","num":33,"meter":"Anuṣṭubh","lines":[{"te":"అక్షరాణామకారోఽస్మి ద్వంద్వః సామాసికస్య చ","iast":"akṣarāṇāmakāro'smi dvandvaḥ sāmāsikasya ca","meaning":"Among letters I am “a,” and among compounds I am the dvandva."},{"te":"అహమేవాక్షయః కాలో ధాతాహం విశ్వతోముఖః","iast":"ahamevākṣayaḥ kālo dhātāhaṁ viśvatomukhaḥ","meaning":"I am inexhaustible time, and I am the ordainer whose face looks in every direction."}],"words":[{"te":"అక్షరాణామ్","iast":"akṣarāṇām","meaning":"among letters or speech sounds"},{"te":"అ కారః","iast":"a-kāraḥ","meaning":"the short vowel “a,” as at the start of akṣara"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"ద్వంద్వః","iast":"dvandvaḥ","meaning":"a coordinate compound joining terms with “and”"},{"te":"సామాసికస్య","iast":"sāmāsikasya","meaning":"among the set of compounds"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"అక్షయః","iast":"akṣayaḥ","meaning":"inexhaustible; imperishable"},{"te":"కాలః","iast":"kālaḥ","meaning":"time"},{"te":"ధాతా","iast":"dhātā","meaning":"the ordainer; the one who establishes"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"విశ్వతః ముఖః","iast":"viśvataḥ-mukhaḥ","meaning":"facing in all directions"}],"summary":"Kṛṣṇa points to the letter “a” and the dvandva compound from the world of language. He also identifies himself with time that never runs out and with the ordainer who faces every direction.","tatparyam":"“అక్షరాల్లో ‘అ’ అనే అక్షరాన్ని, సమాసాల్లో ద్వంద్వ సమాసాన్ని నేనే. ఎప్పటికీ తరిగిపోని కాలాన్ని, అన్ని వైపులా చూసే విధాతను కూడా నేనే” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"A dvandva joins terms on equal footing, as in “mother and father.” Śaṅkara reads dhātā as the dispenser of the results of actions, while Rāmānuja identifies him with the four-faced creator Brahmā."},{"id":"bg10-34","num":34,"meter":"Anuṣṭubh","lines":[{"te":"మృత్యుః సర్వహరశ్చాహముద్భవశ్చ భవిష్యతామ్","iast":"mṛtyuḥ sarvaharaścāhamudbhavaśca bhaviṣyatām","meaning":"I am death that takes everything away, and I am the source of what is yet to come."},{"te":"కీర్తిః శ్రీర్వాక్చ నారీణాం స్మృతిర్మేధా ధృతిః క్షమా","iast":"kīrtiḥ śrīrvākca nārīṇāṁ smṛtirmedhā dhṛtiḥ kṣamā","meaning":"Among women I am fame, prosperity, speech, memory, intelligence, steadfastness, and forbearance."}],"words":[{"te":"మృత్యుః","iast":"mṛtyuḥ","meaning":"death"},{"te":"సర్వ హరః","iast":"sarva-haraḥ","meaning":"taking everything away"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఉద్భవః","iast":"udbhavaḥ","meaning":"the origin; coming into being"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"భవిష్యతామ్","iast":"bhaviṣyatām","meaning":"of those yet to come into being"},{"te":"కీర్తిః","iast":"kīrtiḥ","meaning":"fame; good reputation"},{"te":"శ్రీః","iast":"śrīḥ","meaning":"prosperity; splendour"},{"te":"వాక్","iast":"vāk","meaning":"speech"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"నారీణామ్","iast":"nārīṇām","meaning":"among women"},{"te":"స్మృతిః","iast":"smṛtiḥ","meaning":"memory"},{"te":"మేధా","iast":"medhā","meaning":"intelligence; understanding"},{"te":"ధృతిః","iast":"dhṛtiḥ","meaning":"steadfastness; resolve"},{"te":"క్షమా","iast":"kṣamā","meaning":"forbearance; forgiveness"}],"summary":"Kṛṣṇa names both the death that takes everything and the coming into being of what lies ahead. He then names seven qualities among women, from fame and prosperity to steadfastness and forbearance.","tatparyam":"అన్నిటినీ తీసుకుపోయే మరణం తానేనని, ఇక పుట్టబోయేవాటికి మూలమూ తానేనని శ్రీకృష్ణుడు చెబుతున్నాడు. స్త్రీల్లో కీర్తి, ఐశ్వర్యం, వాక్కు, జ్ఞాపకశక్తి, మేధస్సు, నిలకడ, ఓర్పు కూడా తన విభూతులని అంటున్నాడు.","note":"All seven qualities in the second line have feminine names in Sanskrit. The last, kṣamā or “forbearance,” also appears in 10.4 among the qualities Kṛṣṇa says arise from him."},{"id":"bg10-35","num":35,"meter":"Anuṣṭubh","lines":[{"te":"బృహత్సామ తథా సామ్నాం గాయత్రీ ఛందసామహమ్","iast":"bṛhatsāma tathā sāmnāṁ gāyatrī chandasāmaham","meaning":"Among Sāman chants I am the Bṛhat Sāman, and among metres I am Gāyatrī."},{"te":"మాసానాం మార్గశీర్షోఽహమృతూనాం కుసుమాకరః","iast":"māsānāṁ mārgaśīrṣo'hamṛtūnāṁ kusumākaraḥ","meaning":"Among months I am Mārgaśīrṣa, and among seasons I am spring."}],"words":[{"te":"బృహత్ సామ","iast":"bṛhat-sāma","meaning":"Bṛhat Sāman, a prominent Vedic chant"},{"te":"తథా","iast":"tathā","meaning":"likewise; also"},{"te":"సామ్నామ్","iast":"sāmnām","meaning":"among Sāman chants"},{"te":"గాయత్రీ","iast":"gāyatrī","meaning":"Gāyatrī, a Vedic metre"},{"te":"ఛందసామ్","iast":"chandasām","meaning":"among metres"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"మాసానామ్","iast":"māsānām","meaning":"among months"},{"te":"మార్గశీర్షః","iast":"mārgaśīrṣaḥ","meaning":"Mārgaśīrṣa, a month in the traditional calendar"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఋతూనామ్","iast":"ṛtūnām","meaning":"among seasons"},{"te":"కుసుమ ఆకరః","iast":"kusuma-ākaraḥ","meaning":"spring; the season of flowers"}],"summary":"Kṛṣṇa names the Bṛhat Sāman chant and Gāyatrī metre, returning to the sacred sound of earlier verses. He then draws examples from the calendar and the seasons, naming Mārgaśīrṣa and spring.","tatparyam":"సామగానాల్లో బృహత్సామాన్ని, ఛందస్సుల్లో గాయత్రీ ఛందస్సును నేనేనని శ్రీకృష్ణుడు చెబుతున్నాడు. నెలల్లో మార్గశిర మాసం, ఋతువుల్లో వసంతం కూడా తన విభూతులే.","note":"The standard Gāyatrī metre has three units of eight syllables each. Kusumākara is a name for spring that evokes the abundance of blossoms."},{"id":"bg10-36","num":36,"meter":"Anuṣṭubh","lines":[{"te":"ద్యూతం ఛలయతామస్మి తేజస్తేజస్వినామహమ్","iast":"dyūtaṁ chalayatāmasmi tejastejasvināmaham","meaning":"Among those who deceive I am gambling, and I am the brilliance of the brilliant."},{"te":"జయోఽస్మి వ్యవసాయోఽస్మి సత్త్వం సత్త్వవతామహమ్","iast":"jayo'smi vyavasāyo'smi sattvaṁ sattvavatāmaham","meaning":"I am victory, I am resolve, and I am the goodness of those endowed with sattva."}],"words":[{"te":"ద్యూతమ్","iast":"dyūtam","meaning":"gambling, especially with dice"},{"te":"ఛలయతామ్","iast":"chalayatām","meaning":"among those who deceive"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"తేజః","iast":"tejaḥ","meaning":"brilliance; radiance"},{"te":"తేజస్వినామ్","iast":"tejasvinām","meaning":"of those who are brilliant"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"జయః","iast":"jayaḥ","meaning":"victory"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"వ్యవసాయః","iast":"vyavasāyaḥ","meaning":"resolve; determination"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"సత్త్వమ్","iast":"sattvam","meaning":"goodness; the quality of sattva"},{"te":"సత్త్వవతామ్","iast":"sattvavatām","meaning":"of those endowed with sattva"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"}],"summary":"The catalogue includes gambling as a means of deception, alongside brilliance, victory, resolve, and goodness. Kṛṣṇa’s examples now include activities and qualities seen in human conduct.","tatparyam":"మోసం చేసేవాళ్ల జూదం, తేజోవంతుల తేజస్సు తానేనని శ్రీకృష్ణుడు చెబుతున్నాడు. గెలుపూ దృఢసంకల్పమూ తానేనని, సత్త్వగుణం ఉన్నవాళ్లలో ఆ గుణమూ తానేనని అంటున్నాడు.","note":"Dyūta includes gambling with dice. Śaṅkara understands sattva here as the guṇa associated with clarity and goodness, while Rāmānuja reads it as greatness of spirit."},{"id":"bg10-37","num":37,"meter":"Anuṣṭubh","lines":[{"te":"వృష్ణీనాం వాసుదేవోఽస్మి పాండవానాం ధనంజయః","iast":"vṛṣṇīnāṁ vāsudevo'smi pāṇḍavānāṁ dhanañjayaḥ","meaning":"Among the Vṛṣṇis I am Vāsudeva (Kṛṣṇa), and among the Pāṇḍavas I am Dhanañjaya (Arjuna)."},{"te":"మునీనామప్యహం వ్యాసః కవీనాముశనా కవిః","iast":"munīnāmapyahaṁ vyāsaḥ kavīnāmuśanā kaviḥ","meaning":"Among sages, too, I am Vyāsa, and among poets I am Uśanā the seer."}],"words":[{"te":"వృష్ణీనామ్","iast":"vṛṣṇīnām","meaning":"among the Vṛṣṇis, Kṛṣṇa’s clan"},{"te":"వాసుదేవః","iast":"vāsudevaḥ","meaning":"Vāsudeva, Kṛṣṇa as the son of Vasudeva"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"పాండవానామ్","iast":"pāṇḍavānām","meaning":"among the Pāṇḍavas, the sons of Pāṇḍu"},{"te":"ధనంజయః","iast":"dhanañjayaḥ","meaning":"Dhanañjaya, a name of Arjuna"},{"te":"మునీనామ్","iast":"munīnām","meaning":"among sages"},{"te":"అపి","iast":"api","meaning":"also; too"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"వ్యాసః","iast":"vyāsaḥ","meaning":"Vyāsa, the sage traditionally credited with the Mahābhārata"},{"te":"కవీనామ్","iast":"kavīnām","meaning":"among seers; among wise poets"},{"te":"ఉశనా","iast":"uśanā","meaning":"Uśanā, also called Śukra, teacher of the Asuras"},{"te":"కవిః","iast":"kaviḥ","meaning":"the seer; one who sees deeply"}],"summary":"The list comes close to the conversation itself when Kṛṣṇa names himself among the Vṛṣṇis and Arjuna among the Pāṇḍavas. He also names Vyāsa among sages and Uśanā among seers.","tatparyam":"వృష్ణి వంశంలో వసుదేవుడి కుమారుడైన వాసుదేవుడు తానేనని శ్రీకృష్ణుడు చెబుతున్నాడు. పాండవుల్లో అర్జునుడు, మునుల్లో వ్యాసుడు, దూరదృష్టి గలవారిలో శుక్రాచార్యుడు కూడా తన విభూతులని అంటున్నాడు.","note":"The initial vowel in Vāsudeva is long. The name means “son of Vasudeva,” whose name begins with a short vowel. Dhanañjaya means “winner of wealth.”"},{"id":"bg10-38","num":38,"meter":"Anuṣṭubh","lines":[{"te":"దండో దమయతామస్మి నీతిరస్మి జిగీషతామ్","iast":"daṇḍo damayatāmasmi nītirasmi jigīṣatām","meaning":"Among those who enforce discipline I am punishment, and among those who seek victory I am strategy."},{"te":"మౌనం చైవాస్మి గుహ్యానాం జ్ఞానం జ్ఞానవతామహమ్","iast":"maunaṁ caivāsmi guhyānāṁ jñānaṁ jñānavatāmaham","meaning":"Among things to be kept secret I am silence, and in those who know I am knowledge."}],"words":[{"te":"దండః","iast":"daṇḍaḥ","meaning":"the rod of discipline; punishment"},{"te":"దమయతామ్","iast":"damayatām","meaning":"among those who enforce discipline"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"నీతిః","iast":"nītiḥ","meaning":"strategy; policy"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"జిగీషతామ్","iast":"jigīṣatām","meaning":"among those who seek victory"},{"te":"మౌనమ్","iast":"maunam","meaning":"silence"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"అస్మి","iast":"asmi","meaning":"I am"},{"te":"గుహ్యానామ్","iast":"guhyānām","meaning":"among things to be kept secret"},{"te":"జ్ఞానమ్","iast":"jñānam","meaning":"knowledge"},{"te":"జ్ఞానవతామ్","iast":"jñānavatām","meaning":"in those who possess knowledge"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"}],"summary":"Kṛṣṇa names punishment and strategy in settings where people exercise discipline or seek victory. He then names silence in the keeping of secrets and knowledge in those who possess it.","tatparyam":"క్రమం తప్పినవారిని అదుపు చేసేందుకు విధించే శిక్షను నేనేనని శ్రీకృష్ణుడు చెబుతున్నాడు. గెలవాలనుకునేవారి వ్యూహం, రహస్యాలను కాపాడే మౌనం, జ్ఞానుల జ్ఞానం కూడా తానేనని అంటున్నాడు.","note":"Daṇḍa literally means a staff or rod and here stands for punishment. Nīti has the sense of practical strategy here because it is paired with the wish to win."},{"id":"bg10-39","num":39,"meter":"Anuṣṭubh","lines":[{"te":"యచ్చాపి సర్వభూతానాం బీజం తదహమర్జున","iast":"yaccāpi sarvabhūtānāṁ bījaṁ tadahamarjuna","meaning":"And whatever is the seed of all beings, O Arjuna, I am that."},{"te":"న తదస్తి వినా యత్స్యాన్మయా భూతం చరాచరమ్","iast":"na tadasti vinā yatsyānmayā bhūtaṁ carācaram","meaning":"There is no being, moving or still, that could exist without me."}],"words":[{"te":"యత్","iast":"yat","meaning":"whatever"},{"te":"చ","iast":"ca","meaning":"and"},{"te":"అపి","iast":"api","meaning":"also; too"},{"te":"సర్వ భూతానామ్","iast":"sarva-bhūtānām","meaning":"of all beings"},{"te":"బీజమ్","iast":"bījam","meaning":"the seed; the source"},{"te":"తత్","iast":"tat","meaning":"that"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"అర్జున","iast":"arjuna","meaning":"O Arjuna"},{"te":"న","iast":"na","meaning":"not; no"},{"te":"తత్","iast":"tat","meaning":"that"},{"te":"అస్తి","iast":"asti","meaning":"exists; there is"},{"te":"వినా","iast":"vinā","meaning":"without"},{"te":"యత్","iast":"yat","meaning":"that which"},{"te":"స్యాత్","iast":"syāt","meaning":"could be; could exist"},{"te":"మయా","iast":"mayā","meaning":"me, with the word “without”"},{"te":"భూతమ్","iast":"bhūtam","meaning":"a being"},{"te":"చర అచరమ్","iast":"cara-acaram","meaning":"moving or still"}],"summary":"Kṛṣṇa widens the focus from particular examples to all beings, calling himself their seed. He tells Arjuna that everything, whether moving or still, depends on him for its existence.","tatparyam":"“అర్జునా, జీవులన్నిటికీ మూలమైన బీజాన్ని నేనే. కదిలేదైనా, కదలనిదైనా, ఏదీ నేను లేకుండా ఉండదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.","note":"The image of a seed points to what gives rise to something. The verse returns to 10.8, where Kṛṣṇa says that everything has its origin in him."},{"id":"bg10-40","num":40,"meter":"Anuṣṭubh","lines":[{"te":"నాంతోఽస్తి మమ దివ్యానాం విభూతీనాం పరంతప","iast":"nānto'sti mama divyānāṁ vibhūtīnāṁ parantapa","meaning":"There is no end to my divine glories, O Parantapa (Arjuna)."},{"te":"ఏష తూద్దేశతః ప్రోక్తో విభూతేర్విస్తరో మయా","iast":"eṣa tūddeśataḥ prokto vibhūtervistaro mayā","meaning":"But I have described the extent of my glory only in outline."}],"words":[{"te":"న","iast":"na","meaning":"not; no"},{"te":"అంతః","iast":"antaḥ","meaning":"end; limit"},{"te":"అస్తి","iast":"asti","meaning":"there is"},{"te":"మమ","iast":"mama","meaning":"my"},{"te":"దివ్యానామ్","iast":"divyānām","meaning":"divine"},{"te":"విభూతీనామ్","iast":"vibhūtīnām","meaning":"of the glories; of the manifestations"},{"te":"పరమ్ తప","iast":"param-tapa","meaning":"O scorcher of foes (Arjuna)"},{"te":"ఏషః","iast":"eṣaḥ","meaning":"this"},{"te":"తు","iast":"tu","meaning":"but"},{"te":"ఉద్దేశతః","iast":"uddeśataḥ","meaning":"by way of examples; in outline"},{"te":"ప్రోక్తః","iast":"proktaḥ","meaning":"has been described"},{"te":"విభూతేః","iast":"vibhūteḥ","meaning":"of the glory; of the manifestation"},{"te":"విస్తరః","iast":"vistaraḥ","meaning":"the extent; the wide range"},{"te":"మయా","iast":"mayā","meaning":"by me"}],"summary":"Kṛṣṇa brings his catalogue to a close by saying that his divine manifestations have no end. The examples he has given offer Arjuna an outline of their range.","tatparyam":"“అర్జునా, నా దివ్య విభూతులకు అంతం లేదు. నా వైభవం ఎంత విస్తారంగా ఉందో తెలియడానికి కొన్ని ఉదాహరణలు మాత్రమే చెప్పాను” అని శ్రీకృష్ణుడు అంటున్నాడు.","note":"Uddeśataḥ means “in outline” or “by way of examples.” It recalls 10.19, where Kṛṣṇa agrees to name the principal glories because their extent has no end."},{"id":"bg10-41","num":41,"meter":"Anuṣṭubh","lines":[{"te":"యద్యద్విభూతిమత్సత్త్వం శ్రీమదూర్జితమేవ వా","iast":"yadyadvibhūtimatsattvaṁ śrīmadūrjitameva vā","meaning":"Whatever has glory, radiance, or power…"},{"te":"తత్తదేవావగచ్ఛ త్వం మమ తేజోంఽశసంభవమ్","iast":"tattadevāvagaccha tvaṁ mama tejoṁ'śasambhavam","meaning":"…understand that each such thing arises from a spark of my splendour."}],"words":[{"te":"యత్","iast":"yat","meaning":"whatever"},{"te":"యత్","iast":"yat","meaning":"repeated to mean “whatever there may be”"},{"te":"విభూతిమత్","iast":"vibhūtimat","meaning":"endowed with glory"},{"te":"సత్త్వమ్","iast":"sattvam","meaning":"a being; a thing"},{"te":"శ్రీమత్","iast":"śrīmat","meaning":"radiant; endowed with splendour"},{"te":"ఊర్జితమ్","iast":"ūrjitam","meaning":"powerful; vigorous"},{"te":"ఏవ","iast":"eva","meaning":"indeed"},{"te":"వా","iast":"vā","meaning":"or"},{"te":"తత్","iast":"tat","meaning":"that"},{"te":"తత్","iast":"tat","meaning":"repeated to mean “each such thing”"},{"te":"ఏవ","iast":"eva","meaning":"just; precisely"},{"te":"అవగచ్ఛ","iast":"avagaccha","meaning":"understand; recognize"},{"te":"త్వమ్","iast":"tvam","meaning":"you"},{"te":"మమ","iast":"mama","meaning":"my"},{"te":"తేజస్ అంశ సంభవమ్","iast":"tejas-aṁśa-sambhavam","meaning":"arising from a spark of splendour"}],"summary":"Kṛṣṇa gives Arjuna a way to recognize his presence beyond the examples already named. Whatever displays glory, radiance, or power arises from a spark of his splendour.","tatparyam":"వైభవం గానీ, శోభ గానీ, బలం గానీ ఉన్నది ఏదైనా తన తేజస్సులోని ఒక రవ్వ నుంచి వెలువడిందేనని తెలుసుకోమని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.","note":"The paired repetitions yad yad and tat tat mean “whatever” and “each such thing.” Here sattvam means a being or thing in which the listed qualities appear."},{"id":"bg10-42","num":42,"meter":"Anuṣṭubh","lines":[{"te":"అథవా బహునైతేన కిం జ్ఞాతేన తవార్జున","iast":"athavā bahunaitena kiṁ jñātena tavārjuna","meaning":"Or, Arjuna, what use is all this detailed knowledge to you?"},{"te":"విష్టభ్యాహమిదం కృత్స్నమేకాంశేన స్థితో జగత్","iast":"viṣṭabhyāhamidaṁ kṛtsnamekāṁśena sthito jagat","meaning":"I remain, sustaining this entire universe with a single fraction of myself."}],"words":[{"te":"అథ","iast":"atha","meaning":"now; then"},{"te":"వా","iast":"vā","meaning":"or"},{"te":"బహునా","iast":"bahunā","meaning":"with so much"},{"te":"ఏతేన","iast":"etena","meaning":"with this"},{"te":"కిమ్","iast":"kim","meaning":"what use"},{"te":"జ్ఞాతేన","iast":"jñātena","meaning":"by knowing; with what is known"},{"te":"తవ","iast":"tava","meaning":"to you; for you"},{"te":"అర్జున","iast":"arjuna","meaning":"O Arjuna"},{"te":"విష్టభ్య","iast":"viṣṭabhya","meaning":"sustaining; holding up"},{"te":"అహమ్","iast":"aham","meaning":"I (Kṛṣṇa)"},{"te":"ఇదమ్","iast":"idam","meaning":"this"},{"te":"కృత్స్నమ్","iast":"kṛtsnam","meaning":"entire; whole"},{"te":"ఏక అంశేన","iast":"eka-aṁśena","meaning":"with a single portion"},{"te":"స్థితః","iast":"sthitaḥ","meaning":"standing; remaining"},{"te":"జగత్","iast":"jagat","meaning":"the universe"}],"summary":"Kṛṣṇa closes the chapter by asking Arjuna what he gains from knowing so many examples. He brings them together in one statement about the whole universe, which he sustains with a single fraction of himself.","tatparyam":"“అర్జునా, ఇన్ని వివరాలు తెలుసుకోవడం నీకెందుకు? నాలోని ఒక్క భాగంతోనే ఈ విశ్వమంతటినీ నిలిపి ఉంచుతున్నాను” అని శ్రీకృష్ణుడు అంటున్నాడు.","note":"Ekāṁśena means “with a single portion.” In 11.7, Kṛṣṇa invites Arjuna to see the whole world gathered in his body."}];
+/* Line timings in seconds within the audio file. One [start, end] per line, in order; "X uvāca" belongs to the line it introduces. */
+const AUDIO = {"src":"audio/bg10.m4a","lines":{"bg10-01":[[0.0,12.03],[12.03,21.04]],"bg10-02":[[21.04,28.56],[28.56,37.19]],"bg10-03":[[37.19,45.03],[45.03,53.3]],"bg10-04":[[53.3,61.83],[61.83,70.51]],"bg10-05":[[70.51,78.5],[78.5,87.09]],"bg10-06":[[87.09,94.6],[94.6,104.23]],"bg10-07":[[104.23,112.32],[112.32,119.81]],"bg10-08":[[119.81,128.46],[128.46,136.98]],"bg10-09":[[136.98,145.04],[145.04,152.0]],"bg10-10":[[152.0,161.07],[161.07,169.09]],"bg10-11":[[169.09,177.51],[177.51,186.58]],"bg10-12":[[186.58,196.82],[196.82,204.79]],"bg10-13":[[204.79,213.0],[213.0,221.26]],"bg10-14":[[221.26,228.6],[228.6,237.11]],"bg10-15":[[237.11,244.77],[244.77,252.62]],"bg10-16":[[252.62,260.5],[260.5,269.73]],"bg10-17":[[269.73,277.55],[277.55,284.29]],"bg10-18":[[284.29,292.42],[292.42,300.34]],"bg10-19":[[300.34,311.34],[311.34,319.61]],"bg10-20":[[319.61,327.03],[327.03,334.9]],"bg10-21":[[334.9,343.0],[343.0,351.0]],"bg10-22":[[351.0,359.39],[359.39,368.22]],"bg10-23":[[368.22,376.74],[376.74,384.05]],"bg10-24":[[384.05,392.54],[392.54,400.82]],"bg10-25":[[400.82,408.35],[408.35,415.98]],"bg10-26":[[415.98,425.02],[425.02,433.71]],"bg10-27":[[433.71,441.56],[441.56,449.91]],"bg10-28":[[449.91,457.98],[457.98,466.97]],"bg10-29":[[466.97,474.55],[474.55,482.84]],"bg10-30":[[482.84,491.01],[491.01,499.32]],"bg10-31":[[499.32,506.71],[506.71,515.21]],"bg10-32":[[515.21,522.83],[522.83,531.78]],"bg10-33":[[531.78,539.97],[539.97,548.38]],"bg10-34":[[548.38,556.09],[556.09,564.08]],"bg10-35":[[564.08,573.31],[573.31,582.37]],"bg10-36":[[582.37,589.96],[589.96,596.64]],"bg10-37":[[596.64,605.61],[605.61,614.09]],"bg10-38":[[614.09,621.55],[621.55,630.58]],"bg10-39":[[630.58,638.16],[638.16,646.55]],"bg10-40":[[646.55,654.05],[654.05,662.47]],"bg10-41":[[662.47,669.79],[669.79,677.88]],"bg10-42":[[677.88,684.99],[684.99,693.66]]},"colophon":[693.66,719.62]};
+
+const IN_FRAME = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+if (!IN_FRAME) document.documentElement.classList.add("standalone");
+const REDUCED_MOTION = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const CH = 10;
+const PARTS = [{"key":"source","from":1,"to":7,"te":"సర్వానికి మూలం","en":"Source of All","gist":"Even the gods don’t know"},{"key":"lamp","from":8,"to":11,"te":"జ్ఞాన దీపం","en":"The Lamp of Knowledge","gist":"I light it within"},{"key":"request","from":12,"to":18,"te":"అర్జునుడి ప్రార్థన","en":"Arjuna’s Request","gist":"Tell me your glories"},{"key":"glories","from":19,"to":30,"te":"విభూతులు","en":"My Glories","gist":"Among gods and sages"},{"key":"endless","from":31,"to":42,"te":"అనంత విభూతి","en":"Without End","gist":"A spark of my splendour"}];
+// An unnumbered verse (13.0, printed before 13.1 in many editions) opens the first scene.
+for (const v of DATA) v.section = (PARTS.find(p => v.num >= p.from && v.num <= p.to) || PARTS[0]).key;
+const verseLabel = v => v.unnumbered ? `Verse ${CH}.0, unnumbered` : `Verse ${CH}.${v.num}`;
+const BY_PART = Object.fromEntries(PARTS.map(p => [p.key, DATA.filter(v => v.section === p.key).sort((a, b) => a.num - b.num)]));
+const ALL = PARTS.flatMap(p => BY_PART[p.key]);
+
+/* Who is speaking. The verse text never names Duryodhana as a speaker; Sañjaya reports his words. */
+const SPEAKERS = {
+  dhritarashtra: { te: "ధృతరాష్ట్ర ఉవాచ", ia: "dhṛtarāṣṭra uvāca" },
+  sanjaya: { te: "సంజయ ఉవాచ", ia: "sañjaya uvāca" },
+  arjuna: { te: "అర్జున ఉవాచ", ia: "arjuna uvāca" },
+  bhagavan: { te: "శ్రీభగవానువాచ", ia: "śrībhagavānuvāca" },
+};
+const VOICES = [[1,"Kṛṣṇa teaches"],[12,"Arjuna praises and asks"],[19,"Kṛṣṇa teaches"]];
+const voiceOf = n => VOICES.filter(([from]) => from <= n).pop()[1];
+
+const store = (() => {
+  const KEY = "gita-10-learning-v1";
+  let mem = {};
+  try { mem = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { mem = {}; }
+  return {
+    get: () => mem,
+    save(obj) { mem = obj; try { localStorage.setItem(KEY, JSON.stringify(obj)); } catch (e) {} },
+  };
+})();
+
+const saved = store.get();
+const state = Object.assign({
+  part: PARTS[0].key, idx: 0, script: "both", mode: "read", meanings: true, rhythm: false, learned: {},
+}, saved);
+if (!BY_PART[state.part] || !BY_PART[state.part].length) state.part = PARTS.find(p => BY_PART[p.key].length)?.key || PARTS[0].key;
+state.idx = Math.min(state.idx, Math.max(0, (BY_PART[state.part] || []).length - 1));
+let revealed = new Set();
+
+function persist() {
+  const { part, idx, script, mode, meanings, rhythm, learned } = state;
+  store.save({ part, idx, script, mode, meanings, rhythm, learned });
+}
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* Telugu aksharas, for the Hints mode. */
+const TE_AKSHARA = /(?:[క-హ](?:్[క-హ])*(?:[ా-ౌౕౖ]|్(?![క-హ]))?|[అ-ఔౠౡ])[ఁ-ః]?|\S/gu;
+
+/* IAST syllables with weight (guru = long), for Hints and Long syllables. */
+const VOW = ["ai", "au", "ā", "ī", "ū", "ṝ", "ṛ", "ḷ", "e", "o", "a", "i", "u"];
+const LONG = new Set(["ā", "ī", "ū", "ṝ", "e", "o", "ai", "au"]);
+const ASP = ["kh", "gh", "ch", "jh", "ṭh", "ḍh", "th", "dh", "ph", "bh"];
+function tokenize(s) {
+  s = s.normalize("NFC");
+  const out = [];
+  let i = 0;
+  while (i < s.length) {
+    const rest = s.slice(i, i + 2).toLowerCase();
+    const v = VOW.find(x => rest.startsWith(x));
+    if (v) { out.push({ t: s.substr(i, v.length), k: "v", long: LONG.has(v) }); i += v.length; continue; }
+    const a = ASP.find(x => rest.startsWith(x));
+    if (a) { out.push({ t: s.substr(i, 2), k: "c" }); i += 2; continue; }
+    const ch = s[i];
+    if ("ṁḥṃ".includes(ch.toLowerCase())) out.push({ t: ch, k: "m" });
+    else if (/[a-zśṣṭḍṇñṅ]/i.test(ch)) out.push({ t: ch, k: "c" });
+    else out.push({ t: ch, k: "s" });
+    i += 1;
+  }
+  return out;
+}
+function syllabify(s) {
+  const toks = tokenize(s);
+  const nuclei = toks.map((t, i) => (t.k === "v" ? i : -1)).filter(i => i >= 0);
+  const syl = new Array(toks.length).fill(-1);
+  const guru = nuclei.map(i => toks[i].long);
+  nuclei.forEach((ni, j) => {
+    syl[ni] = j;
+    let k = ni + 1;
+    while (k < toks.length && toks[k].k === "m") { syl[k] = j; guru[j] = true; k++; }
+    const end = j + 1 < nuclei.length ? nuclei[j + 1] : toks.length;
+    const cons = [];
+    for (let x = k; x < end; x++) if (toks[x].k === "c") cons.push(x);
+    if (cons.length >= 2) guru[j] = true;
+    const last = j + 1 < nuclei.length ? cons.length - 1 : cons.length;
+    cons.forEach((x, n) => { syl[x] = n < last ? j : j + 1; });
+  });
+  for (let x = 0; x < toks.length && x < (nuclei[0] ?? 0); x++) if (toks[x].k === "c") syl[x] = 0;
+  return { toks, syl, guru, count: nuclei.length };
+}
+function rhythmHTML(line) {
+  const { toks, syl, guru } = syllabify(line);
+  let html = "", cur = null, buf = "";
+  const flush = () => { if (buf) html += cur === null ? esc(buf) : `<span class="${guru[cur] ? "g" : "l"}">${esc(buf)}</span>`; buf = ""; };
+  toks.forEach((t, i) => {
+    const id = syl[i] >= 0 ? syl[i] : null;
+    if (id !== cur) { flush(); cur = id; }
+    buf += t.t;
+  });
+  flush();
+  return html;
+}
+function hintTe(line) {
+  return line.split(/\s+/).map(w => {
+    const ak = w.match(TE_AKSHARA) || [w];
+    return esc(ak[0]) + (ak.length > 1 ? `<span class="dots">${"·".repeat(ak.length - 1)}</span>` : "");
+  }).join(" ");
+}
+function hintIa(line) {
+  return line.split(/\s+/).map(w => {
+    const { toks, count } = syllabify(w);
+    let end = toks.findIndex(t => t.k === "v");
+    if (end < 0) end = toks.length - 1;
+    while (end + 1 < toks.length && toks[end + 1].k === "m") end++;
+    const first = toks.slice(0, end + 1).map(t => t.t).join("");
+    return esc(first) + (count > 1 ? `<span class="dots">${"·".repeat(count - 1)}</span>` : "");
+  }).join(" ");
+}
+
+/* The sky continues from chapter 1: it dawns over the whole teaching, one slice per chapter. */
+const SKY = [[0,"#262640","#6e5866","#d08a62"],[0.1,"#1f2a5e","#c77d57","#ff9f4a"],[0.55,"#2c4f8e","#e9b27c","#ffd37a"],[1,"#2c4f8e","#e9b27c","#ffd37a"]];
+const SKY_SPAN = [0.47058823529411764,0.5294117647058824];
+const SUN = [[0,-14],[0.1,6],[0.55,70],[1,64]];
+const CHARIOT = [[0,"50%","down"]];
+const GLOW = [];
+const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const mix = (a, b, t) => "#" + hex(a).map((x, i) => Math.round(x + (hex(b)[i] - x) * t).toString(16).padStart(2, "0")).join("");
+function skyAt(p) {
+  let i = 0;
+  while (i < SKY.length - 2 && p > SKY[i + 1][0]) i++;
+  const [p0, ...a] = SKY[i], [p1, ...b] = SKY[i + 1];
+  const t = Math.min(1, Math.max(0, (p - p0) / (p1 - p0)));
+  return a.map((c, k) => mix(c, b[k], t));
+}
+function sunY(p) {
+  let i = 0;
+  while (i < SUN.length - 2 && p > SUN[i + 1][0]) i++;
+  const [p0, y0] = SUN[i], [p1, y1] = SUN[i + 1];
+  return Math.round(y0 + (y1 - y0) * Math.min(1, Math.max(0, (p - p0) / (p1 - p0))));
+}
+
+const $ = id => document.getElementById(id);
+const current = () => BY_PART[state.part][state.idx];
+const partInfo = key => PARTS.find(p => p.key === key);
+
+/* One player, loaded only when a line is requested. Keys are "<verse id>:<line index>" or "colophon". */
+const SPEAKER = '<path d="M8 4 4 7H1v6h3l4 3V4Z"/><path d="M11 7a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>';
+const STOP = '<rect x="5" y="5" width="10" height="10" rx="1"/>';
+let audio = null, playing = null, audioFrame = 0;
+function segment(key) {
+  if (key === "colophon") return AUDIO.colophon;
+  const [id, i] = key.split(":");
+  return AUDIO.lines[id]?.[+i];
+}
+function audioIcon(active) {
+  return `<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${active ? STOP : SPEAKER}</svg>`;
+}
+function audioButton(key, label) {
+  return `<button type="button" class="line-audio" data-audio="${key}" data-label="${label}" aria-label="Play ${label}" aria-pressed="false" aria-busy="false">${audioIcon(false)}</button>`;
+}
+function markAudio() {
+  document.querySelectorAll("[data-audio]").forEach(b => {
+    const active = !!playing && playing.key === b.dataset.audio;
+    b.setAttribute("aria-pressed", String(active));
+    b.setAttribute("aria-busy", String(active && playing.loading));
+    b.setAttribute("aria-label", `${active ? "Stop" : "Play"} ${b.dataset.label}`);
+    b.innerHTML = audioIcon(active);
+  });
+}
+function stopAudio() {
+  playing = null;
+  cancelAnimationFrame(audioFrame);
+  if (audio) { audio.pause(); audio.volume = 1; audio.muted = false; }
+  markAudio();
+}
+function watchAudio() {
+  if (!playing) return;
+  const t = audio.currentTime;
+  // Stay muted until the seek to the line has landed; the first tap starts playback before metadata exists.
+  const ready = !audio.seeking && t >= playing.start - .3 && audio.readyState >= 3;
+  audio.muted = !ready;
+  if (ready === playing.loading) { playing.loading = !ready; markAudio(); }
+  const left = playing.end - t;
+  if (ready && left <= 0) { stopAudio(); return; }
+  if (ready) audio.volume = Math.min(1, left / .12);
+  audioFrame = requestAnimationFrame(watchAudio);
+}
+function playSegment(key) {
+  if (playing && playing.key === key) { stopAudio(); return; }
+  stopAudio();
+  const timing = segment(key);
+  if (!timing) return;
+  const request = { key, start: timing[0], end: timing[1], loading: true };
+  playing = request;
+  markAudio();
+  if (!audio) {
+    audio = new Audio();
+    audio.preload = "none";
+    audio.src = AUDIO.src;
+    audio.addEventListener("error", stopAudio);
+    audio.addEventListener("ended", stopAudio);
+  }
+  const seek = () => { if (playing === request) audio.currentTime = request.start; };
+  if (audio.readyState >= 1) seek();
+  else audio.addEventListener("loadedmetadata", seek, { once: true });
+  // play() must run inside the tap itself, or iOS Safari refuses to start the audio.
+  audio.muted = true;
+  audio.volume = 1;
+  const started = audio.play();
+  if (started) started.catch(() => { if (playing === request) stopAudio(); });
+  audioFrame = requestAnimationFrame(watchAudio);
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) stopAudio(); });
+
+function renderParts() {
+  $("parts").style.setProperty("--part-cols", PARTS.length <= 4 ? PARTS.length : 3);
+  $("parts").innerHTML = PARTS.map(p => {
+    const verses = BY_PART[p.key];
+    const learned = verses.filter(v => state.learned[v.id]).length;
+    const sel = p.key === state.part;
+    return `<button type="button" class="part" role="tab" aria-selected="${sel}" data-part="${p.key}" ${verses.length ? "" : "disabled"}
+      aria-label="${p.en}, ${p.gist}, verses ${p.from} to ${p.to}, ${learned} of ${verses.length} learned">
+      <span class="p-top"><span class="p-te">${p.te}</span><span class="p-count">${learned}/${verses.length}</span></span>
+      <span class="p-en">${p.en}</span></button>`;
+  }).join("");
+}
+
+function renderChips() {
+  const strip = $("chips");
+  strip.innerHTML = BY_PART[state.part].map((v, i) =>
+    `<button type="button" class="chip${state.learned[v.id] ? " learned" : ""}" data-idx="${i}" aria-current="${i === state.idx}" aria-label="${verseLabel(v)}${state.learned[v.id] ? ", learned" : ""}">${v.num}</button>`
+  ).join("");
+  const chip = strip.querySelector('[aria-current="true"]');
+  if (chip && strip.scrollWidth > strip.clientWidth) {
+    strip.scrollTo({ left: chip.offsetLeft - strip.clientWidth / 2 + chip.offsetWidth / 2, behavior: REDUCED_MOTION ? "auto" : "smooth" });
+  }
+}
+
+function renderDock() {
+  const v = current(), g = ALL.indexOf(v);
+  $("dock-prev").disabled = g === 0;
+  $("dock-next").disabled = g === ALL.length - 1;
+  const main = $("dock-main");
+  const hidden = state.mode === "recall" ? firstHidden() : -1;
+  if (hidden >= 0) {
+    main.dataset.action = "reveal";
+    main.removeAttribute("aria-pressed");
+    main.textContent = `Reveal line ${hidden + 1}`;
+  } else {
+    const learned = !!state.learned[v.id];
+    main.dataset.action = "learn";
+    main.setAttribute("aria-pressed", String(learned));
+    main.textContent = learned ? "Learned ✓" : "Mark as learned";
+  }
+}
+
+function speakerHTML(key, showTe, showIa) {
+  const s = SPEAKERS[key];
+  if (!s) return "";
+  return `<div class="l-sp">${showTe ? `<span lang="sa-Telu">${s.te}</span>` : ""}${showIa ? `<span lang="sa-Latn">${s.ia}</span>` : ""}</div>`;
+}
+function lineHTML(line, i, v) {
+  const showTe = state.script !== "en", showIa = state.script !== "te";
+  const sp = line.speaker ? speakerHTML(line.speaker, showTe, showIa) : "";
+  if (state.mode === "recall" && !revealed.has(i)) {
+    return `<div class="line">${sp}<button type="button" class="recall" data-reveal="${i}">Say line ${i + 1} from memory, then tap to check${i === firstHidden() ? "<kbd>Space</kbd>" : ""}</button></div>`;
+  }
+  const hint = state.mode === "hints";
+  const te = hint ? hintTe(line.te) : esc(line.te);
+  const ia = hint ? hintIa(line.iast) : state.rhythm ? rhythmHTML(line.iast) : esc(line.iast);
+  const key = `${v.id}:${i}`, timed = !!segment(key);
+  return `<div class="line${timed ? " has-audio" : ""}">
+    ${timed ? audioButton(key, `line ${i + 1}`) : ""}
+    ${sp}
+    ${showTe ? `<div class="l-te" lang="sa-Telu">${te}</div>` : ""}
+    ${showIa ? `<div class="l-ia" lang="sa-Latn">${ia}</div>` : ""}
+    ${state.meanings ? `<div class="l-mn">${esc(line.meaning)}</div>` : ""}
+  </div>`;
+}
+function firstHidden() {
+  const v = current();
+  for (let i = 0; i < v.lines.length; i++) if (!revealed.has(i)) return i;
+  return -1;
+}
+
+function renderStage() {
+  stopAudio();
+  const v = current();
+  const g = ALL.indexOf(v);
+  const p = SKY_SPAN[0] + (ALL.length > 1 ? g / (ALL.length - 1) : 0) * (SKY_SPAN[1] - SKY_SPAN[0]);
+  const [top, low, sunC] = skyAt(p);
+  const sky = $("sky");
+  sky.style.setProperty("--sky-top", top);
+  sky.style.setProperty("--sky-low", low);
+  sky.style.setProperty("--sun-c", sunC);
+  sky.style.setProperty("--sun-y", `${sunY(p)}px`);
+  const [, chariotX, pose] = CHARIOT.filter(([from]) => from <= v.num).pop();
+  sky.style.setProperty("--chariot-x", chariotX);
+  $("chariot").dataset.pose = pose;
+  if (GLOW.some(([a, b]) => v.num >= a && v.num <= b)) sky.dataset.glow = ""; else delete sky.dataset.glow;
+  const part = partInfo(v.section);
+  $("where").innerHTML = `<b>${verseLabel(v)}</b><span>${esc(part.en)} · ${esc(voiceOf(v.num))}</span>`;
+  $("verse").innerHTML = v.lines.map((l, i) => lineHTML(l, i, v)).join("");
+  $("prev").disabled = g === 0;
+  $("next").disabled = g === ALL.length - 1;
+  fitLines($("verse"));
+}
+
+/* Long Sanskrit compounds can be wider than a phone screen. Shrink such a line until its
+   longest word fits (down to 70%), so a word never breaks across lines. */
+function fitLines(root) {
+  root.querySelectorAll(".l-te, .l-ia, .sa-te, .sa-ia").forEach(el => {
+    el.style.fontSize = "";
+    el.style.overflowWrap = "normal";
+    const base = parseFloat(getComputedStyle(el).fontSize);
+    let size = base;
+    while (el.scrollWidth > el.clientWidth + 1 && size > base * 0.7) {
+      size -= 1;
+      el.style.fontSize = `${size}px`;
+    }
+    el.style.overflowWrap = "";
+  });
+}
+let fitTimer = 0;
+window.addEventListener("resize", () => { clearTimeout(fitTimer); fitTimer = setTimeout(() => { fitLines($("verse")); fitLines($("sa-list")); }, 150); });
+
+function renderControls() {
+  document.querySelectorAll(".seg").forEach(seg => {
+    seg.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(state[seg.dataset.key] === b.dataset.val)));
+  });
+  document.querySelectorAll("[data-toggle]").forEach(b => b.setAttribute("aria-pressed", String(!!state[b.dataset.toggle])));
+  document.querySelector('[data-toggle="rhythm"]').hidden = state.script === "te";
+  const v = current();
+  const learned = !!state.learned[v.id];
+  $("learn").setAttribute("aria-pressed", String(learned));
+  $("learn").textContent = learned ? "Learned ✓" : "Mark as learned";
+  const tips = {
+    read: state.rhythm && state.script !== "te" ? "Bold syllables are long. Hold them about twice as long as the others." : "",
+    hints: "Each word shows its first syllable. The dots show how many syllables are left.",
+    recall: "Say each line aloud, then tap it to check yourself.",
+  };
+  $("hint-text").textContent = tips[state.mode];
+}
+
+function renderUnderstand() {
+  const v = current();
+  const words = (v.words || []).map(w => `<li><span class="w-te" lang="sa-Telu">${esc(w.te)}</span><span class="w-ia" lang="sa-Latn">${esc(w.iast)}</span><span class="w-mn">${esc(w.meaning)}</span></li>`).join("");
+  $("understand").innerHTML = `
+    <div class="meaning-grid">
+      <div><h2>Meaning</h2><p>${esc(v.summary)}</p></div>
+      <div><h2 class="te-h">తాత్పర్యం</h2><p class="tatparyam" lang="te">${esc(v.tatparyam)}</p></div>
+    </div>
+    ${words ? `<div class="words"><h2>Word by word</h2><ul class="wl">${words}</ul></div>` : ""}
+    ${v.note ? `<aside class="note"><h2>Background</h2><p>${esc(v.note)}</p></aside>` : ""}`;
+}
+
+function renderSingAlong() {
+  const part = partInfo(state.part);
+  const verses = BY_PART[state.part];
+  $("sa-summary").innerHTML = `Chant the whole scene<small>${esc(part.en)}, verses ${part.from} to ${part.to}</small>`;
+  if (!$("singalong").open) { $("sa-list").innerHTML = ""; return; }
+  const showTe = state.script !== "en", showIa = state.script !== "te";
+  const withSpeaker = (l, text, field) => (l.speaker ? `<span class="sa-sp">${SPEAKERS[l.speaker][field]}</span><br>` : "") + esc(text);
+  $("sa-list").innerHTML = verses.map((v, i) => `
+    <div class="sa-verse${i === state.idx ? " current" : ""}" data-idx="${i}" role="button" tabindex="0" aria-label="Go to ${verseLabel(v).toLowerCase()}">
+      <div class="sa-num">${v.num}</div>
+      <div>
+        ${showTe ? `<div class="sa-te" lang="sa-Telu">${v.lines.map(l => withSpeaker(l, l.te, "te")).join("<br>")}</div>` : ""}
+        ${showIa ? `<div class="sa-ia" lang="sa-Latn">${v.lines.map(l => withSpeaker(l, l.iast, "ia")).join("<br>")}</div>` : ""}
+      </div>
+    </div>`).join("");
+  fitLines($("sa-list"));
+}
+
+function renderColophon() {
+  const box = $("colophon-text");
+  if (!AUDIO.colophon || box.querySelector("[data-audio]")) return;
+  box.classList.add("has-audio");
+  box.insertAdjacentHTML("afterbegin", audioButton("colophon", "the closing words"));
+}
+
+function render() {
+  if (!ALL.length) { $("verse").innerHTML = `<p class="line">Verse data has not been added yet.</p>`; return; }
+  renderParts(); renderChips(); renderStage(); renderControls(); renderUnderstand(); renderSingAlong(); renderDock();
+  persist();
+}
+
+function go(part, idx) {
+  if (part !== state.part || idx !== state.idx) revealed = new Set();
+  state.part = part; state.idx = idx;
+  render();
+}
+function step(d) {
+  const g = ALL.indexOf(current()) + d;
+  if (g < 0 || g >= ALL.length) return;
+  const v = ALL[g];
+  go(v.section, BY_PART[v.section].indexOf(v));
+  if ($("stage").getBoundingClientRect().top < 0) $("stage").scrollIntoView({ behavior: REDUCED_MOTION ? "auto" : "smooth", block: "start" });
+}
+function toggleLearned() {
+  const v = current();
+  if (state.learned[v.id]) delete state.learned[v.id]; else state.learned[v.id] = true;
+  render();
+}
+function revealNext() {
+  const i = firstHidden();
+  if (i >= 0) { revealed.add(i); renderStage(); renderDock(); }
+}
+
+$("parts").addEventListener("click", e => { const b = e.target.closest("[data-part]"); if (b) go(b.dataset.part, 0); });
+$("chips").addEventListener("click", e => { const b = e.target.closest("[data-idx]"); if (b) go(state.part, +b.dataset.idx); });
+$("prev").addEventListener("click", () => step(-1));
+$("next").addEventListener("click", () => step(1));
+$("learn").addEventListener("click", toggleLearned);
+document.addEventListener("click", e => { const b = e.target.closest("[data-audio]"); if (b) playSegment(b.dataset.audio); });
+document.querySelectorAll("#verse, #colophon-text").forEach(el => el.addEventListener("keydown", e => { if (e.target.closest("[data-audio]")) e.stopPropagation(); }));
+$("verse").addEventListener("click", e => { const b = e.target.closest("[data-reveal]"); if (b) { revealed.add(+b.dataset.reveal); renderStage(); renderDock(); } });
+$("dock-prev").addEventListener("click", () => step(-1));
+$("dock-next").addEventListener("click", () => step(1));
+$("dock-main").addEventListener("click", e => { if (e.currentTarget.dataset.action === "reveal") revealNext(); else toggleLearned(); });
+
+/* Swipe left or right on the verse to move between verses. */
+let touch = null;
+$("stage").addEventListener("touchstart", e => { if (e.target.closest("[data-audio]")) { touch = null; return; } const t = e.changedTouches[0]; touch = { x: t.clientX, y: t.clientY }; }, { passive: true });
+$("stage").addEventListener("touchend", e => {
+  if (!touch) return;
+  const t = e.changedTouches[0], dx = t.clientX - touch.x, dy = t.clientY - touch.y;
+  touch = null;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) step(dx < 0 ? 1 : -1);
+}, { passive: true });
+document.querySelectorAll(".seg").forEach(seg => seg.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  state[seg.dataset.key] = b.dataset.val;
+  if (seg.dataset.key === "mode") revealed = new Set();
+  render();
+}));
+document.querySelectorAll("[data-toggle]").forEach(b => b.addEventListener("click", () => { state[b.dataset.toggle] = !state[b.dataset.toggle]; render(); }));
+$("singalong").addEventListener("toggle", renderSingAlong);
+$("sa-list").addEventListener("click", e => { const d = e.target.closest("[data-idx]"); if (d) { go(state.part, +d.dataset.idx); $("stage").scrollIntoView({ behavior: "smooth", block: "start" }); } });
+$("sa-list").addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.dataset.idx) { e.preventDefault(); go(state.part, +e.target.dataset.idx); } });
+document.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const onControl = e.target.closest && e.target.closest("button, [role=button], summary, a, input");
+  if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+  else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+  else if (e.key === " " && state.mode === "recall" && !onControl) { e.preventDefault(); revealNext(); }
+  else if ((e.key === "l" || e.key === "L") && !onControl) toggleLearned();
+});
+
+document.documentElement.classList.add("no-anim");
+renderColophon();
+render();
+requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.remove("no-anim")));
+</script>
+</body>
+</html>

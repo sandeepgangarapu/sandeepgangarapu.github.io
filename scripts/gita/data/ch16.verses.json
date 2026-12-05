@@ -1,0 +1,1981 @@
+[
+ {
+  "id": "bg16-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "అభయం సత్త్వసంశుద్ధిర్జ్ఞానయోగవ్యవస్థితిః",
+    "iast": "abhayaṁ sattvasaṁśuddhirjñānayogavyavasthitiḥ",
+    "meaning": "Fearlessness, purity of mind, and steadfastness in the yoga of knowledge…"
+   },
+   {
+    "te": "దానం దమశ్చ యజ్ఞశ్చ స్వాధ్యాయస్తప ఆర్జవమ్",
+    "iast": "dānaṁ damaśca yajñaśca svādhyāyastapa ārjavam",
+    "meaning": "…giving, restraint of the senses, sacrifice, study of the Vedas, austerity, and uprightness…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అభయమ్",
+    "iast": "abhayam",
+    "meaning": "fearlessness"
+   },
+   {
+    "te": "సత్త్వ సంశుద్ధిః",
+    "iast": "sattva-saṁśuddhiḥ",
+    "meaning": "purity of mind"
+   },
+   {
+    "te": "జ్ఞాన యోగ వ్యవస్థితిః",
+    "iast": "jñāna-yoga-vyavasthitiḥ",
+    "meaning": "steadfastness in the yoga of knowledge"
+   },
+   {
+    "te": "దానమ్",
+    "iast": "dānam",
+    "meaning": "giving; charity"
+   },
+   {
+    "te": "దమః",
+    "iast": "damaḥ",
+    "meaning": "restraint of the senses"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "యజ్ఞః",
+    "iast": "yajñaḥ",
+    "meaning": "sacrifice; a ritual offering"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "స్వాధ్యాయః",
+    "iast": "svādhyāyaḥ",
+    "meaning": "study and recitation of the Vedas"
+   },
+   {
+    "te": "తపః",
+    "iast": "tapaḥ",
+    "meaning": "austerity; disciplined practice"
+   },
+   {
+    "te": "ఆర్జవమ్",
+    "iast": "ārjavam",
+    "meaning": "uprightness; acting without deceit"
+   }
+  ],
+  "summary": "Kṛṣṇa opens the chapter with the first nine divine qualities. They include fearlessness, purity of mind, and steadiness in the pursuit of knowledge, as well as practices such as giving and study.",
+  "tatparyam": "భయం లేకపోవడం, మనస్సు స్వచ్ఛంగా ఉండడం, జ్ఞానయోగంలో నిలకడగా ఉండడం దైవ గుణాలని శ్రీకృష్ణుడు చెబుతున్నాడు. దానం చేయడం, ఇంద్రియాలను అదుపులో ఉంచుకోవడం, యజ్ఞం, వేదాలను చదవడం, తపస్సు, నిజాయితీగా మెలగడం కూడా ఆ గుణాలే.",
+  "note": "Svādhyāya here is the study and recitation of sacred texts. In 17.15 Kṛṣṇa includes it among the forms of tapas practiced through speech."
+ },
+ {
+  "id": "bg16-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అహింసా సత్యమక్రోధస్త్యాగః శాంతిరపైశునమ్",
+    "iast": "ahiṁsā satyamakrodhastyāgaḥ śāntirapaiśunam",
+    "meaning": "…nonviolence, truthfulness, freedom from anger, renunciation, peace of mind, and refraining from malicious talk…"
+   },
+   {
+    "te": "దయా భూతేష్వలోలుప్త్వం మార్దవం హ్రీరచాపలమ్",
+    "iast": "dayā bhūteṣvaloluptvaṁ mārdavaṁ hrīracāpalam",
+    "meaning": "…compassion for living beings, freedom from greed, gentleness, modesty, and steadiness…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అహింసా",
+    "iast": "ahiṁsā",
+    "meaning": "nonviolence; avoiding harm"
+   },
+   {
+    "te": "సత్యమ్",
+    "iast": "satyam",
+    "meaning": "truthfulness"
+   },
+   {
+    "te": "అక్రోధః",
+    "iast": "akrodhaḥ",
+    "meaning": "freedom from anger"
+   },
+   {
+    "te": "త్యాగః",
+    "iast": "tyāgaḥ",
+    "meaning": "renunciation; letting go"
+   },
+   {
+    "te": "శాంతిః",
+    "iast": "śāntiḥ",
+    "meaning": "peace of mind"
+   },
+   {
+    "te": "అపైశునమ్",
+    "iast": "apaiśunam",
+    "meaning": "refraining from malicious talk about others"
+   },
+   {
+    "te": "దయా",
+    "iast": "dayā",
+    "meaning": "compassion"
+   },
+   {
+    "te": "భూతేషు",
+    "iast": "bhūteṣu",
+    "meaning": "toward living beings"
+   },
+   {
+    "te": "అలోలుప్త్వమ్",
+    "iast": "aloluptvam",
+    "meaning": "freedom from greed"
+   },
+   {
+    "te": "మార్దవమ్",
+    "iast": "mārdavam",
+    "meaning": "gentleness"
+   },
+   {
+    "te": "హ్రీః",
+    "iast": "hrīḥ",
+    "meaning": "modesty; shame at doing wrong"
+   },
+   {
+    "te": "అచాపలమ్",
+    "iast": "acāpalam",
+    "meaning": "steadiness; freedom from restlessness"
+   }
+  ],
+  "summary": "The list continues with qualities that shape how people respond to others and govern themselves. Kṛṣṇa names truthfulness and compassion alongside freedom from anger, greed, and restlessness.",
+  "tatparyam": "ఎవరికీ హాని చేయకపోవడం, నిజం మాట్లాడడం, క్రోధానికి లోనుకాకపోవడం, త్యాగం, మనశ్శాంతి, ఇతరుల మీద అపనిందలు వేయకపోవడం కూడా దైవ గుణాలే. జీవుల పట్ల దయ, లోభం లేకపోవడం, మృదువుగా మెలగడం, తప్పు చేస్తే సిగ్గుపడడం, చంచలత లేకపోవడం కూడా ఈ గుణాల్లో చేరతాయి.",
+  "note": "Śaṅkara reads tyāga here as sannyāsa, or renunciation. Rāmānuja takes it as giving up possessions that stand in the way of one’s spiritual welfare."
+ },
+ {
+  "id": "bg16-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తేజః క్షమా ధృతిః శౌచమద్రోహో నాతిమానితా",
+    "iast": "tejaḥ kṣamā dhṛtiḥ śaucamadroho nātimānitā",
+    "meaning": "…vigor, forgiveness, resolve, purity, freedom from malice, and absence of excessive pride…"
+   },
+   {
+    "te": "భవంతి సంపదం దైవీమభిజాతస్య భారత",
+    "iast": "bhavanti sampadaṁ daivīmabhijātasya bhārata",
+    "meaning": "…are qualities of one born with a divine disposition, O Bhārata (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "తేజః",
+    "iast": "tejaḥ",
+    "meaning": "vigor; strength of spirit"
+   },
+   {
+    "te": "క్షమా",
+    "iast": "kṣamā",
+    "meaning": "forgiveness; patience with wrongs"
+   },
+   {
+    "te": "ధృతిః",
+    "iast": "dhṛtiḥ",
+    "meaning": "resolve; perseverance"
+   },
+   {
+    "te": "శౌచమ్",
+    "iast": "śaucam",
+    "meaning": "purity; cleanliness"
+   },
+   {
+    "te": "అద్రోహః",
+    "iast": "adrohaḥ",
+    "meaning": "freedom from malice"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "అతిమానితా",
+    "iast": "atimānitā",
+    "meaning": "excessive pride"
+   },
+   {
+    "te": "భవంతి",
+    "iast": "bhavanti",
+    "meaning": "are present; belong"
+   },
+   {
+    "te": "సంపదమ్",
+    "iast": "sampadam",
+    "meaning": "the set of qualities"
+   },
+   {
+    "te": "దైవీమ్",
+    "iast": "daivīm",
+    "meaning": "divine"
+   },
+   {
+    "te": "అభిజాతస్య",
+    "iast": "abhijātasya",
+    "meaning": "of one born with these qualities"
+   },
+   {
+    "te": "భారత",
+    "iast": "bhārata",
+    "meaning": "O descendant of Bharata, Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa completes the list of divine qualities with vigor, forgiveness, resolve, purity, freedom from malice, and humility. He tells Arjuna that these belong to those born with a divine disposition.",
+  "tatparyam": "అర్జునా, దైవీ సంపదతో పుట్టినవారిలో తేజస్సు, క్షమాగుణం, పట్టుదల, శుచిత్వం కూడా ఉంటాయి. వారు ఇతరులకు కీడు తలపెట్టరు, తమను తాము మరీ గొప్పగా భావించుకోరు.",
+  "note": "Sampad ordinarily means wealth or an endowment. Here the wealth is a set of qualities, traditionally counted as twenty-six across 16.1–16.3."
+ },
+ {
+  "id": "bg16-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దంభో దర్పోఽభిమానశ్చ క్రోధః పారుష్యమేవ చ",
+    "iast": "dambho darpo'bhimānaśca krodhaḥ pāruṣyameva ca",
+    "meaning": "Hypocrisy, arrogance, self-importance, anger, and harshness…"
+   },
+   {
+    "te": "అజ్ఞానం చాభిజాతస్య పార్థ సంపదమాసురీమ్",
+    "iast": "ajñānaṁ cābhijātasya pārtha sampadamāsurīm",
+    "meaning": "…and ignorance belong to one born with a demonic disposition, O Pārtha (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "దంభః",
+    "iast": "dambhaḥ",
+    "meaning": "hypocrisy; making a show of virtue"
+   },
+   {
+    "te": "దర్పః",
+    "iast": "darpaḥ",
+    "meaning": "arrogance"
+   },
+   {
+    "te": "అభిమానః",
+    "iast": "abhimānaḥ",
+    "meaning": "self-importance; conceit"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "క్రోధః",
+    "iast": "krodhaḥ",
+    "meaning": "anger"
+   },
+   {
+    "te": "పారుష్యమ్",
+    "iast": "pāruṣyam",
+    "meaning": "harshness in speech or conduct"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అజ్ఞానమ్",
+    "iast": "ajñānam",
+    "meaning": "ignorance"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అభిజాతస్య",
+    "iast": "abhijātasya",
+    "meaning": "of one born with these qualities"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "సంపదమ్",
+    "iast": "sampadam",
+    "meaning": "the set of qualities"
+   },
+   {
+    "te": "ఆసురీమ్",
+    "iast": "āsurīm",
+    "meaning": "demonic"
+   }
+  ],
+  "summary": "Kṛṣṇa turns from the divine qualities to six traits of a demonic disposition. The list moves from pretended virtue and self-importance to anger, harshness, and ignorance.",
+  "tatparyam": "అర్జునా, కపటం, పొగరు, తమను తాము గొప్పగా భావించుకోవడం, క్రోధం, కటువుగా మాట్లాడడం లేదా ప్రవర్తించడం, అజ్ఞానం ఆసురీ స్వభావంతో పుట్టినవారి లక్షణాలు.",
+  "note": "Dambha is a show of virtue, a trait illustrated in 16.17 by sacrifices performed for display. Pārtha means “son of Pṛthā,” another name for Arjuna’s mother Kuntī."
+ },
+ {
+  "id": "bg16-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దైవీ సంపద్విమోక్షాయ నిబంధాయాసురీ మతా",
+    "iast": "daivī sampadvimokṣāya nibandhāyāsurī matā",
+    "meaning": "The divine disposition is said to lead to liberation, and the demonic to bondage."
+   },
+   {
+    "te": "మా శుచః సంపదం దైవీమభిజాతోఽసి పాండవ",
+    "iast": "mā śucaḥ sampadaṁ daivīmabhijāto'si pāṇḍava",
+    "meaning": "Do not grieve, O Pāṇḍava (Arjuna). You were born with a divine disposition."
+   }
+  ],
+  "words": [
+   {
+    "te": "దైవీ",
+    "iast": "daivī",
+    "meaning": "divine"
+   },
+   {
+    "te": "సంపత్",
+    "iast": "sampat",
+    "meaning": "disposition; endowment of qualities"
+   },
+   {
+    "te": "విమోక్షాయ",
+    "iast": "vimokṣāya",
+    "meaning": "toward liberation"
+   },
+   {
+    "te": "నిబంధాయ",
+    "iast": "nibandhāya",
+    "meaning": "toward bondage"
+   },
+   {
+    "te": "ఆసురీ",
+    "iast": "āsurī",
+    "meaning": "demonic"
+   },
+   {
+    "te": "మతా",
+    "iast": "matā",
+    "meaning": "considered; held to be"
+   },
+   {
+    "te": "మా",
+    "iast": "mā",
+    "meaning": "do not"
+   },
+   {
+    "te": "శుచః",
+    "iast": "śucaḥ",
+    "meaning": "grieve"
+   },
+   {
+    "te": "సంపదమ్",
+    "iast": "sampadam",
+    "meaning": "the set of qualities"
+   },
+   {
+    "te": "దైవీమ్",
+    "iast": "daivīm",
+    "meaning": "divine"
+   },
+   {
+    "te": "అభిజాతః",
+    "iast": "abhijātaḥ",
+    "meaning": "born with these qualities"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "పాండవ",
+    "iast": "pāṇḍava",
+    "meaning": "O son of Pāṇḍu, Arjuna"
+   }
+  ],
+  "summary": "Kṛṣṇa explains where the two dispositions lead. The divine qualities lead toward liberation and the demonic qualities toward bondage, and he reassures Arjuna that he was born with the divine qualities.",
+  "tatparyam": "దైవీ సంపద మోక్షానికి, ఆసురీ స్వభావం బంధనానికి దారితీస్తాయని శ్రీకృష్ణుడు చెబుతున్నాడు. “అర్జునా, దిగులు పడకు. నువ్వు దైవీ సంపదతో పుట్టావు.”",
+  "note": "Mā śucaḥ is the same brief reassurance that closes 18.66. Here Kṛṣṇa gives Arjuna a reason for it in the same line, pointing to the qualities he was born with."
+ },
+ {
+  "id": "bg16-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ద్వౌ భూతసర్గౌ లోకేఽస్మిన్ దైవ ఆసుర ఏవ చ",
+    "iast": "dvau bhūtasargau loke'smin daiva āsura eva ca",
+    "meaning": "There are indeed two kinds of beings in this world, the divine and the demonic."
+   },
+   {
+    "te": "దైవో విస్తరశః ప్రోక్త ఆసురం పార్థ మే శృణు",
+    "iast": "daivo vistaraśaḥ prokta āsuraṁ pārtha me śṛṇu",
+    "meaning": "The divine kind has been described at length. Hear from me about the demonic kind, O Pārtha (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "ద్వౌ",
+    "iast": "dvau",
+    "meaning": "two"
+   },
+   {
+    "te": "భూత సర్గౌ",
+    "iast": "bhūta-sargau",
+    "meaning": "kinds of beings"
+   },
+   {
+    "te": "లోకే",
+    "iast": "loke",
+    "meaning": "in the world"
+   },
+   {
+    "te": "అస్మిన్",
+    "iast": "asmin",
+    "meaning": "in this"
+   },
+   {
+    "te": "దైవః",
+    "iast": "daivaḥ",
+    "meaning": "the divine kind"
+   },
+   {
+    "te": "ఆసురః",
+    "iast": "āsuraḥ",
+    "meaning": "the demonic kind"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "దైవః",
+    "iast": "daivaḥ",
+    "meaning": "the divine kind"
+   },
+   {
+    "te": "విస్తరశః",
+    "iast": "vistaraśaḥ",
+    "meaning": "in detail; at length"
+   },
+   {
+    "te": "ప్రోక్తః",
+    "iast": "proktaḥ",
+    "meaning": "has been described"
+   },
+   {
+    "te": "ఆసురమ్",
+    "iast": "āsuram",
+    "meaning": "about the demonic kind"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā, Arjuna"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "from me"
+   },
+   {
+    "te": "శృణు",
+    "iast": "śṛṇu",
+    "meaning": "listen; hear"
+   }
+  ],
+  "summary": "Kṛṣṇa divides beings in this world into two kinds according to their disposition. Having described the divine qualities, he asks Arjuna to listen as he explains the demonic outlook and conduct.",
+  "tatparyam": "ఈ లోకంలో దైవీ సంపద ఉన్నవారూ, ఆసురీ స్వభావం ఉన్నవారూ అనే రెండు రకాలవారు ఉన్నారు. “అర్జునా, దైవీ సంపద గురించి వివరంగా చెప్పాను. ఇక ఆసురీ స్వభావం గురించి నేను చెప్పేది విను” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "The six traits in 16.4 are a short list. Beginning in 16.7, Kṛṣṇa expands that list into an account of how people with these traits judge, speak, and act."
+ },
+ {
+  "id": "bg16-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ప్రవృత్తిం చ నివృత్తిం చ జనా న విదురాసురాః",
+    "iast": "pravṛttiṁ ca nivṛttiṁ ca janā na vidurāsurāḥ",
+    "meaning": "People of demonic disposition do not know what to do or what to refrain from doing."
+   },
+   {
+    "te": "న శౌచం నాపి చాచారో న సత్యం తేషు విద్యతే",
+    "iast": "na śaucaṁ nāpi cācāro na satyaṁ teṣu vidyate",
+    "meaning": "Purity, right conduct, and truthfulness are absent in them."
+   }
+  ],
+  "words": [
+   {
+    "te": "ప్రవృత్తిమ్",
+    "iast": "pravṛttim",
+    "meaning": "engagement; action to undertake"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "నివృత్తిమ్",
+    "iast": "nivṛttim",
+    "meaning": "withdrawal; action to refrain from"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "జనాః",
+    "iast": "janāḥ",
+    "meaning": "people"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "విదుః",
+    "iast": "viduḥ",
+    "meaning": "they know"
+   },
+   {
+    "te": "ఆసురాః",
+    "iast": "āsurāḥ",
+    "meaning": "of demonic disposition"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "no"
+   },
+   {
+    "te": "శౌచమ్",
+    "iast": "śaucam",
+    "meaning": "purity"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; even"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఆచారః",
+    "iast": "ācāraḥ",
+    "meaning": "right conduct"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "no"
+   },
+   {
+    "te": "సత్యమ్",
+    "iast": "satyam",
+    "meaning": "truthfulness"
+   },
+   {
+    "te": "తేషు",
+    "iast": "teṣu",
+    "meaning": "in them"
+   },
+   {
+    "te": "విద్యతే",
+    "iast": "vidyate",
+    "meaning": "is found; exists"
+   }
+  ],
+  "summary": "Kṛṣṇa begins his account of the demonic disposition with people who cannot tell what they should do or refrain from doing. They also lack purity, right conduct, and truthfulness.",
+  "tatparyam": "ఆసురీ స్వభావం ఉన్నవారికి ఏది చేయాలో, ఏది చేయకూడదో తెలియదు. వారికి శుచిత్వమూ లేదు, సత్ప్రవర్తనా లేదు, నిజం చెప్పే గుణమూ లేదు.",
+  "note": "Śaṅkara understands pravṛtti and nivṛtti as taking up beneficial action and withdrawing from harmful action. Rāmānuja reads them as Vedic paths to worldly well-being and liberation, respectively."
+ },
+ {
+  "id": "bg16-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అసత్యమప్రతిష్ఠం తే జగదాహురనీశ్వరమ్",
+    "iast": "asatyamapratiṣṭhaṁ te jagadāhuranīśvaram",
+    "meaning": "They say, “The world has no truth, no foundation, and no Lord…"
+   },
+   {
+    "te": "అపరస్పరసంభూతం కిమన్యత్కామహైతుకమ్",
+    "iast": "aparasparasambhūtaṁ kimanyatkāmahaitukam",
+    "meaning": "…it arose from sexual union. What other cause could it have besides desire?”"
+   }
+  ],
+  "words": [
+   {
+    "te": "అసత్యమ్",
+    "iast": "asatyam",
+    "meaning": "without truth"
+   },
+   {
+    "te": "అప్రతిష్ఠమ్",
+    "iast": "apratiṣṭham",
+    "meaning": "without a foundation"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the world"
+   },
+   {
+    "te": "ఆహుః",
+    "iast": "āhuḥ",
+    "meaning": "they say"
+   },
+   {
+    "te": "అనీశ్వరమ్",
+    "iast": "anīśvaram",
+    "meaning": "without a governing Lord"
+   },
+   {
+    "te": "అపరస్పర సంభూతమ్",
+    "iast": "aparaspara-sambhūtam",
+    "meaning": "arisen from sexual union"
+   },
+   {
+    "te": "కిమ్",
+    "iast": "kim",
+    "meaning": "what"
+   },
+   {
+    "te": "అన్యత్",
+    "iast": "anyat",
+    "meaning": "other; else"
+   },
+   {
+    "te": "కామ హైతుకమ్",
+    "iast": "kāma-haitukam",
+    "meaning": "having desire as its cause"
+   }
+  ],
+  "summary": "Kṛṣṇa gives voice to people of demonic disposition. They claim that the world has no truth, foundation, or governing Lord and that desire alone accounts for its origin.",
+  "tatparyam": "“ఈ లోకంలో సత్యం లేదు, దీనికి ఆధారం లేదు, దీన్ని పాలించే దేవుడూ లేడు. స్త్రీపురుషుల కలయిక వల్లే ఈ లోకం పుట్టింది. కామం తప్ప దీనికి ఇంకేం కారణం ఉంటుంది?” అని ఆసురీ స్వభావం ఉన్నవారు అంటారని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The denial of a governing Lord contrasts with 15.17, where Kṛṣṇa describes the supreme Person as the Lord who enters and sustains the three worlds."
+ },
+ {
+  "id": "bg16-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఏతాం దృష్టిమవష్టభ్య నష్టాత్మానోఽల్పబుద్ధయః",
+    "iast": "etāṁ dṛṣṭimavaṣṭabhya naṣṭātmāno'lpabuddhayaḥ",
+    "meaning": "Clinging to that view, lost and narrow in their understanding…"
+   },
+   {
+    "te": "ప్రభవంత్యుగ్రకర్మాణః క్షయాయ జగతోఽహితాః",
+    "iast": "prabhavantyugrakarmāṇaḥ kṣayāya jagato'hitāḥ",
+    "meaning": "…they rise up as enemies of the world, their violent deeds leading to its destruction."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏతామ్",
+    "iast": "etām",
+    "meaning": "this; that just described"
+   },
+   {
+    "te": "దృష్టిమ్",
+    "iast": "dṛṣṭim",
+    "meaning": "view; way of seeing"
+   },
+   {
+    "te": "అవష్టభ్య",
+    "iast": "avaṣṭabhya",
+    "meaning": "clinging to; holding firmly to"
+   },
+   {
+    "te": "నష్ట ఆత్మానః",
+    "iast": "naṣṭa-ātmānaḥ",
+    "meaning": "those who have lost their way"
+   },
+   {
+    "te": "అల్ప బుద్ధయః",
+    "iast": "alpa-buddhayaḥ",
+    "meaning": "those of limited understanding"
+   },
+   {
+    "te": "ప్రభవంతి",
+    "iast": "prabhavanti",
+    "meaning": "they rise up; come forth"
+   },
+   {
+    "te": "ఉగ్ర కర్మాణః",
+    "iast": "ugra-karmāṇaḥ",
+    "meaning": "people of violent deeds"
+   },
+   {
+    "te": "క్షయాయ",
+    "iast": "kṣayāya",
+    "meaning": "for destruction"
+   },
+   {
+    "te": "జగతః",
+    "iast": "jagataḥ",
+    "meaning": "of the world"
+   },
+   {
+    "te": "అహితాః",
+    "iast": "ahitāḥ",
+    "meaning": "enemies; those who cause harm"
+   }
+  ],
+  "summary": "Kṛṣṇa connects the outlook described in 16.8 with its consequences. People who hold to that view lose their bearings and become a threat to the world through their violent actions.",
+  "tatparyam": "ఆ దృక్పథాన్ని గట్టిగా పట్టుకున్నవారు దారి తప్పి, సంకుచితంగా ఆలోచిస్తారు. వారు క్రూరమైన పనులకు దిగుతారు, లోకానికి శత్రువులై దాని నాశనానికి కారణమవుతారని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Naṣṭātmānaḥ describes people who have lost their way. Naṣṭa means “lost” or “ruined,” and ātman here can refer to someone’s character."
+ },
+ {
+  "id": "bg16-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "కామమాశ్రిత్య దుష్పూరం దంభమానమదాన్వితాః",
+    "iast": "kāmamāśritya duṣpūraṁ dambhamānamadānvitāḥ",
+    "meaning": "Giving themselves over to insatiable desire and full of hypocrisy, conceit, and arrogance…"
+   },
+   {
+    "te": "మోహాద్గృహీత్వాసద్గ్రాహాన్ప్రవర్తంతేఽశుచివ్రతాః",
+    "iast": "mohādgṛhītvāsadgrāhānpravartante'śucivratāḥ",
+    "meaning": "…they adopt false convictions out of delusion and pursue corrupt practices."
+   }
+  ],
+  "words": [
+   {
+    "te": "కామమ్",
+    "iast": "kāmam",
+    "meaning": "desire"
+   },
+   {
+    "te": "ఆశ్రిత్య",
+    "iast": "āśritya",
+    "meaning": "giving themselves over to"
+   },
+   {
+    "te": "దుష్పూరమ్",
+    "iast": "duṣpūram",
+    "meaning": "hard to satisfy; insatiable"
+   },
+   {
+    "te": "దంభ మాన మద అన్వితాః",
+    "iast": "dambha-māna-mada-anvitāḥ",
+    "meaning": "filled with hypocrisy, conceit, and arrogance"
+   },
+   {
+    "te": "మోహాత్",
+    "iast": "mohāt",
+    "meaning": "out of delusion"
+   },
+   {
+    "te": "గృహీత్వా",
+    "iast": "gṛhītvā",
+    "meaning": "having taken up"
+   },
+   {
+    "te": "అసత్ గ్రాహాన్",
+    "iast": "asat-grāhān",
+    "meaning": "false convictions"
+   },
+   {
+    "te": "ప్రవర్తంతే",
+    "iast": "pravartante",
+    "meaning": "they go on acting"
+   },
+   {
+    "te": "అశుచి వ్రతాః",
+    "iast": "aśuci-vratāḥ",
+    "meaning": "those who follow impure practices"
+   }
+  ],
+  "summary": "Kṛṣṇa describes how insatiable desire drives the people he has been speaking about. They cling to false convictions and pursue corrupt practices, with conceit and a show of virtue.",
+  "tatparyam": "కపటం, గర్వం, పొగరుతో నిండిన వీళ్లు ఎంతకీ తీరని కామానికి లొంగిపోతారు. మోహంలో పడి తప్పుడు నమ్మకాలను పట్టుకుంటారు, చెడు పద్ధతులను అనుసరిస్తారు.",
+  "note": "The compound asat-grāhān can point to what one takes as true or what one takes into one’s possession. Śaṅkara reads it as harmful convictions, and Rāmānuja as possessions acquired unjustly."
+ },
+ {
+  "id": "bg16-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "చింతామపరిమేయాం చ ప్రలయాంతాముపాశ్రితాః",
+    "iast": "cintāmaparimeyāṁ ca pralayāntāmupāśritāḥ",
+    "meaning": "They are consumed by boundless worries that last until death."
+   },
+   {
+    "te": "కామోపభోగపరమా ఏతావదితి నిశ్చితాః",
+    "iast": "kāmopabhogaparamā etāvaditi niścitāḥ",
+    "meaning": "They take the enjoyment of pleasures as the highest aim, convinced that this is all there is."
+   }
+  ],
+  "words": [
+   {
+    "te": "చింతామ్",
+    "iast": "cintām",
+    "meaning": "anxiety; worry"
+   },
+   {
+    "te": "అపరిమేయామ్",
+    "iast": "aparimeyām",
+    "meaning": "immeasurable; boundless"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ప్రలయ అంతామ్",
+    "iast": "pralaya-antām",
+    "meaning": "lasting until death"
+   },
+   {
+    "te": "ఉపాశ్రితాః",
+    "iast": "upāśritāḥ",
+    "meaning": "consumed by; given over to"
+   },
+   {
+    "te": "కామ ఉపభోగ పరమాః",
+    "iast": "kāma-upabhoga-paramāḥ",
+    "meaning": "taking pleasure as the highest aim"
+   },
+   {
+    "te": "ఏతావత్",
+    "iast": "etāvat",
+    "meaning": "only this much; this is all"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marks the end of a thought"
+   },
+   {
+    "te": "నిశ్చితాః",
+    "iast": "niścitāḥ",
+    "meaning": "convinced; firmly decided"
+   }
+  ],
+  "summary": "Kṛṣṇa describes people who consider the enjoyment of pleasures the whole point of life. Their conviction goes hand in hand with worries that have no limit and last until death.",
+  "tatparyam": "చనిపోయే దాకా వారికి అంతులేని చింతలు ఉంటాయి. కోరికలు తీర్చుకుని సుఖాలు అనుభవించడమే అన్నిటికన్నా ముఖ్యమని, జీవితంలో ఇంతకుమించి ఏమీ లేదని వారు గట్టిగా నమ్ముతారు.",
+  "note": "Śaṅkara takes pralaya as the end of a person’s life. Rāmānuja takes it as the dissolution of the material world, so even people near death are preoccupied with things that would take immense spans of time to achieve."
+ },
+ {
+  "id": "bg16-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆశాపాశశతైర్బద్ధాః కామక్రోధపరాయణాః",
+    "iast": "āśāpāśaśatairbaddhāḥ kāmakrodhaparāyaṇāḥ",
+    "meaning": "Bound by hundreds of ties of hope and given over to desire and anger…"
+   },
+   {
+    "te": "ఈహంతే కామభోగార్థమన్యాయేనార్థసంచయాన్",
+    "iast": "īhante kāmabhogārthamanyāyenārthasañcayān",
+    "meaning": "…they strive to amass wealth unjustly so they can indulge their desires."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆశా",
+    "iast": "āśā",
+    "meaning": "hopes; expectations"
+   },
+   {
+    "te": "పాశ శతైః",
+    "iast": "pāśa-śataiḥ",
+    "meaning": "by hundreds of bonds"
+   },
+   {
+    "te": "బద్ధాః",
+    "iast": "baddhāḥ",
+    "meaning": "bound; tied up"
+   },
+   {
+    "te": "కామ క్రోధ పరాయణాః",
+    "iast": "kāma-krodha-parāyaṇāḥ",
+    "meaning": "given over to desire and anger"
+   },
+   {
+    "te": "ఈహంతే",
+    "iast": "īhante",
+    "meaning": "they strive for; pursue"
+   },
+   {
+    "te": "కామ భోగ అర్థమ్",
+    "iast": "kāma-bhoga-artham",
+    "meaning": "for the sake of indulging desire"
+   },
+   {
+    "te": "అన్యాయేన",
+    "iast": "anyāyena",
+    "meaning": "unjustly; by unfair means"
+   },
+   {
+    "te": "అర్థ సంచయాన్",
+    "iast": "artha-sañcayān",
+    "meaning": "accumulations of wealth"
+   }
+  ],
+  "summary": "Kṛṣṇa pictures these people as bound by their many expectations and driven by desire and anger. To pay for the pleasures they seek, they try to pile up wealth by unjust means.",
+  "tatparyam": "వందల కొద్దీ ఆశలు వారిని తాళ్లలా కట్టిపడేస్తాయి. కామానికీ క్రోధానికీ లొంగిపోయి, తమ కోరికలు తీర్చుకోవడానికి అన్యాయంగా సంపద పోగుచేసుకోవాలని ప్రయత్నిస్తారు.",
+  "note": "Pāśa is a cord, noose, or snare. The image of hundreds of cords gives a concrete form to the bondage that 16.5 associates with the demonic disposition."
+ },
+ {
+  "id": "bg16-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఇదమద్య మయా లబ్ధమిమం ప్రాప్స్యే మనోరథమ్",
+    "iast": "idamadya mayā labdhamimaṁ prāpsye manoratham",
+    "meaning": "“I gained this today, and I will get what I set my heart on.”"
+   },
+   {
+    "te": "ఇదమస్తీదమపి మే భవిష్యతి పునర్ధనమ్",
+    "iast": "idamastīdamapi me bhaviṣyati punardhanam",
+    "meaning": "“I have this wealth now, and more wealth will be mine as well.”"
+   }
+  ],
+  "words": [
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "అద్య",
+    "iast": "adya",
+    "meaning": "today"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "లబ్ధమ్",
+    "iast": "labdham",
+    "meaning": "obtained; gained"
+   },
+   {
+    "te": "ఇమమ్",
+    "iast": "imam",
+    "meaning": "this particular one"
+   },
+   {
+    "te": "ప్రాప్స్యే",
+    "iast": "prāpsye",
+    "meaning": "I will gain; I will attain"
+   },
+   {
+    "te": "మనః రథమ్",
+    "iast": "manaḥ-ratham",
+    "meaning": "wish; cherished aim"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "అస్తి",
+    "iast": "asti",
+    "meaning": "is; exists"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this other thing"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; too"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "mine; for me"
+   },
+   {
+    "te": "భవిష్యతి",
+    "iast": "bhaviṣyati",
+    "meaning": "will be"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "in turn; further"
+   },
+   {
+    "te": "ధనమ్",
+    "iast": "dhanam",
+    "meaning": "wealth"
+   }
+  ],
+  "summary": "Kṛṣṇa begins to voice the boasts of people who pursue wealth for pleasure. They dwell on what they gained today, what wish they plan to fulfill, and how much more they expect to own.",
+  "tatparyam": "ఆసురీ స్వభావం ఉన్నవారు ఇలా గొప్పలు చెప్పుకుంటారు. “ఈ రోజు ఇది సంపాదించాను, ఇక ఈ కోరిక కూడా తీర్చుకుంటాను. ఈ సంపద ఇప్పుడు నాది, ఆ సంపద కూడా నా సొంతమవుతుంది.”",
+  "note": "Manoratha is literally a “chariot of the mind,” an idiom for a wish or cherished aim. The repeated idam, “this,” makes the boast sound like a running inventory."
+ },
+ {
+  "id": "bg16-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అసౌ మయా హతః శత్రుర్హనిష్యే చాపరానపి",
+    "iast": "asau mayā hataḥ śatrurhaniṣye cāparānapi",
+    "meaning": "“I have killed that enemy, and I will kill others too.”"
+   },
+   {
+    "te": "ఈశ్వరోఽహమహం భోగీ సిద్ధోఽహం బలవాన్సుఖీ",
+    "iast": "īśvaro'hamahaṁ bhogī siddho'haṁ balavānsukhī",
+    "meaning": "“I am the lord and the one who enjoys. I am accomplished, strong, and happy.”"
+   }
+  ],
+  "words": [
+   {
+    "te": "అసౌ",
+    "iast": "asau",
+    "meaning": "that one over there"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "హతః",
+    "iast": "hataḥ",
+    "meaning": "killed; slain"
+   },
+   {
+    "te": "శత్రుః",
+    "iast": "śatruḥ",
+    "meaning": "enemy"
+   },
+   {
+    "te": "హనిష్యే",
+    "iast": "haniṣye",
+    "meaning": "I will kill"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అపరాన్",
+    "iast": "aparān",
+    "meaning": "others"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; too"
+   },
+   {
+    "te": "ఈశ్వరః",
+    "iast": "īśvaraḥ",
+    "meaning": "lord; master"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, the one boasting"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, the one boasting"
+   },
+   {
+    "te": "భోగీ",
+    "iast": "bhogī",
+    "meaning": "one who enjoys pleasures"
+   },
+   {
+    "te": "సిద్ధః",
+    "iast": "siddhaḥ",
+    "meaning": "accomplished; successful"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, the one boasting"
+   },
+   {
+    "te": "బలవాన్",
+    "iast": "balavān",
+    "meaning": "strong; powerful"
+   },
+   {
+    "te": "సుఖీ",
+    "iast": "sukhī",
+    "meaning": "happy"
+   }
+  ],
+  "summary": "The boasts Kṛṣṇa puts in their mouths turn from wealth to power. They claim to have killed one enemy, threaten to kill others, and picture themselves as masters who have achieved success and happiness.",
+  "tatparyam": "వారి గొప్పలు ఇలా సాగుతాయి. “ఆ శత్రువును నేనే చంపాను, మిగతావారినీ చంపుతాను. నేనే అధిపతిని, భోగాలు అనుభవించేది నేనే, అనుకున్నది సాధించాను, నాకు బలం ఉంది, నేను సుఖంగా ఉన్నాను.”",
+  "note": "Īśvara is the title these people claim for themselves in their boast. In 16.8 the same word appears within anīśvaram, their description of a world without a governing Lord."
+ },
+ {
+  "id": "bg16-15",
+  "num": 15,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆఢ్యోఽభిజనవానస్మి కోఽన్యోఽస్తి సదృశో మయా",
+    "iast": "āḍhyo'bhijanavānasmi ko'nyo'sti sadṛśo mayā",
+    "meaning": "“I am rich and well-born. Who else is equal to me?”"
+   },
+   {
+    "te": "యక్ష్యే దాస్యామి మోదిష్య ఇత్యజ్ఞానవిమోహితాః",
+    "iast": "yakṣye dāsyāmi modiṣya ityajñānavimohitāḥ",
+    "meaning": "“I will sacrifice, I will give, I will rejoice.” So they think, deluded by ignorance."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆఢ్యః",
+    "iast": "āḍhyaḥ",
+    "meaning": "rich; wealthy"
+   },
+   {
+    "te": "అభిజనవాన్",
+    "iast": "abhijanavān",
+    "meaning": "of high birth; from a prominent family"
+   },
+   {
+    "te": "అస్మి",
+    "iast": "asmi",
+    "meaning": "I am"
+   },
+   {
+    "te": "కః",
+    "iast": "kaḥ",
+    "meaning": "who"
+   },
+   {
+    "te": "అన్యః",
+    "iast": "anyaḥ",
+    "meaning": "else; other"
+   },
+   {
+    "te": "అస్తి",
+    "iast": "asti",
+    "meaning": "is; exists"
+   },
+   {
+    "te": "సదృశః",
+    "iast": "sadṛśaḥ",
+    "meaning": "equal; comparable"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "to me; compared with me"
+   },
+   {
+    "te": "యక్ష్యే",
+    "iast": "yakṣye",
+    "meaning": "I will perform a sacrifice"
+   },
+   {
+    "te": "దాస్యామి",
+    "iast": "dāsyāmi",
+    "meaning": "I will give"
+   },
+   {
+    "te": "మోదిష్యే",
+    "iast": "modiṣye",
+    "meaning": "I will rejoice"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marks the end of the boast"
+   },
+   {
+    "te": "అజ్ఞాన విమోహితాః",
+    "iast": "ajñāna-vimohitāḥ",
+    "meaning": "deluded by ignorance"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the series of boasts with claims of wealth and high birth and promises of sacrifice, giving, and enjoyment. He describes the people who think this way as deluded by ignorance.",
+  "tatparyam": "“నేను ధనవంతుడిని, గొప్ప వంశంలో పుట్టాను. నాకు సాటి ఎవరు? యజ్ఞాలు చేస్తాను, దానం చేస్తాను, ఆనందిస్తాను” అని అజ్ఞానం వల్ల భ్రమలో పడ్డవారు గొప్పలు చెప్పుకుంటారు.",
+  "note": "Iti closes the train of thought that begins in 16.13. The promised sacrifice and giving recall the divine qualities of 16.1, and 16.17 shows what sacrifice looks like when done for display."
+ },
+ {
+  "id": "bg16-16",
+  "num": 16,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనేకచిత్తవిభ్రాంతా మోహజాలసమావృతాః",
+    "iast": "anekacittavibhrāntā mohajālasamāvṛtāḥ",
+    "meaning": "Distracted by many thoughts and caught in a net of delusion…"
+   },
+   {
+    "te": "ప్రసక్తాః కామభోగేషు పతంతి నరకేఽశుచౌ",
+    "iast": "prasaktāḥ kāmabhogeṣu patanti narake'śucau",
+    "meaning": "…they cling to sensual pleasures and fall into a foul hell."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనేక చిత్త",
+    "iast": "aneka-citta",
+    "meaning": "many thoughts"
+   },
+   {
+    "te": "విభ్రాంతాః",
+    "iast": "vibhrāntāḥ",
+    "meaning": "distracted; bewildered"
+   },
+   {
+    "te": "మోహ జాల సమావృతాః",
+    "iast": "moha-jāla-samāvṛtāḥ",
+    "meaning": "enveloped in a net of delusion"
+   },
+   {
+    "te": "ప్రసక్తాః",
+    "iast": "prasaktāḥ",
+    "meaning": "deeply attached"
+   },
+   {
+    "te": "కామ భోగేషు",
+    "iast": "kāma-bhogeṣu",
+    "meaning": "to sensual pleasures"
+   },
+   {
+    "te": "పతంతి",
+    "iast": "patanti",
+    "meaning": "they fall"
+   },
+   {
+    "te": "నరకే",
+    "iast": "narake",
+    "meaning": "into hell"
+   },
+   {
+    "te": "అశుచౌ",
+    "iast": "aśucau",
+    "meaning": "foul; impure"
+   }
+  ],
+  "summary": "Kṛṣṇa returns to describing the people whose boasts he has just voiced. Distracted and entangled in delusion, they cling to sensual pleasures and fall into a foul hell.",
+  "tatparyam": "రకరకాల ఆలోచనలతో తికమకపడి, మోహం అనే వలలో చిక్కుకుని, వారు ఇంద్రియ సుఖాలకే అంటిపెట్టుకుంటారు. చివరికి మలినమైన నరకంలో పడతారని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The net of delusion echoes the cords of hope in 16.12. Both images portray entanglement, and 16.21 names the gates that lead into the hell described here."
+ },
+ {
+  "id": "bg16-17",
+  "num": 17,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆత్మసంభావితాః స్తబ్ధా ధనమానమదాన్వితాః",
+    "iast": "ātmasambhāvitāḥ stabdhā dhanamānamadānvitāḥ",
+    "meaning": "Self-important, unbending, and filled with the pride and arrogance that wealth brings…"
+   },
+   {
+    "te": "యజంతే నామయజ్ఞైస్తే దంభేనావిధిపూర్వకమ్",
+    "iast": "yajante nāmayajñaiste dambhenāvidhipūrvakam",
+    "meaning": "…they perform sacrifices in name alone, for show and without observing the prescribed procedure."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆత్మ సంభావితాః",
+    "iast": "ātma-sambhāvitāḥ",
+    "meaning": "self-important; admiring themselves"
+   },
+   {
+    "te": "స్తబ్ధాః",
+    "iast": "stabdhāḥ",
+    "meaning": "unbending; haughty"
+   },
+   {
+    "te": "ధన మాన మద అన్వితాః",
+    "iast": "dhana-māna-mada-anvitāḥ",
+    "meaning": "filled with the conceit and arrogance of wealth"
+   },
+   {
+    "te": "యజంతే",
+    "iast": "yajante",
+    "meaning": "they perform sacrifices"
+   },
+   {
+    "te": "నామ యజ్ఞైః",
+    "iast": "nāma-yajñaiḥ",
+    "meaning": "with sacrifices in name alone"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "they"
+   },
+   {
+    "te": "దంభేన",
+    "iast": "dambhena",
+    "meaning": "for show; with hypocrisy"
+   },
+   {
+    "te": "అవిధి పూర్వకమ్",
+    "iast": "avidhi-pūrvakam",
+    "meaning": "without following the prescribed procedure"
+   }
+  ],
+  "summary": "Kṛṣṇa turns to the practice of sacrifice among these people. Their pride in wealth carries over into rituals performed for display, without observing the prescribed procedure.",
+  "tatparyam": "తమను తాము గొప్పగా భావించుకునే వీళ్లు ఎవరికీ తలవంచరు. సంపద వల్ల కలిగిన గర్వం, పొగరుతో వారు చేసే యజ్ఞాలు పేరుకే. చేయాల్సిన విధిని పాటించకుండా, గొప్ప చూపించుకోవడానికే వాటిని చేస్తారు.",
+  "note": "In 17.11–17.13 Kṛṣṇa distinguishes sacrifices by motive and by observance of prescribed procedure. The sacrifice for show in 17.12 recalls the display described here."
+ },
+ {
+  "id": "bg16-18",
+  "num": 18,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అహంకారం బలం దర్పం కామం క్రోధం చ సంశ్రితాః",
+    "iast": "ahaṅkāraṁ balaṁ darpaṁ kāmaṁ krodhaṁ ca saṁśritāḥ",
+    "meaning": "Relying on ego, strength, arrogance, desire, and anger…"
+   },
+   {
+    "te": "మామాత్మపరదేహేషు ప్రద్విషంతోఽభ్యసూయకాః",
+    "iast": "māmātmaparadeheṣu pradviṣanto'bhyasūyakāḥ",
+    "meaning": "…they find fault and bear intense hatred toward me, present in their own bodies and in those of others."
+   }
+  ],
+  "words": [
+   {
+    "te": "అహంకారమ్",
+    "iast": "ahaṅkāram",
+    "meaning": "ego; self-importance"
+   },
+   {
+    "te": "బలమ్",
+    "iast": "balam",
+    "meaning": "strength; might"
+   },
+   {
+    "te": "దర్పమ్",
+    "iast": "darpam",
+    "meaning": "arrogance"
+   },
+   {
+    "te": "కామమ్",
+    "iast": "kāmam",
+    "meaning": "desire"
+   },
+   {
+    "te": "క్రోధమ్",
+    "iast": "krodham",
+    "meaning": "anger"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సంశ్రితాః",
+    "iast": "saṁśritāḥ",
+    "meaning": "relying on; taking refuge in"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me, Kṛṣṇa"
+   },
+   {
+    "te": "ఆత్మ పర దేహేషు",
+    "iast": "ātma-para-deheṣu",
+    "meaning": "in their own and others’ bodies"
+   },
+   {
+    "te": "ప్రద్విషంతః",
+    "iast": "pradviṣantaḥ",
+    "meaning": "hating intensely"
+   },
+   {
+    "te": "అభ్యసూయకాః",
+    "iast": "abhyasūyakāḥ",
+    "meaning": "resentful; given to finding fault"
+   }
+  ],
+  "summary": "Kṛṣṇa says that people who rely on ego, might, arrogance, desire, and anger show hostility toward him. He describes himself as present in their bodies and those of others.",
+  "tatparyam": "“అహంకారం, బలం, పొగరు, కామం, క్రోధం మీదే వీళ్లు ఆధారపడతారు. తప్పులే వెతికే వీళ్లు తమ శరీరాల్లోనూ ఇతరుల శరీరాల్లోనూ ఉన్న నన్ను తీవ్రంగా ద్వేషిస్తారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "In 15.15 Kṛṣṇa says that he is seated in everyone’s heart. Here ātma in ātma-para-deheṣu means “one’s own” and pairs with para, “others’.”"
+ },
+ {
+  "id": "bg16-19",
+  "num": 19,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తానహం ద్విషతః క్రూరాన్సంసారేషు నరాధమాన్",
+    "iast": "tānahaṁ dviṣataḥ krūrānsaṁsāreṣu narādhamān",
+    "meaning": "In the cycle of rebirth, it is these hateful, cruel people, the lowest among humans, whom I…"
+   },
+   {
+    "te": "క్షిపామ్యజస్రమశుభానాసురీష్వేవ యోనిషు",
+    "iast": "kṣipāmyajasramaśubhānāsurīṣveva yoniṣu",
+    "meaning": "…continually cast into demonic births alone, wicked as they are."
+   }
+  ],
+  "words": [
+   {
+    "te": "తాన్",
+    "iast": "tān",
+    "meaning": "those people"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Kṛṣṇa"
+   },
+   {
+    "te": "ద్విషతః",
+    "iast": "dviṣataḥ",
+    "meaning": "hateful; full of hatred"
+   },
+   {
+    "te": "క్రూరాన్",
+    "iast": "krūrān",
+    "meaning": "cruel"
+   },
+   {
+    "te": "సంసారేషు",
+    "iast": "saṁsāreṣu",
+    "meaning": "in the rounds of rebirth"
+   },
+   {
+    "te": "నర అధమాన్",
+    "iast": "nara-adhamān",
+    "meaning": "the lowest among humans"
+   },
+   {
+    "te": "క్షిపామి",
+    "iast": "kṣipāmi",
+    "meaning": "I cast; I throw"
+   },
+   {
+    "te": "అజస్రమ్",
+    "iast": "ajasram",
+    "meaning": "continually"
+   },
+   {
+    "te": "అశుభాన్",
+    "iast": "aśubhān",
+    "meaning": "evildoers"
+   },
+   {
+    "te": "ఆసురీషు",
+    "iast": "āsurīṣu",
+    "meaning": "demonic"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "only; alone"
+   },
+   {
+    "te": "యోనిషు",
+    "iast": "yoniṣu",
+    "meaning": "into wombs; into kinds of birth"
+   }
+  ],
+  "summary": "Kṛṣṇa says he repeatedly casts the hateful and cruel people he has described into demonic births. The image of rebirth extends the consequences of their hostility beyond a single life.",
+  "tatparyam": "ద్వేషంతో నిండిన, క్రూరంగా ప్రవర్తించే ఆ దుర్మార్గులు మనుషుల్లో అతి నీచులు. వారిని సంసార చక్రంలో పదేపదే ఆసురీ జన్మల్లోకే పడేస్తానని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Yoni literally means “womb” or “source.” It denotes a kind of birth here, and 16.20 makes the repetition explicit with janmani janmani, “birth after birth.”"
+ },
+ {
+  "id": "bg16-20",
+  "num": 20,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఆసురీం యోనిమాపన్నా మూఢా జన్మని జన్మని",
+    "iast": "āsurīṁ yonimāpannā mūḍhā janmani janmani",
+    "meaning": "Born into demonic conditions life after life, these deluded people…"
+   },
+   {
+    "te": "మామప్రాప్యైవ కౌంతేయ తతో యాంత్యధమాం గతిమ్",
+    "iast": "māmaprāpyaiva kaunteya tato yāntyadhamāṁ gatim",
+    "meaning": "…go on to an even lower state, O Kaunteya (Arjuna), without ever reaching me."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆసురీమ్",
+    "iast": "āsurīm",
+    "meaning": "demonic"
+   },
+   {
+    "te": "యోనిమ్",
+    "iast": "yonim",
+    "meaning": "womb; kind of birth"
+   },
+   {
+    "te": "ఆపన్నాః",
+    "iast": "āpannāḥ",
+    "meaning": "having entered; having come into"
+   },
+   {
+    "te": "మూఢాః",
+    "iast": "mūḍhāḥ",
+    "meaning": "deluded people"
+   },
+   {
+    "te": "జన్మని",
+    "iast": "janmani",
+    "meaning": "in a birth"
+   },
+   {
+    "te": "జన్మని",
+    "iast": "janmani",
+    "meaning": "in a birth"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me, Kṛṣṇa"
+   },
+   {
+    "te": "అప్రాప్య",
+    "iast": "aprāpya",
+    "meaning": "without reaching"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī, Arjuna"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "from there; then"
+   },
+   {
+    "te": "యాంతి",
+    "iast": "yānti",
+    "meaning": "they go"
+   },
+   {
+    "te": "అధమామ్",
+    "iast": "adhamām",
+    "meaning": "lower; lowest"
+   },
+   {
+    "te": "గతిమ్",
+    "iast": "gatim",
+    "meaning": "state; destination"
+   }
+  ],
+  "summary": "Kṛṣṇa describes the downward course of the people born again and again into demonic conditions. They fail to reach him and go to an even lower state.",
+  "tatparyam": "“అర్జునా, మోహంలో ఉన్నవారు మళ్లీ మళ్లీ ఆసురీ జన్మలే ఎత్తుతారు. నన్ను చేరుకోకుండానే ఇంకా దిగువ స్థితికి వెళ్తారు” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "The repeated locative janmani gives the sense “in every successive birth.” The lower gati, or destination, is the counterpart of the highest gati described in 16.22."
+ },
+ {
+  "id": "bg16-21",
+  "num": 21,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "త్రివిధం నరకస్యేదం ద్వారం నాశనమాత్మనః",
+    "iast": "trividhaṁ narakasyedaṁ dvāraṁ nāśanamātmanaḥ",
+    "meaning": "This gate to hell that brings a person to ruin is threefold…"
+   },
+   {
+    "te": "కామః క్రోధస్తథా లోభస్తస్మాదేతత్త్రయం త్యజేత్",
+    "iast": "kāmaḥ krodhastathā lobhastasmādetattrayaṁ tyajet",
+    "meaning": "…desire, anger, and greed. Therefore one should give up all three."
+   }
+  ],
+  "words": [
+   {
+    "te": "త్రి విధమ్",
+    "iast": "tri-vidham",
+    "meaning": "threefold; of three kinds"
+   },
+   {
+    "te": "నరకస్య",
+    "iast": "narakasya",
+    "meaning": "of hell"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "ద్వారమ్",
+    "iast": "dvāram",
+    "meaning": "gate; entrance"
+   },
+   {
+    "te": "నాశనమ్",
+    "iast": "nāśanam",
+    "meaning": "ruin; destruction"
+   },
+   {
+    "te": "ఆత్మనః",
+    "iast": "ātmanaḥ",
+    "meaning": "of oneself"
+   },
+   {
+    "te": "కామః",
+    "iast": "kāmaḥ",
+    "meaning": "desire"
+   },
+   {
+    "te": "క్రోధః",
+    "iast": "krodhaḥ",
+    "meaning": "anger"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "and also"
+   },
+   {
+    "te": "లోభః",
+    "iast": "lobhaḥ",
+    "meaning": "greed"
+   },
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore"
+   },
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this"
+   },
+   {
+    "te": "త్రయమ్",
+    "iast": "trayam",
+    "meaning": "the three together"
+   },
+   {
+    "te": "త్యజేత్",
+    "iast": "tyajet",
+    "meaning": "one should give up"
+   }
+  ],
+  "summary": "Kṛṣṇa distills the preceding account into three forces that lead to ruin. He calls desire, anger, and greed the gates to hell and urges Arjuna to give up all three.",
+  "tatparyam": "నరకానికి తీసుకెళ్లి మనిషిని నాశనం చేసే మూడు ద్వారాలు కామం, క్రోధం, లోభం. అందుకే ఈ మూడింటినీ వదిలేయాలని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Desire and anger appear together in 16.12 and again in 16.18. The addition of greed here brings the pursuit of wealth in 16.12–16.13 into the same picture."
+ },
+ {
+  "id": "bg16-22",
+  "num": 22,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఏతైర్విముక్తః కౌంతేయ తమోద్వారైస్త్రిభిర్నరః",
+    "iast": "etairvimuktaḥ kaunteya tamodvāraistribhirnaraḥ",
+    "meaning": "Freed from these three gates of darkness, O Kaunteya (Arjuna), a person…"
+   },
+   {
+    "te": "ఆచరత్యాత్మనః శ్రేయస్తతో యాతి పరాం గతిమ్",
+    "iast": "ācaratyātmanaḥ śreyastato yāti parāṁ gatim",
+    "meaning": "…does what is good for themselves and so reaches the highest goal."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏతైః",
+    "iast": "etaiḥ",
+    "meaning": "from these"
+   },
+   {
+    "te": "విముక్తః",
+    "iast": "vimuktaḥ",
+    "meaning": "freed; released"
+   },
+   {
+    "te": "కౌంతేయ",
+    "iast": "kaunteya",
+    "meaning": "O son of Kuntī, Arjuna"
+   },
+   {
+    "te": "తమః ద్వారైః",
+    "iast": "tamaḥ-dvāraiḥ",
+    "meaning": "from the gates of darkness"
+   },
+   {
+    "te": "త్రిభిః",
+    "iast": "tribhiḥ",
+    "meaning": "from the three"
+   },
+   {
+    "te": "నరః",
+    "iast": "naraḥ",
+    "meaning": "a person"
+   },
+   {
+    "te": "ఆచరతి",
+    "iast": "ācarati",
+    "meaning": "practices; does"
+   },
+   {
+    "te": "ఆత్మనః",
+    "iast": "ātmanaḥ",
+    "meaning": "for oneself"
+   },
+   {
+    "te": "శ్రేయః",
+    "iast": "śreyaḥ",
+    "meaning": "true welfare; lasting good"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "thereby; from that"
+   },
+   {
+    "te": "యాతి",
+    "iast": "yāti",
+    "meaning": "goes; reaches"
+   },
+   {
+    "te": "పరామ్",
+    "iast": "parām",
+    "meaning": "highest; supreme"
+   },
+   {
+    "te": "గతిమ్",
+    "iast": "gatim",
+    "meaning": "goal; destination"
+   }
+  ],
+  "summary": "Kṛṣṇa describes what becomes possible once a person is free of desire, anger, and greed. Such a person can act for their own deeper good and go on to reach the highest goal.",
+  "tatparyam": "అర్జునా, చీకటిలోకి తీసుకెళ్లే ఆ మూడు ద్వారాల నుంచి బయటపడినవాడు తనకు నిజంగా మేలు కలిగించే పనులు చేస్తాడు. అలా అతను అన్నిటికన్నా ఉన్నతమైన స్థితికి చేరుకుంటాడని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "In 2.7 Arjuna asks Kṛṣṇa to tell him what is truly for his good, using the same word śreyas. Here Kṛṣṇa links that good to conduct made possible by giving up the three hindrances."
+ },
+ {
+  "id": "bg16-23",
+  "num": 23,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "యః శాస్త్రవిధిముత్సృజ్య వర్తతే కామకారతః",
+    "iast": "yaḥ śāstravidhimutsṛjya vartate kāmakārataḥ",
+    "meaning": "Whoever sets aside the guidance of scripture and acts as desire dictates…"
+   },
+   {
+    "te": "న స సిద్ధిమవాప్నోతి న సుఖం న పరాం గతిమ్",
+    "iast": "na sa siddhimavāpnoti na sukhaṁ na parāṁ gatim",
+    "meaning": "…attains neither fulfillment, nor happiness, nor the highest goal."
+   }
+  ],
+  "words": [
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever; the person who"
+   },
+   {
+    "te": "శాస్త్ర విధిమ్",
+    "iast": "śāstra-vidhim",
+    "meaning": "the guidance of scripture"
+   },
+   {
+    "te": "ఉత్సృజ్య",
+    "iast": "utsṛjya",
+    "meaning": "setting aside; disregarding"
+   },
+   {
+    "te": "వర్తతే",
+    "iast": "vartate",
+    "meaning": "acts; conducts oneself"
+   },
+   {
+    "te": "కామ కారతః",
+    "iast": "kāma-kārataḥ",
+    "meaning": "as desire dictates"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "సిద్ధిమ్",
+    "iast": "siddhim",
+    "meaning": "fulfillment; spiritual attainment"
+   },
+   {
+    "te": "అవాప్నోతి",
+    "iast": "avāpnoti",
+    "meaning": "attains; obtains"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "సుఖమ్",
+    "iast": "sukham",
+    "meaning": "happiness"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "పరామ్",
+    "iast": "parām",
+    "meaning": "highest"
+   },
+   {
+    "te": "గతిమ్",
+    "iast": "gatim",
+    "meaning": "goal; destination"
+   }
+  ],
+  "summary": "Kṛṣṇa says that someone who sets aside scriptural guidance and acts as desire dictates misses fulfillment, happiness, and the highest goal. This prepares for his closing instruction to Arjuna.",
+  "tatparyam": "శాస్త్రం చెప్పిన విధిని పక్కన పెట్టి, కామానికి లోబడి నడుచుకునేవాడికి సిద్ధీ సుఖమూ దక్కవు. అన్నిటికన్నా ఉన్నతమైన స్థితికీ చేరుకోడని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Vidhi means an instruction or prescription. The next verse shows the practical question such instructions address, namely which actions to undertake and which to avoid."
+ },
+ {
+  "id": "bg16-24",
+  "num": 24,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తస్మాచ్ఛాస్త్రం ప్రమాణం తే కార్యాకార్యవ్యవస్థితౌ",
+    "iast": "tasmācchāstraṁ pramāṇaṁ te kāryākāryavyavasthitau",
+    "meaning": "Therefore, let scripture be your authority in deciding what should be done and what should be avoided."
+   },
+   {
+    "te": "జ్ఞాత్వా శాస్త్రవిధానోక్తం కర్మ కర్తుమిహార్హసి",
+    "iast": "jñātvā śāstravidhānoktaṁ karma kartumihārhasi",
+    "meaning": "Once you know what scripture prescribes, you should carry out that action here."
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore"
+   },
+   {
+    "te": "శాస్త్రమ్",
+    "iast": "śāstram",
+    "meaning": "scripture; authoritative teaching"
+   },
+   {
+    "te": "ప్రమాణమ్",
+    "iast": "pramāṇam",
+    "meaning": "authority; means of knowing"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "for you"
+   },
+   {
+    "te": "కార్య అకార్య వ్యవస్థితౌ",
+    "iast": "kārya-akārya-vyavasthitau",
+    "meaning": "in deciding what to do and what to avoid"
+   },
+   {
+    "te": "జ్ఞాత్వా",
+    "iast": "jñātvā",
+    "meaning": "having understood"
+   },
+   {
+    "te": "శాస్త్ర విధాన ఉక్తమ్",
+    "iast": "śāstra-vidhāna-uktam",
+    "meaning": "stated in the prescriptions of scripture"
+   },
+   {
+    "te": "కర్మ",
+    "iast": "karma",
+    "meaning": "action"
+   },
+   {
+    "te": "కర్తుమ్",
+    "iast": "kartum",
+    "meaning": "to do; to carry out"
+   },
+   {
+    "te": "ఇహ",
+    "iast": "iha",
+    "meaning": "here; in this life"
+   },
+   {
+    "te": "అర్హసి",
+    "iast": "arhasi",
+    "meaning": "you should; it befits you"
+   }
+  ],
+  "summary": "Kṛṣṇa closes by telling Arjuna to take scripture as his guide when deciding what to do and what to avoid. Once he has understood the prescribed action, he is to carry it out.",
+  "tatparyam": "“కాబట్టి ఏది చేయాలో, ఏది చేయకూడదో తేల్చుకోవడానికి శాస్త్రమే నీకు ప్రమాణం. శాస్త్రం నిర్దేశించిన కర్మ ఏదో తెలుసుకుని, ఇక్కడ దాన్ని చేయాలి” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Pramāṇa here is a reliable way of knowing what to do. In 17.1 Arjuna follows up by asking about people who set aside scriptural prescriptions yet worship with faith."
+ }
+]

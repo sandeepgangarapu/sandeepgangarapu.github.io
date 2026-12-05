@@ -1,0 +1,5543 @@
+[
+ {
+  "id": "bg11-01",
+  "num": 1,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "మదనుగ్రహాయ పరమం గుహ్యమధ్యాత్మసంజ్ఞితమ్",
+    "iast": "madanugrahāya paramaṁ guhyamadhyātmasañjñitam",
+    "meaning": "The deepest secret, known as the teaching about the Self, was meant for my benefit…"
+   },
+   {
+    "te": "యత్త్వయోక్తం వచస్తేన మోహోఽయం విగతో మమ",
+    "iast": "yattvayoktaṁ vacastena moho'yaṁ vigato mama",
+    "meaning": "…and through those words you spoke, this confusion of mine has cleared."
+   }
+  ],
+  "words": [
+   {
+    "te": "మత్ అనుగ్రహాయ",
+    "iast": "mat-anugrahāya",
+    "meaning": "for my benefit"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "the deepest; the highest"
+   },
+   {
+    "te": "గుహ్యమ్",
+    "iast": "guhyam",
+    "meaning": "secret; a secret teaching"
+   },
+   {
+    "te": "అధ్యాత్మ సంజ్ఞితమ్",
+    "iast": "adhyātma-sañjñitam",
+    "meaning": "known as the teaching about the Self"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which"
+   },
+   {
+    "te": "త్వయా",
+    "iast": "tvayā",
+    "meaning": "by you"
+   },
+   {
+    "te": "ఉక్తమ్",
+    "iast": "uktam",
+    "meaning": "spoken"
+   },
+   {
+    "te": "వచః",
+    "iast": "vacaḥ",
+    "meaning": "the words; the teaching"
+   },
+   {
+    "te": "తేన",
+    "iast": "tena",
+    "meaning": "through that"
+   },
+   {
+    "te": "మోహః",
+    "iast": "mohaḥ",
+    "meaning": "confusion; delusion"
+   },
+   {
+    "te": "అయమ్",
+    "iast": "ayam",
+    "meaning": "this"
+   },
+   {
+    "te": "విగతః",
+    "iast": "vigataḥ",
+    "meaning": "has gone away"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "of mine"
+   }
+  ],
+  "summary": "Arjuna opens by saying that Kṛṣṇa’s secret teaching about the Self, shared for his benefit, has cleared his confusion. He then recalls what he heard about the world and Kṛṣṇa’s greatness.",
+  "tatparyam": "“నా మేలు కోసం నువ్వు ఆత్మ గురించి ఎంతో రహస్యమైన విషయాన్ని చెప్పావు. నువ్వు చెప్పిన ఆ మాటలతో నాలో ఉన్న అయోమయం తొలగిపోయింది” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.",
+  "note": "The opening pāda, madanugrahāya paramaṁ, has nine syllables. That makes the first printed line seventeen syllables long, one more than the usual sixteen in anuṣṭubh."
+ },
+ {
+  "id": "bg11-02",
+  "num": 2,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "భవాప్యయౌ హి భూతానాం శ్రుతౌ విస్తరశో మయా",
+    "iast": "bhavāpyayau hi bhūtānāṁ śrutau vistaraśo mayā",
+    "meaning": "I have heard in detail about the origin and dissolution of beings…"
+   },
+   {
+    "te": "త్వత్తః కమలపత్రాక్ష మాహాత్మ్యమపి చావ్యయమ్",
+    "iast": "tvattaḥ kamalapatrākṣa māhātmyamapi cāvyayam",
+    "meaning": "…from you, O Lotus-eyed One (Kṛṣṇa), and about your undying greatness as well."
+   }
+  ],
+  "words": [
+   {
+    "te": "భవ అప్యయౌ",
+    "iast": "bhava-apyayau",
+    "meaning": "origin and dissolution"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed"
+   },
+   {
+    "te": "భూతానామ్",
+    "iast": "bhūtānām",
+    "meaning": "of beings"
+   },
+   {
+    "te": "శ్రుతౌ",
+    "iast": "śrutau",
+    "meaning": "have been heard"
+   },
+   {
+    "te": "విస్తరశః",
+    "iast": "vistaraśaḥ",
+    "meaning": "in detail"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "త్వత్తః",
+    "iast": "tvattaḥ",
+    "meaning": "from you"
+   },
+   {
+    "te": "కమల పత్ర అక్ష",
+    "iast": "kamala-patra-akṣa",
+    "meaning": "O one with eyes like lotus petals"
+   },
+   {
+    "te": "మాహాత్మ్యమ్",
+    "iast": "māhātmyam",
+    "meaning": "greatness; majesty"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "undying; imperishable"
+   }
+  ],
+  "summary": "Arjuna recalls Kṛṣṇa’s account of how beings come into existence and pass away, as well as what he has heard of Kṛṣṇa’s lasting greatness. This leads to his request to see Kṛṣṇa’s form.",
+  "tatparyam": "“తామర రేకుల్లాంటి కళ్లున్న కృష్ణా, ప్రాణులు ఎలా పుడతాయో, ఎలా అంతమవుతాయో నీ నుంచి వివరంగా విన్నాను. ఎప్పటికీ తగ్గని నీ గొప్పతనం గురించి కూడా విన్నాను” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Bhava and apyaya form a pair meaning coming into being and passing away. Compare 9.7–9.8, where Kṛṣṇa describes beings dissolving at the end of a cycle and coming forth again."
+ },
+ {
+  "id": "bg11-03",
+  "num": 3,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఏవమేతద్యథాత్థ త్వమాత్మానం పరమేశ్వర",
+    "iast": "evametadyathāttha tvamātmānaṁ parameśvara",
+    "meaning": "It is just as you have said about yourself, O Supreme Lord (Kṛṣṇa)."
+   },
+   {
+    "te": "ద్రష్టుమిచ్ఛామి తే రూపమైశ్వరం పురుషోత్తమ",
+    "iast": "draṣṭumicchāmi te rūpamaiśvaraṁ puruṣottama",
+    "meaning": "O Supreme Person, I want to see your divine form."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "so; in this way"
+   },
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this; what you said"
+   },
+   {
+    "te": "యథా",
+    "iast": "yathā",
+    "meaning": "just as"
+   },
+   {
+    "te": "ఆత్థ",
+    "iast": "āttha",
+    "meaning": "you have said"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "ఆత్మానమ్",
+    "iast": "ātmānam",
+    "meaning": "about yourself"
+   },
+   {
+    "te": "పరమ ఈశ్వర",
+    "iast": "parama-īśvara",
+    "meaning": "O Supreme Lord"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "ఇచ్ఛామి",
+    "iast": "icchāmi",
+    "meaning": "I wish"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "your"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "ఐశ్వరమ్",
+    "iast": "aiśvaram",
+    "meaning": "divine; belonging to the Lord"
+   },
+   {
+    "te": "పురుష ఉత్తమ",
+    "iast": "puruṣa-uttama",
+    "meaning": "O Supreme Person"
+   }
+  ],
+  "summary": "Arjuna accepts what Kṛṣṇa has said about himself. After hearing Kṛṣṇa speak of his greatness, Arjuna now wants to see his divine form for himself.",
+  "tatparyam": "“కృష్ణా, నీ గురించి నువ్వు చెప్పింది నిజమే. ఇప్పుడు నీ దివ్యరూపాన్ని చూడాలని ఉంది” అని అర్జునుడు తన కోరికను చెబుతున్నాడు.",
+  "note": "In 15.18 Kṛṣṇa explains the title Puruṣottama, “Supreme Person,” by saying that he transcends both the perishable and the imperishable."
+ },
+ {
+  "id": "bg11-04",
+  "num": 4,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మన్యసే యది తచ్ఛక్యం మయా ద్రష్టుమితి ప్రభో",
+    "iast": "manyase yadi tacchakyaṁ mayā draṣṭumiti prabho",
+    "meaning": "O Lord (Kṛṣṇa), if you think it is possible for me to see that form…"
+   },
+   {
+    "te": "యోగేశ్వర తతో మే త్వం దర్శయాత్మానమవ్యయమ్",
+    "iast": "yogeśvara tato me tvaṁ darśayātmānamavyayam",
+    "meaning": "…then, O Lord of Yoga, show me your imperishable Self."
+   }
+  ],
+  "words": [
+   {
+    "te": "మన్యసే",
+    "iast": "manyase",
+    "meaning": "you think; you consider"
+   },
+   {
+    "te": "యది",
+    "iast": "yadi",
+    "meaning": "if"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that; the form"
+   },
+   {
+    "te": "శక్యమ్",
+    "iast": "śakyam",
+    "meaning": "possible"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "marks what is thought"
+   },
+   {
+    "te": "ప్రభో",
+    "iast": "prabho",
+    "meaning": "O Lord"
+   },
+   {
+    "te": "యోగ ఈశ్వర",
+    "iast": "yoga-īśvara",
+    "meaning": "O Lord of Yoga"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "దర్శయ",
+    "iast": "darśaya",
+    "meaning": "show; reveal"
+   },
+   {
+    "te": "ఆత్మానమ్",
+    "iast": "ātmānam",
+    "meaning": "your Self"
+   },
+   {
+    "te": "అవ్యయమ్",
+    "iast": "avyayam",
+    "meaning": "imperishable"
+   }
+  ],
+  "summary": "Arjuna leaves it to Kṛṣṇa to judge whether he can see the form. If Kṛṣṇa thinks it possible, Arjuna asks him to reveal his imperishable Self.",
+  "tatparyam": "“యోగానికి అధిపతివైన కృష్ణా, ఆ రూపాన్ని నేను చూడగలనని నీకు అనిపిస్తే, ఎప్పటికీ నశించని నీ స్వరూపాన్ని నాకు చూపించు” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "Arjuna’s condition anticipates Kṛṣṇa’s reply in 11.8. Kṛṣṇa tells him what kind of sight the vision requires and gives him that sight."
+ },
+ {
+  "id": "bg11-05",
+  "num": 5,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "పశ్య మే పార్థ రూపాణి శతశోఽథ సహస్రశః",
+    "iast": "paśya me pārtha rūpāṇi śataśo'tha sahasraśaḥ",
+    "meaning": "See my forms, O Pārtha (Arjuna), in their hundreds and thousands…"
+   },
+   {
+    "te": "నానావిధాని దివ్యాని నానావర్ణాకృతీని చ",
+    "iast": "nānāvidhāni divyāni nānāvarṇākṛtīni ca",
+    "meaning": "…divine forms of many kinds, with different colors and shapes."
+   }
+  ],
+  "words": [
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "see; behold"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my"
+   },
+   {
+    "te": "పార్థ",
+    "iast": "pārtha",
+    "meaning": "O son of Pṛthā (Kuntī)"
+   },
+   {
+    "te": "రూపాణి",
+    "iast": "rūpāṇi",
+    "meaning": "forms"
+   },
+   {
+    "te": "శతశః",
+    "iast": "śataśaḥ",
+    "meaning": "by the hundreds"
+   },
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "and then; and"
+   },
+   {
+    "te": "సహస్రశః",
+    "iast": "sahasraśaḥ",
+    "meaning": "by the thousands"
+   },
+   {
+    "te": "నానా విధాని",
+    "iast": "nānā-vidhāni",
+    "meaning": "of many kinds"
+   },
+   {
+    "te": "దివ్యాని",
+    "iast": "divyāni",
+    "meaning": "divine"
+   },
+   {
+    "te": "నానా వర్ణ ఆకృతీని",
+    "iast": "nānā-varṇa-ākṛtīni",
+    "meaning": "of many colors and shapes"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   }
+  ],
+  "summary": "Kṛṣṇa answers Arjuna’s request by inviting him to see hundreds and thousands of divine forms. He draws Arjuna’s attention to their many kinds, colors, and shapes.",
+  "tatparyam": "“అర్జునా, నా వందలాది, వేలాది దివ్యరూపాలను చూడు. అవి ఎన్నో రకాలు, వాటి రంగులూ ఆకారాలూ వేర్వేరుగా ఉంటాయి” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "The endings of śataśaḥ and sahasraśaḥ give the sense “by the hundreds” and “by the thousands.” Varṇa here means color, alongside ākṛti, shape."
+ },
+ {
+  "id": "bg11-06",
+  "num": 6,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "పశ్యాదిత్యాన్వసూన్రుద్రానశ్వినౌ మరుతస్తథా",
+    "iast": "paśyādityānvasūnrudrānaśvinau marutastathā",
+    "meaning": "See the Ādityas, Vasus, Rudras, the two Aśvins, and the Maruts as well."
+   },
+   {
+    "te": "బహూన్యదృష్టపూర్వాణి పశ్యాశ్చర్యాణి భారత",
+    "iast": "bahūnyadṛṣṭapūrvāṇi paśyāścaryāṇi bhārata",
+    "meaning": "O Bhārata (Arjuna), see many wonders never seen before."
+   }
+  ],
+  "words": [
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "see; behold"
+   },
+   {
+    "te": "ఆదిత్యాన్",
+    "iast": "ādityān",
+    "meaning": "the Ādityas"
+   },
+   {
+    "te": "వసూన్",
+    "iast": "vasūn",
+    "meaning": "the Vasus"
+   },
+   {
+    "te": "రుద్రాన్",
+    "iast": "rudrān",
+    "meaning": "the Rudras"
+   },
+   {
+    "te": "అశ్వినౌ",
+    "iast": "aśvinau",
+    "meaning": "the two Aśvins"
+   },
+   {
+    "te": "మరుతః",
+    "iast": "marutaḥ",
+    "meaning": "the Maruts"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "also; likewise"
+   },
+   {
+    "te": "బహూని",
+    "iast": "bahūni",
+    "meaning": "many"
+   },
+   {
+    "te": "అదృష్ట పూర్వాణి",
+    "iast": "adṛṣṭa-pūrvāṇi",
+    "meaning": "never seen before"
+   },
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "see; behold"
+   },
+   {
+    "te": "ఆశ్చర్యాణి",
+    "iast": "āścaryāṇi",
+    "meaning": "wonders"
+   },
+   {
+    "te": "భారత",
+    "iast": "bhārata",
+    "meaning": "O descendant of Bharata"
+   }
+  ],
+  "summary": "Kṛṣṇa names five groups of gods that Arjuna will see in the divine form. He also invites him to take in many wonders he has never seen before.",
+  "tatparyam": "“అర్జునా, ఆదిత్యుల్ని, వసువుల్ని, రుద్రుల్ని, అశ్వినీ దేవతలిద్దరినీ, మరుత్తుల్ని చూడు. ఇంతకుముందెన్నడూ చూడని ఎన్నో అద్భుతాలను కూడా చూడు” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "Aśvinau is a dual form referring to the two Aśvins. The groups named here appear again in 11.22, where Arjuna describes them gazing at the cosmic form."
+ },
+ {
+  "id": "bg11-07",
+  "num": 7,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "ఇహైకస్థం జగత్కృత్స్నం పశ్యాద్య సచరాచరమ్",
+    "iast": "ihaikasthaṁ jagatkṛtsnaṁ paśyādya sacarācaram",
+    "meaning": "See here now the whole universe gathered in one place, with all that moves and all that stays still…"
+   },
+   {
+    "te": "మమ దేహే గుడాకేశ యచ్చాన్యద్ద్రష్టుమిచ్ఛసి",
+    "iast": "mama dehe guḍākeśa yaccānyaddraṣṭumicchasi",
+    "meaning": "…in my body, O Guḍākeśa (Arjuna), along with whatever else you wish to see."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఇహ",
+    "iast": "iha",
+    "meaning": "here"
+   },
+   {
+    "te": "ఏక స్థమ్",
+    "iast": "eka-stham",
+    "meaning": "gathered in one place"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the universe"
+   },
+   {
+    "te": "కృత్స్నమ్",
+    "iast": "kṛtsnam",
+    "meaning": "whole; entire"
+   },
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "see"
+   },
+   {
+    "te": "అద్య",
+    "iast": "adya",
+    "meaning": "now; today"
+   },
+   {
+    "te": "స చర అచరమ్",
+    "iast": "sa-cara-acaram",
+    "meaning": "with all that moves and all that stays still"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my"
+   },
+   {
+    "te": "దేహే",
+    "iast": "dehe",
+    "meaning": "in the body"
+   },
+   {
+    "te": "గుడాకా ఈశ",
+    "iast": "guḍākā-īśa",
+    "meaning": "O master of sleep, Arjuna"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అన్యత్",
+    "iast": "anyat",
+    "meaning": "else"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "ఇచ్ఛసి",
+    "iast": "icchasi",
+    "meaning": "you wish"
+   }
+  ],
+  "summary": "Kṛṣṇa invites Arjuna to see the whole universe together in his body, including everything moving and still. He offers to show Arjuna whatever else he wants to see.",
+  "tatparyam": "“అర్జునా, కదిలేవాటితో, కదలనివాటితో సహా విశ్వమంతా ఇప్పుడు నా దేహంలో ఒక్కచోటే చూడు. ఇంకా నువ్వు చూడాలనుకున్నదేదైనా ఉంటే అదీ చూడు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Guḍākeśa is traditionally understood as “master of sleep” or “thick-haired.” Kṛṣṇa uses the same name in 10.20 when calling himself the Self within all beings."
+ },
+ {
+  "id": "bg11-08",
+  "num": 8,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "న తు మాం శక్యసే ద్రష్టుమనేనైవ స్వచక్షుషా",
+    "iast": "na tu māṁ śakyase draṣṭumanenaiva svacakṣuṣā",
+    "meaning": "But with these eyes of yours alone you cannot see me."
+   },
+   {
+    "te": "దివ్యం దదామి తే చక్షుః పశ్య మే యోగమైశ్వరమ్",
+    "iast": "divyaṁ dadāmi te cakṣuḥ paśya me yogamaiśvaram",
+    "meaning": "I give you divine sight. Now see my divine power."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; however"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "శక్యసే",
+    "iast": "śakyase",
+    "meaning": "you are able"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "అనేన",
+    "iast": "anena",
+    "meaning": "with this"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone; merely"
+   },
+   {
+    "te": "స్వ చక్షుషా",
+    "iast": "sva-cakṣuṣā",
+    "meaning": "with your own eyesight"
+   },
+   {
+    "te": "దివ్యమ్",
+    "iast": "divyam",
+    "meaning": "divine"
+   },
+   {
+    "te": "దదామి",
+    "iast": "dadāmi",
+    "meaning": "I give"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "చక్షుః",
+    "iast": "cakṣuḥ",
+    "meaning": "sight; eye"
+   },
+   {
+    "te": "పశ్య",
+    "iast": "paśya",
+    "meaning": "see; behold"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my"
+   },
+   {
+    "te": "యోగమ్",
+    "iast": "yogam",
+    "meaning": "power to reveal the cosmic form"
+   },
+   {
+    "te": "ఐశ్వరమ్",
+    "iast": "aiśvaram",
+    "meaning": "sovereign; divine"
+   }
+  ],
+  "summary": "Kṛṣṇa tells Arjuna that his ordinary sight cannot take in the form. He grants Arjuna divine sight so that he can see the power Kṛṣṇa is about to display.",
+  "tatparyam": "“నీ కళ్లతో మాత్రమే నన్ను చూడలేవు. అందుకే నీకు దివ్యదృష్టిని ఇస్తున్నాను. ఇప్పుడు నా దివ్యశక్తిని చూడు” అని శ్రీకృష్ణుడు అర్జునుడితో అంటున్నాడు.",
+  "note": "Yoga here refers to Kṛṣṇa’s power to reveal the cosmic form. He speaks of showing that form through his own yoga again in 11.47."
+ },
+ {
+  "id": "bg11-09",
+  "num": 9,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "sanjaya",
+    "te": "ఏవముక్త్వా తతో రాజన్మహాయోగేశ్వరో హరిః",
+    "iast": "evamuktvā tato rājanmahāyogeśvaro hariḥ",
+    "meaning": "Then, O king (Dhṛtarāṣṭra), after speaking thus, Hari (Kṛṣṇa), the great Lord of Yoga…"
+   },
+   {
+    "te": "దర్శయామాస పార్థాయ పరమం రూపమైశ్వరమ్",
+    "iast": "darśayāmāsa pārthāya paramaṁ rūpamaiśvaram",
+    "meaning": "…revealed his supreme divine form to Pārtha (Arjuna)…"
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏవమ్",
+    "iast": "evam",
+    "meaning": "thus; in this way"
+   },
+   {
+    "te": "ఉక్త్వా",
+    "iast": "uktvā",
+    "meaning": "having spoken"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then"
+   },
+   {
+    "te": "రాజన్",
+    "iast": "rājan",
+    "meaning": "O king, Dhṛtarāṣṭra"
+   },
+   {
+    "te": "మహా యోగ ఈశ్వరః",
+    "iast": "mahā-yoga-īśvaraḥ",
+    "meaning": "the great Lord of Yoga"
+   },
+   {
+    "te": "హరిః",
+    "iast": "hariḥ",
+    "meaning": "Hari; a name of Kṛṣṇa"
+   },
+   {
+    "te": "దర్శయామ్",
+    "iast": "darśayām",
+    "meaning": "with āsa, showed"
+   },
+   {
+    "te": "ఆస",
+    "iast": "āsa",
+    "meaning": "auxiliary of darśayām, “showed”"
+   },
+   {
+    "te": "పార్థాయ",
+    "iast": "pārthāya",
+    "meaning": "to Pārtha; to Arjuna"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "supreme"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "ఐశ్వరమ్",
+    "iast": "aiśvaram",
+    "meaning": "divine; belonging to the Lord"
+   }
+  ],
+  "summary": "Sañjaya resumes his account to Dhṛtarāṣṭra. After telling Arjuna that he will give him divine sight, Kṛṣṇa shows him his supreme divine form.",
+  "tatparyam": "అలా చెప్పాక, యోగానికి పరమాధిపతైన శ్రీకృష్ణుడు తన పరమ దివ్యరూపాన్ని అర్జునుడికి చూపించాడని సంజయుడు ధృతరాష్ట్రుడికి చెబుతున్నాడు.",
+  "note": "The title Mahāyogeśvara, “great Lord of Yoga,” echoes Yogeśvara, the title Arjuna uses when asking to see the form in 11.4."
+ },
+ {
+  "id": "bg11-10",
+  "num": 10,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "అనేకవక్త్రనయనమనేకాద్భుతదర్శనమ్",
+    "iast": "anekavaktranayanamanekādbhutadarśanam",
+    "meaning": "…with many faces and eyes, and many wondrous sights…"
+   },
+   {
+    "te": "అనేకదివ్యాభరణం దివ్యానేకోద్యతాయుధమ్",
+    "iast": "anekadivyābharaṇaṁ divyānekodyatāyudham",
+    "meaning": "…with many divine ornaments and many divine weapons held aloft…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అనేక",
+    "iast": "aneka",
+    "meaning": "many"
+   },
+   {
+    "te": "వక్త్ర నయనమ్",
+    "iast": "vaktra-nayanam",
+    "meaning": "with faces and eyes"
+   },
+   {
+    "te": "అనేక",
+    "iast": "aneka",
+    "meaning": "many"
+   },
+   {
+    "te": "అద్భుత దర్శనమ్",
+    "iast": "adbhuta-darśanam",
+    "meaning": "with wondrous sights"
+   },
+   {
+    "te": "అనేక",
+    "iast": "aneka",
+    "meaning": "many"
+   },
+   {
+    "te": "దివ్య ఆభరణమ్",
+    "iast": "divya-ābharaṇam",
+    "meaning": "with divine ornaments"
+   },
+   {
+    "te": "దివ్య",
+    "iast": "divya",
+    "meaning": "divine"
+   },
+   {
+    "te": "అనేక",
+    "iast": "aneka",
+    "meaning": "many"
+   },
+   {
+    "te": "ఉద్యత ఆయుధమ్",
+    "iast": "udyata-āyudham",
+    "meaning": "with weapons held aloft"
+   }
+  ],
+  "summary": "Sañjaya begins to describe the form Kṛṣṇa has shown Arjuna. It has many faces and eyes, and among its wonders are divine ornaments and raised weapons.",
+  "tatparyam": "ఆ దివ్యరూపంలో ఎన్నో ముఖాలు, కళ్లు, అద్భుతమైన దృశ్యాలు కనిపించాయి. ఎన్నో దివ్య ఆభరణాలూ, ఎత్తి పట్టుకున్న దివ్య ఆయుధాలూ కనిపించాయని సంజయుడు చెబుతున్నాడు.",
+  "note": "The compounds in 11.10–11.11 describe the form introduced in 11.9. For chanting, the long ā in anekādbhuta joins the final a of aneka to the opening a of adbhuta."
+ },
+ {
+  "id": "bg11-11",
+  "num": 11,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దివ్యమాల్యాంబరధరం దివ్యగంధానులేపనమ్",
+    "iast": "divyamālyāmbaradharaṁ divyagandhānulepanam",
+    "meaning": "…wearing divine garlands and garments, anointed with divine fragrances…"
+   },
+   {
+    "te": "సర్వాశ్చర్యమయం దేవమనంతం విశ్వతోముఖమ్",
+    "iast": "sarvāścaryamayaṁ devamanantaṁ viśvatomukham",
+    "meaning": "…the radiant, boundless Lord, full of every wonder, with faces in all directions."
+   }
+  ],
+  "words": [
+   {
+    "te": "దివ్య",
+    "iast": "divya",
+    "meaning": "divine"
+   },
+   {
+    "te": "మాల్య అంబర ధరమ్",
+    "iast": "mālya-ambara-dharam",
+    "meaning": "wearing garlands and garments"
+   },
+   {
+    "te": "దివ్య",
+    "iast": "divya",
+    "meaning": "divine"
+   },
+   {
+    "te": "గంధ అనులేపనమ్",
+    "iast": "gandha-anulepanam",
+    "meaning": "anointed with fragrances"
+   },
+   {
+    "te": "సర్వ ఆశ్చర్య మయమ్",
+    "iast": "sarva-āścarya-mayam",
+    "meaning": "full of every kind of wonder"
+   },
+   {
+    "te": "దేవమ్",
+    "iast": "devam",
+    "meaning": "the radiant Lord"
+   },
+   {
+    "te": "అనంతమ్",
+    "iast": "anantam",
+    "meaning": "boundless; without end"
+   },
+   {
+    "te": "విశ్వతో ముఖమ్",
+    "iast": "viśvato-mukham",
+    "meaning": "with faces in every direction"
+   }
+  ],
+  "summary": "Sañjaya adds garlands, garments, and fragrant anointing to his description. He presents the radiant form as boundless, full of wonders, and facing in every direction.",
+  "tatparyam": "శ్రీకృష్ణుడు ఆ రూపంలో దివ్యమైన మాలలు, వస్త్రాలు ధరించి, ఒంటికి దివ్య సుగంధ ద్రవ్యాలు పూసుకుని ఉన్నాడు. వెలిగిపోతున్న ఆ రూపానికి అంతు లేదు. అది అద్భుతాలతో నిండి ఉందని, ఎటు చూసినా ముఖాలే కనిపిస్తున్నాయని సంజయుడు చెబుతున్నాడు.",
+  "note": "Viśvatomukha describes a form with faces turned in every direction. Kṛṣṇa uses the same term for himself in 9.15."
+ },
+ {
+  "id": "bg11-12",
+  "num": 12,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "దివి సూర్యసహస్రస్య భవేద్యుగపదుత్థితా",
+    "iast": "divi sūryasahasrasya bhavedyugapadutthitā",
+    "meaning": "Were a thousand suns to blaze up all at once in the sky…"
+   },
+   {
+    "te": "యది భాః సదృశీ సా స్యాద్భాసస్తస్య మహాత్మనః",
+    "iast": "yadi bhāḥ sadṛśī sā syādbhāsastasya mahātmanaḥ",
+    "meaning": "…their light might resemble the radiance of that exalted one."
+   }
+  ],
+  "words": [
+   {
+    "te": "దివి",
+    "iast": "divi",
+    "meaning": "in the sky"
+   },
+   {
+    "te": "సూర్య సహస్రస్య",
+    "iast": "sūrya-sahasrasya",
+    "meaning": "of a thousand suns"
+   },
+   {
+    "te": "భవేత్",
+    "iast": "bhavet",
+    "meaning": "were to arise"
+   },
+   {
+    "te": "యుగపత్",
+    "iast": "yugapat",
+    "meaning": "all at once"
+   },
+   {
+    "te": "ఉత్థితా",
+    "iast": "utthitā",
+    "meaning": "risen; burst forth"
+   },
+   {
+    "te": "యది",
+    "iast": "yadi",
+    "meaning": "if"
+   },
+   {
+    "te": "భాః",
+    "iast": "bhāḥ",
+    "meaning": "light; brightness"
+   },
+   {
+    "te": "సదృశీ",
+    "iast": "sadṛśī",
+    "meaning": "similar; resembling"
+   },
+   {
+    "te": "సా",
+    "iast": "sā",
+    "meaning": "that light"
+   },
+   {
+    "te": "స్యాత్",
+    "iast": "syāt",
+    "meaning": "might be"
+   },
+   {
+    "te": "భాసః",
+    "iast": "bhāsaḥ",
+    "meaning": "to the radiance"
+   },
+   {
+    "te": "తస్య",
+    "iast": "tasya",
+    "meaning": "of that one"
+   },
+   {
+    "te": "మహా ఆత్మనః",
+    "iast": "mahā-ātmanaḥ",
+    "meaning": "of the exalted one"
+   }
+  ],
+  "summary": "Sañjaya imagines the light of a thousand suns bursting into the sky at once. That light, he says, might resemble the radiance of Kṛṣṇa’s form.",
+  "tatparyam": "ఆకాశంలో వెయ్యి సూర్యులు ఒక్కసారిగా ప్రకాశిస్తే, వాటి వెలుగు ఆ మహాత్ముడి తేజస్సును పోలి ఉండవచ్చని సంజయుడు చెబుతున్నాడు.",
+  "note": "Bhāḥ and bhāsaḥ are two forms of the same Sanskrit word for light. Bhāḥ names the light of the suns, and bhāsaḥ names the radiance it is being compared with."
+ },
+ {
+  "id": "bg11-13",
+  "num": 13,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తత్రైకస్థం జగత్కృత్స్నం ప్రవిభక్తమనేకధా",
+    "iast": "tatraikasthaṁ jagatkṛtsnaṁ pravibhaktamanekadhā",
+    "meaning": "The whole universe there, gathered in one place and distinct in all its many parts…"
+   },
+   {
+    "te": "అపశ్యద్దేవదేవస్య శరీరే పాండవస్తదా",
+    "iast": "apaśyaddevadevasya śarīre pāṇḍavastadā",
+    "meaning": "…Pāṇḍava (Arjuna) saw it then in the body of the God of gods (Kṛṣṇa)."
+   }
+  ],
+  "words": [
+   {
+    "te": "తత్ర",
+    "iast": "tatra",
+    "meaning": "there; in that form"
+   },
+   {
+    "te": "ఏక స్థమ్",
+    "iast": "eka-stham",
+    "meaning": "gathered in one place"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the universe"
+   },
+   {
+    "te": "కృత్స్నమ్",
+    "iast": "kṛtsnam",
+    "meaning": "whole; entire"
+   },
+   {
+    "te": "ప్రవిభక్తమ్",
+    "iast": "pravibhaktam",
+    "meaning": "divided into distinct parts"
+   },
+   {
+    "te": "అనేకధా",
+    "iast": "anekadhā",
+    "meaning": "in many ways"
+   },
+   {
+    "te": "అపశ్యత్",
+    "iast": "apaśyat",
+    "meaning": "he saw"
+   },
+   {
+    "te": "దేవ దేవస్య",
+    "iast": "deva-devasya",
+    "meaning": "of the God of gods"
+   },
+   {
+    "te": "శరీరే",
+    "iast": "śarīre",
+    "meaning": "in the body"
+   },
+   {
+    "te": "పాండవః",
+    "iast": "pāṇḍavaḥ",
+    "meaning": "Pāṇḍava; Arjuna, a son of Pāṇḍu"
+   },
+   {
+    "te": "తదా",
+    "iast": "tadā",
+    "meaning": "then; at that moment"
+   }
+  ],
+  "summary": "Arjuna sees the entire universe gathered in Kṛṣṇa’s body, with its many parts still distinct. The sight fulfills Kṛṣṇa’s invitation to see the world together in one place.",
+  "tatparyam": "అప్పుడు దేవతలకే అధిపతి అయిన శ్రీకృష్ణుడి దేహంలో విశ్వమంతా ఒక్కచోట అర్జునుడికి కనిపించింది. అందులోని ఎన్నో భాగాలు వేర్వేరుగా కనిపించాయి.",
+  "note": "Ekastham, “gathered in one place,” repeats Kṛṣṇa’s wording in 11.7. Pāṇḍava means a son of Pāṇḍu, and here it refers to Arjuna."
+ },
+ {
+  "id": "bg11-14",
+  "num": 14,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "తతః స విస్మయావిష్టో హృష్టరోమా ధనంజయః",
+    "iast": "tataḥ sa vismayāviṣṭo hṛṣṭaromā dhanañjayaḥ",
+    "meaning": "Then Dhanañjaya (Arjuna) was filled with wonder, his hair standing on end."
+   },
+   {
+    "te": "ప్రణమ్య శిరసా దేవం కృతాంజలిరభాషత",
+    "iast": "praṇamya śirasā devaṁ kṛtāñjalirabhāṣata",
+    "meaning": "Bowing his head to the Lord (Kṛṣṇa), he spoke with his palms joined."
+   }
+  ],
+  "words": [
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "then; after that"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "he"
+   },
+   {
+    "te": "విస్మయ ఆవిష్టః",
+    "iast": "vismaya-āviṣṭaḥ",
+    "meaning": "filled with wonder"
+   },
+   {
+    "te": "హృష్ట రోమా",
+    "iast": "hṛṣṭa-romā",
+    "meaning": "with his hair standing on end"
+   },
+   {
+    "te": "ధనంజయః",
+    "iast": "dhanañjayaḥ",
+    "meaning": "Dhanañjaya; Arjuna, winner of wealth"
+   },
+   {
+    "te": "ప్రణమ్య",
+    "iast": "praṇamya",
+    "meaning": "having bowed"
+   },
+   {
+    "te": "శిరసా",
+    "iast": "śirasā",
+    "meaning": "with his head"
+   },
+   {
+    "te": "దేవమ్",
+    "iast": "devam",
+    "meaning": "to the Lord"
+   },
+   {
+    "te": "కృత అంజలిః",
+    "iast": "kṛta-añjaliḥ",
+    "meaning": "with his palms joined"
+   },
+   {
+    "te": "అభాషత",
+    "iast": "abhāṣata",
+    "meaning": "he spoke"
+   }
+  ],
+  "summary": "Overcome with wonder, Arjuna feels his hair stand on end. He bows to Kṛṣṇa and joins his palms before speaking about what he sees.",
+  "tatparyam": "ఆశ్చర్యంతో అర్జునుడి ఒళ్లు పులకరించింది. అతను తల వంచి శ్రీకృష్ణుడికి నమస్కరించాడు. చేతులు జోడించి మాట్లాడటం మొదలుపెట్టాడు.",
+  "note": "Añjali is the gesture of joining the palms in greeting or reverence. The word kṛtāñjaliḥ returns in 11.35 when Arjuna prepares to speak again, this time trembling."
+ },
+ {
+  "id": "bg11-15",
+  "num": 15,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "పశ్యామి దేవాంస్తవ దేవ దేహే సర్వాంస్తథా భూతవిశేషసంఘాన్",
+    "iast": "paśyāmi devāṁstava deva dehe sarvāṁstathā bhūtaviśeṣasaṅghān",
+    "meaning": "O Lord (Kṛṣṇa), I see all the gods in your body, along with hosts of many kinds of beings…"
+   },
+   {
+    "te": "బ్రహ్మాణమీశం కమలాసనస్థమృషీంశ్చ సర్వానురగాంశ్చ దివ్యాన్",
+    "iast": "brahmāṇamīśaṁ kamalāsanasthamṛṣīṁśca sarvānuragāṁśca divyān",
+    "meaning": "…Brahmā the ruler on his lotus seat, all the sages, and the celestial serpents."
+   }
+  ],
+  "words": [
+   {
+    "te": "పశ్యామి",
+    "iast": "paśyāmi",
+    "meaning": "I see"
+   },
+   {
+    "te": "దేవాన్",
+    "iast": "devān",
+    "meaning": "the gods"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "దేవ",
+    "iast": "deva",
+    "meaning": "O Lord, Kṛṣṇa"
+   },
+   {
+    "te": "దేహే",
+    "iast": "dehe",
+    "meaning": "in the body"
+   },
+   {
+    "te": "సర్వాన్",
+    "iast": "sarvān",
+    "meaning": "all"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "as also; likewise"
+   },
+   {
+    "te": "భూత విశేష సంఘాన్",
+    "iast": "bhūta-viśeṣa-saṅghān",
+    "meaning": "hosts of different kinds of beings"
+   },
+   {
+    "te": "బ్రహ్మాణమ్",
+    "iast": "brahmāṇam",
+    "meaning": "Brahmā, the creator"
+   },
+   {
+    "te": "ఈశమ్",
+    "iast": "īśam",
+    "meaning": "the ruler; the lord"
+   },
+   {
+    "te": "కమల ఆసన స్థమ్",
+    "iast": "kamala-āsana-stham",
+    "meaning": "seated on a lotus"
+   },
+   {
+    "te": "ఋషీన్",
+    "iast": "ṛṣīn",
+    "meaning": "the sages"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సర్వాన్",
+    "iast": "sarvān",
+    "meaning": "all"
+   },
+   {
+    "te": "ఉరగాన్",
+    "iast": "uragān",
+    "meaning": "serpents"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "దివ్యాన్",
+    "iast": "divyān",
+    "meaning": "celestial; divine"
+   }
+  ],
+  "summary": "Arjuna begins to say what he sees within Kṛṣṇa’s body. He names the gods and many kinds of beings, including Brahmā on his lotus seat, the sages, and the celestial serpents.",
+  "tatparyam": "“కృష్ణా, నీ దేహంలో దేవతలందరినీ, రకరకాల జీవుల గుంపులనూ చూస్తున్నాను. ప్రభువైన బ్రహ్మదేవుడు తామరపువ్వుపై కూర్చుని కనిపిస్తున్నాడు. ఋషులందరూ, దివ్య సర్పాలూ కూడా కనిపిస్తున్నారు” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Śaṅkara reads īśam as “the ruler,” a title of Brahmā. Rāmānuja and Madhva understand it as Śiva, who is present in the lotus-seated Brahmā."
+ },
+ {
+  "id": "bg11-16",
+  "num": 16,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "అనేకబాహూదరవక్త్రనేత్రం పశ్యామి త్వాం సర్వతోఽనంతరూపమ్",
+    "iast": "anekabāhūdaravaktranetraṁ paśyāmi tvāṁ sarvato'nantarūpam",
+    "meaning": "I see you with many arms, bellies, faces, and eyes, your form without limit in every direction."
+   },
+   {
+    "te": "నాంతం న మధ్యం న పునస్తవాదిం పశ్యామి విశ్వేశ్వర విశ్వరూప",
+    "iast": "nāntaṁ na madhyaṁ na punastavādiṁ paśyāmi viśveśvara viśvarūpa",
+    "meaning": "O Lord of the universe (Kṛṣṇa), O one of cosmic form, I see no end, no middle, and no beginning to you."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనేక బాహు ఉదర వక్త్ర నేత్రమ్",
+    "iast": "aneka-bāhu-udara-vaktra-netram",
+    "meaning": "with many arms, bellies, faces, and eyes"
+   },
+   {
+    "te": "పశ్యామి",
+    "iast": "paśyāmi",
+    "meaning": "I see"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "సర్వతః",
+    "iast": "sarvataḥ",
+    "meaning": "in every direction"
+   },
+   {
+    "te": "అనంత రూపమ్",
+    "iast": "ananta-rūpam",
+    "meaning": "with a form without limit"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "no; not"
+   },
+   {
+    "te": "అంతమ్",
+    "iast": "antam",
+    "meaning": "end"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "no; not"
+   },
+   {
+    "te": "మధ్యమ్",
+    "iast": "madhyam",
+    "meaning": "middle"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "no; not"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again; further"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "ఆదిమ్",
+    "iast": "ādim",
+    "meaning": "beginning"
+   },
+   {
+    "te": "పశ్యామి",
+    "iast": "paśyāmi",
+    "meaning": "I see"
+   },
+   {
+    "te": "విశ్వ ఈశ్వర",
+    "iast": "viśva-īśvara",
+    "meaning": "O Lord of the Universe"
+   },
+   {
+    "te": "విశ్వ రూప",
+    "iast": "viśva-rūpa",
+    "meaning": "O One of Cosmic Form"
+   }
+  ],
+  "summary": "Arjuna turns from the beings within Kṛṣṇa’s body to the form itself, with its many arms, bellies, faces, and eyes. He sees it stretching in every direction without a visible beginning, middle, or end.",
+  "tatparyam": "“కృష్ణా, నీ రూపం ఎటు చూసినా అంతు లేకుండా విస్తరించి ఉంది. నీలో ఎన్నో చేతులు, పొట్టలు, ముఖాలు, కళ్లు చూస్తున్నాను. విశ్వానికి ప్రభువైన నీ విశ్వరూపానికి మొదలూ మధ్యా చివరా కనిపించడం లేదు” అని అర్జునుడు అంటున్నాడు.",
+  "note": "The address Viśvarūpa gives the vision its familiar name, “cosmic form.” When Arjuna asks to see a different form in 11.46, he uses the related address Viśvamūrti."
+ },
+ {
+  "id": "bg11-17",
+  "num": 17,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "కిరీటినం గదినం చక్రిణం చ తేజోరాశిం సర్వతోదీప్తిమంతమ్",
+    "iast": "kirīṭinaṁ gadinaṁ cakriṇaṁ ca tejorāśiṁ sarvatodīptimantam",
+    "meaning": "Crowned, bearing a mace and a discus, a mass of light shining on every side…"
+   },
+   {
+    "te": "పశ్యామి త్వాం దుర్నిరీక్ష్యం సమంతాద్దీప్తానలార్కద్యుతిమప్రమేయమ్",
+    "iast": "paśyāmi tvāṁ durnirīkṣyaṁ samantāddīptānalārkadyutimaprameyam",
+    "meaning": "…I see you, beyond measure and hard to look at from any side, with the brilliance of blazing fire and sun."
+   }
+  ],
+  "words": [
+   {
+    "te": "కిరీటినమ్",
+    "iast": "kirīṭinam",
+    "meaning": "wearing a crown"
+   },
+   {
+    "te": "గదినమ్",
+    "iast": "gadinam",
+    "meaning": "bearing a mace"
+   },
+   {
+    "te": "చక్రిణమ్",
+    "iast": "cakriṇam",
+    "meaning": "bearing a discus"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తేజః రాశిమ్",
+    "iast": "tejaḥ-rāśim",
+    "meaning": "a mass of radiance"
+   },
+   {
+    "te": "సర్వతః",
+    "iast": "sarvataḥ",
+    "meaning": "on every side"
+   },
+   {
+    "te": "దీప్తిమంతమ్",
+    "iast": "dīptimantam",
+    "meaning": "shining brightly"
+   },
+   {
+    "te": "పశ్యామి",
+    "iast": "paśyāmi",
+    "meaning": "I see"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "దుర్నిరీక్ష్యమ్",
+    "iast": "durnirīkṣyam",
+    "meaning": "hard to look at"
+   },
+   {
+    "te": "సమంతాత్",
+    "iast": "samantāt",
+    "meaning": "from every side"
+   },
+   {
+    "te": "దీప్త అనల అర్క ద్యుతిమ్",
+    "iast": "dīpta-anala-arka-dyutim",
+    "meaning": "with the brilliance of blazing fire and sun"
+   },
+   {
+    "te": "అప్రమేయమ్",
+    "iast": "aprameyam",
+    "meaning": "immeasurable; beyond measure"
+   }
+  ],
+  "summary": "Arjuna sees Kṛṣṇa crowned and carrying a mace and discus. From every side the immeasurable form is hard to look at, blazing with the brightness of fire and sun.",
+  "tatparyam": "“కిరీటం ధరించి, గద, చక్రం పట్టుకుని, చుట్టూ వెలుగు వెదజల్లుతున్న నిన్ను చూస్తున్నాను. మండుతున్న అగ్నిలా, సూర్యుడిలా ప్రకాశించే నీ తేజస్సుకు కొలత లేదు. ఏ దిక్కు నుంచీ నిన్ను తేరిపార చూడలేకపోతున్నాను” అని అర్జునుడు చెబుతున్నాడు.",
+  "note": "The crown, mace, and discus return in 11.46. There Arjuna asks to see Kṛṣṇa bearing them in a four-armed form."
+ },
+ {
+  "id": "bg11-18",
+  "num": 18,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "త్వమక్షరం పరమం వేదితవ్యం త్వమస్య విశ్వస్య పరం నిధానమ్",
+    "iast": "tvamakṣaraṁ paramaṁ veditavyaṁ tvamasya viśvasya paraṁ nidhānam",
+    "meaning": "You are the supreme imperishable reality to be known, the ultimate refuge of this universe."
+   },
+   {
+    "te": "త్వమవ్యయః శాశ్వతధర్మగోప్తా సనాతనస్త్వం పురుషో మతో మే",
+    "iast": "tvamavyayaḥ śāśvatadharmagoptā sanātanastvaṁ puruṣo mato me",
+    "meaning": "You are unchanging and you guard eternal dharma. I hold you to be the everlasting Person."
+   }
+  ],
+  "words": [
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "అక్షరమ్",
+    "iast": "akṣaram",
+    "meaning": "the Imperishable"
+   },
+   {
+    "te": "పరమమ్",
+    "iast": "paramam",
+    "meaning": "supreme"
+   },
+   {
+    "te": "వేదితవ్యమ్",
+    "iast": "veditavyam",
+    "meaning": "to be known"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "of this"
+   },
+   {
+    "te": "విశ్వస్య",
+    "iast": "viśvasya",
+    "meaning": "of the universe"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "highest; ultimate"
+   },
+   {
+    "te": "నిధానమ్",
+    "iast": "nidhānam",
+    "meaning": "refuge; resting place"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "అవ్యయః",
+    "iast": "avyayaḥ",
+    "meaning": "undecaying; unchanging"
+   },
+   {
+    "te": "శాశ్వత ధర్మ గోప్తా",
+    "iast": "śāśvata-dharma-goptā",
+    "meaning": "guardian of eternal dharma"
+   },
+   {
+    "te": "సనాతనః",
+    "iast": "sanātanaḥ",
+    "meaning": "everlasting"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "పురుషః",
+    "iast": "puruṣaḥ",
+    "meaning": "the Person"
+   },
+   {
+    "te": "మతః",
+    "iast": "mataḥ",
+    "meaning": "regarded; held to be"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "by me; in my view"
+   }
+  ],
+  "summary": "Arjuna calls Kṛṣṇa the imperishable reality to be known and the universe’s ultimate refuge. He sees him as the unchanging guardian of eternal dharma and the everlasting Person.",
+  "tatparyam": "“నాశనం లేని పరమ సత్యం నువ్వే, తెలుసుకోవాల్సింది నిన్నే. ఈ విశ్వమంతటికీ నువ్వే అంతిమ ఆశ్రయం. నువ్వు మార్పులేని నిత్య పురుషుడివని, శాశ్వతమైన ధర్మాన్ని కాపాడేవాడివని నా నమ్మకం” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Akṣara means “imperishable” here, as in Kṛṣṇa’s answer about brahman in 8.3. The phrase paraṁ nidhānam, “ultimate refuge,” returns in 11.38."
+ },
+ {
+  "id": "bg11-19",
+  "num": 19,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "అనాదిమధ్యాంతమనంతవీర్యమనంతబాహుం శశిసూర్యనేత్రమ్",
+    "iast": "anādimadhyāntamanantavīryamanantabāhuṁ śaśisūryanetram",
+    "meaning": "You have no beginning, middle, or end, your strength and arms are boundless, and the moon and sun are your eyes."
+   },
+   {
+    "te": "పశ్యామి త్వాం దీప్తహుతాశవక్త్రమ్ స్వతేజసా విశ్వమిదం తపంతమ్",
+    "iast": "paśyāmi tvāṁ dīptahutāśavaktram svatejasā viśvamidaṁ tapantam",
+    "meaning": "I see you with a mouth like blazing fire, heating this whole universe with your own radiance."
+   }
+  ],
+  "words": [
+   {
+    "te": "అనాది మధ్య అంతమ్",
+    "iast": "anādi-madhya-antam",
+    "meaning": "without beginning, middle, or end"
+   },
+   {
+    "te": "అనంత వీర్యమ్",
+    "iast": "ananta-vīryam",
+    "meaning": "with boundless strength"
+   },
+   {
+    "te": "అనంత బాహుమ్",
+    "iast": "ananta-bāhum",
+    "meaning": "with countless arms"
+   },
+   {
+    "te": "శశి సూర్య నేత్రమ్",
+    "iast": "śaśi-sūrya-netram",
+    "meaning": "with the moon and sun as eyes"
+   },
+   {
+    "te": "పశ్యామి",
+    "iast": "paśyāmi",
+    "meaning": "I see"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "దీప్త హుతాశ వక్త్రమ్",
+    "iast": "dīpta-hutāśa-vaktram",
+    "meaning": "with a mouth like blazing fire"
+   },
+   {
+    "te": "స్వ తేజసా",
+    "iast": "sva-tejasā",
+    "meaning": "with your own radiance"
+   },
+   {
+    "te": "విశ్వమ్",
+    "iast": "viśvam",
+    "meaning": "the universe"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "తపంతమ్",
+    "iast": "tapantam",
+    "meaning": "heating; scorching"
+   }
+  ],
+  "summary": "Arjuna continues describing the universal form. He sees a body without beginning or end, with the moon and sun as its eyes and a radiance that heats the entire universe.",
+  "tatparyam": "“కృష్ణా, నీకు మొదలూ మధ్యా చివరా లేవు. నీ బలం అపారం, నీ చేతులు లెక్కలేనన్ని, చంద్రసూర్యులే నీ కళ్లు. నీ నోరు అగ్నిలా మండుతోంది, నీ తేజస్సుతో ఈ విశ్వమంతటినీ వేడెక్కిస్తున్నావు” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Arjuna already said in 11.16 that he could see neither the beginning, middle, nor end of the form. Here the image of fire adds heat to the dazzling brightness he described in 11.17."
+ },
+ {
+  "id": "bg11-20",
+  "num": 20,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "ద్యావాపృథివ్యోరిదమంతరం హి వ్యాప్తం త్వయైకేన దిశశ్చ సర్వాః",
+    "iast": "dyāvāpṛthivyoridamantaraṁ hi vyāptaṁ tvayaikena diśaśca sarvāḥ",
+    "meaning": "You alone fill this space between heaven and earth, and all the directions."
+   },
+   {
+    "te": "దృష్ట్వాద్భుతం రూపముగ్రం తవేదం లోకత్రయం ప్రవ్యథితం మహాత్మన్",
+    "iast": "dṛṣṭvādbhutaṁ rūpamugraṁ tavedaṁ lokatrayaṁ pravyathitaṁ mahātman",
+    "meaning": "Seeing this wondrous, fierce form of yours, O great one (Kṛṣṇa), the three worlds are deeply shaken."
+   }
+  ],
+  "words": [
+   {
+    "te": "ద్యావా పృథివ్యోః",
+    "iast": "dyāvā-pṛthivyoḥ",
+    "meaning": "of heaven and earth"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "అంతరమ్",
+    "iast": "antaram",
+    "meaning": "the space between"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed"
+   },
+   {
+    "te": "వ్యాప్తమ్",
+    "iast": "vyāptam",
+    "meaning": "filled; pervaded"
+   },
+   {
+    "te": "త్వయా",
+    "iast": "tvayā",
+    "meaning": "by you"
+   },
+   {
+    "te": "ఏకేన",
+    "iast": "ekena",
+    "meaning": "alone"
+   },
+   {
+    "te": "దిశః",
+    "iast": "diśaḥ",
+    "meaning": "directions"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సర్వాః",
+    "iast": "sarvāḥ",
+    "meaning": "all"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "on seeing"
+   },
+   {
+    "te": "అద్భుతమ్",
+    "iast": "adbhutam",
+    "meaning": "wondrous"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "ఉగ్రమ్",
+    "iast": "ugram",
+    "meaning": "fierce"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "లోక త్రయమ్",
+    "iast": "loka-trayam",
+    "meaning": "the three worlds"
+   },
+   {
+    "te": "ప్రవ్యథితమ్",
+    "iast": "pravyathitam",
+    "meaning": "deeply shaken"
+   },
+   {
+    "te": "మహా ఆత్మన్",
+    "iast": "mahā-ātman",
+    "meaning": "O great one"
+   }
+  ],
+  "summary": "Arjuna says Kṛṣṇa alone fills the space between heaven and earth and extends in every direction. The sight of his wondrous and fierce form shakes all three worlds.",
+  "tatparyam": "“కృష్ణా, భూమికీ ఆకాశానికీ మధ్య అంతటా, అన్ని దిక్కుల్లోనూ నువ్వొక్కడివే వ్యాపించి ఉన్నావు. నీ ఈ అద్భుతమైన, భయంకరమైన రూపాన్ని చూసి మూడు లోకాలూ వణికిపోతున్నాయి” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Loka-trayam is the traditional grouping of earth, the space above it, and heaven. The three together give a sense of how far the reaction to the vision extends."
+ },
+ {
+  "id": "bg11-21",
+  "num": 21,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "అమీ హి త్వాం సురసంఘా విశంతి కేచిద్భీతాః ప్రాంజలయో గృణంతి",
+    "iast": "amī hi tvāṁ surasaṅghā viśanti kecidbhītāḥ prāñjalayo gṛṇanti",
+    "meaning": "Those hosts of gods enter you, and some, afraid, praise you with palms joined."
+   },
+   {
+    "te": "స్వస్తీత్యుక్త్వా మహర్షిసిద్ధసంఘాః స్తువంతి త్వాం స్తుతిభిః పుష్కలాభిః",
+    "iast": "svastītyuktvā maharṣisiddhasaṅghāḥ stuvanti tvāṁ stutibhiḥ puṣkalābhiḥ",
+    "meaning": "Saying “May all be well,” the hosts of great seers and Siddhas offer you abundant hymns of praise."
+   }
+  ],
+  "words": [
+   {
+    "te": "అమీ",
+    "iast": "amī",
+    "meaning": "those there"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "సుర సంఘాః",
+    "iast": "sura-saṅghāḥ",
+    "meaning": "hosts of gods"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "enter"
+   },
+   {
+    "te": "కేచిత్",
+    "iast": "kecit",
+    "meaning": "some"
+   },
+   {
+    "te": "భీతాః",
+    "iast": "bhītāḥ",
+    "meaning": "afraid"
+   },
+   {
+    "te": "ప్రాంజలయః",
+    "iast": "prāñjalayaḥ",
+    "meaning": "with palms joined"
+   },
+   {
+    "te": "గృణంతి",
+    "iast": "gṛṇanti",
+    "meaning": "praise; speak in praise"
+   },
+   {
+    "te": "స్వస్తి",
+    "iast": "svasti",
+    "meaning": "may all be well"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "marks the words just spoken"
+   },
+   {
+    "te": "ఉక్త్వా",
+    "iast": "uktvā",
+    "meaning": "having said"
+   },
+   {
+    "te": "మహర్షి సిద్ధ సంఘాః",
+    "iast": "maharṣi-siddha-saṅghāḥ",
+    "meaning": "hosts of great seers and Siddhas"
+   },
+   {
+    "te": "స్తువంతి",
+    "iast": "stuvanti",
+    "meaning": "praise"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "స్తుతిభిః",
+    "iast": "stutibhiḥ",
+    "meaning": "with hymns of praise"
+   },
+   {
+    "te": "పుష్కలాభిః",
+    "iast": "puṣkalābhiḥ",
+    "meaning": "abundant; full"
+   }
+  ],
+  "summary": "Arjuna sees hosts of gods enter Kṛṣṇa’s form, some praising him in fear with joined palms. Great seers and Siddhas wish for well-being and offer their own praise.",
+  "tatparyam": "దేవతల గుంపులు శ్రీకృష్ణుడిలోకి ప్రవేశించడాన్ని అర్జునుడు చూస్తున్నాడు. వారిలో కొందరు భయంతో చేతులు జోడించి ఆయనను స్తుతిస్తున్నారు. మహర్షులు, సిద్ధులు “అంతా క్షేమంగా ఉండాలి” అంటూ ఎన్నో స్తోత్రాలతో ఆయనను పొగుడుతున్నారు.",
+  "note": "Svasti is a wish for well-being. The joined palms in this verse recall Arjuna’s own gesture when he first began to speak in 11.14."
+ },
+ {
+  "id": "bg11-22",
+  "num": 22,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "రుద్రాదిత్యా వసవో యే చ సాధ్యా విశ్వేఽశ్వినౌ మరుతశ్చోష్మపాశ్చ",
+    "iast": "rudrādityā vasavo ye ca sādhyā viśve'śvinau marutaścoṣmapāśca",
+    "meaning": "The Rudras, Ādityas, Vasus, Sādhyas, Viśvedevas, the two Aśvins, the Maruts, and the Ūṣmapas…"
+   },
+   {
+    "te": "గంధర్వయక్షాసురసిద్ధసంఘా వీక్షంతే త్వాం విస్మితాశ్చైవ సర్వే",
+    "iast": "gandharvayakṣāsurasiddhasaṅghā vīkṣante tvāṁ vismitāścaiva sarve",
+    "meaning": "…together with hosts of Gandharvas, Yakṣas, Asuras, and Siddhas, all gaze at you in amazement."
+   }
+  ],
+  "words": [
+   {
+    "te": "రుద్ర ఆదిత్యాః",
+    "iast": "rudra-ādityāḥ",
+    "meaning": "the Rudras and Ādityas"
+   },
+   {
+    "te": "వసవః",
+    "iast": "vasavaḥ",
+    "meaning": "the Vasus"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who are"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సాధ్యాః",
+    "iast": "sādhyāḥ",
+    "meaning": "the Sādhyas, a group of gods"
+   },
+   {
+    "te": "విశ్వే",
+    "iast": "viśve",
+    "meaning": "the Viśvedevas, a group of gods"
+   },
+   {
+    "te": "అశ్వినౌ",
+    "iast": "aśvinau",
+    "meaning": "the two Aśvins"
+   },
+   {
+    "te": "మరుతః",
+    "iast": "marutaḥ",
+    "meaning": "the Maruts"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఊష్మ పాః",
+    "iast": "ūṣma-pāḥ",
+    "meaning": "the Ūṣmapas, a group of ancestors"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "గంధర్వ యక్ష అసుర సిద్ధ సంఘాః",
+    "iast": "gandharva-yakṣa-asura-siddha-saṅghāḥ",
+    "meaning": "hosts of Gandharvas, Yakṣas, Asuras, and Siddhas"
+   },
+   {
+    "te": "వీక్షంతే",
+    "iast": "vīkṣante",
+    "meaning": "look upon; gaze at"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "విస్మితాః",
+    "iast": "vismitāḥ",
+    "meaning": "astonished"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all"
+   }
+  ],
+  "summary": "The circle of witnesses widens as Arjuna names many kinds of beings looking on in amazement. Gods, ancestors, and other celestial groups share the same astonishment.",
+  "tatparyam": "“రుద్రులూ, ఆదిత్యులూ, వసువులూ, సాధ్యులూ, విశ్వదేవతలూ, అశ్వినీ దేవతలిద్దరూ, మరుత్తులూ, ఊష్మపులూ నిన్ను ఆశ్చర్యంతో చూస్తున్నారు. గంధర్వులు, యక్షులు, అసురులు, సిద్ధుల గుంపులు కూడా నిన్ను అలాగే చూస్తున్నాయి” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.",
+  "note": "The Ūṣmapas are traditionally identified as a group of departed ancestors. Several of the divine groups in this list were named by Kṛṣṇa when he invited Arjuna to look in 11.6."
+ },
+ {
+  "id": "bg11-23",
+  "num": 23,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "రూపం మహత్తే బహువక్త్రనేత్రం మహాబాహో బహుబాహూరుపాదమ్",
+    "iast": "rūpaṁ mahatte bahuvaktranetraṁ mahābāho bahubāhūrupādam",
+    "meaning": "Your vast form, O mighty-armed one (Kṛṣṇa), has many mouths and eyes, many arms, thighs, and feet…"
+   },
+   {
+    "te": "బహూదరం బహుదంష్ట్రాకరాలం దృష్ట్వా లోకాః ప్రవ్యథితాస్తథాహమ్",
+    "iast": "bahūdaraṁ bahudaṁṣṭrākarālaṁ dṛṣṭvā lokāḥ pravyathitāstathāham",
+    "meaning": "…and many bellies. The sight of it, terrifying with its many fangs, shakes the worlds and shakes me too."
+   }
+  ],
+  "words": [
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "మహత్",
+    "iast": "mahat",
+    "meaning": "vast; great"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "your"
+   },
+   {
+    "te": "బహు వక్త్ర నేత్రమ్",
+    "iast": "bahu-vaktra-netram",
+    "meaning": "with many mouths and eyes"
+   },
+   {
+    "te": "మహా బాహో",
+    "iast": "mahā-bāho",
+    "meaning": "O mighty-armed one"
+   },
+   {
+    "te": "బహు బాహు ఊరు పాదమ్",
+    "iast": "bahu-bāhu-ūru-pādam",
+    "meaning": "with many arms, thighs, and feet"
+   },
+   {
+    "te": "బహు ఉదరమ్",
+    "iast": "bahu-udaram",
+    "meaning": "with many bellies"
+   },
+   {
+    "te": "బహు దంష్ట్రా కరాలమ్",
+    "iast": "bahu-daṁṣṭrā-karālam",
+    "meaning": "terrifying with many fangs"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "on seeing"
+   },
+   {
+    "te": "లోకాః",
+    "iast": "lokāḥ",
+    "meaning": "the worlds"
+   },
+   {
+    "te": "ప్రవ్యథితాః",
+    "iast": "pravyathitāḥ",
+    "meaning": "deeply shaken"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I; I myself"
+   }
+  ],
+  "summary": "Arjuna describes the vast body in greater detail, dwelling on its many limbs, mouths, and fangs. The worlds are shaken by the sight, and Arjuna now says he is too.",
+  "tatparyam": "“కృష్ణా, నీ విశ్వరూపం ఎంత పెద్దదో! అందులో ఎన్నో నోళ్లు, కళ్లు, చేతులు, తొడలు, పాదాలు, కడుపులు కనిపిస్తున్నాయి. ఎన్నో కోరలతో భయంకరంగా ఉన్న నీ రూపాన్ని చూసి లోకాలన్నీ వణుకుతున్నాయి, నేనూ వణికిపోతున్నాను” అంటున్నాడు అర్జునుడు.",
+  "note": "Daṁṣṭrā means a fang or tusk. The fangs become central to the description of the mouths in 11.25 and to what Arjuna sees happening to the warriors in 11.27."
+ },
+ {
+  "id": "bg11-24",
+  "num": 24,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "నభఃస్పృశం దీప్తమనేకవర్ణం వ్యాత్తాననం దీప్తవిశాలనేత్రమ్",
+    "iast": "nabhaḥspṛśaṁ dīptamanekavarṇaṁ vyāttānanaṁ dīptaviśālanetram",
+    "meaning": "You reach the sky, radiant and many-colored, with gaping mouths and vast, blazing eyes."
+   },
+   {
+    "te": "దృష్ట్వా హి త్వాం ప్రవ్యథితాంతరాత్మా ధృతిం న విందామి శమం చ విష్ణో",
+    "iast": "dṛṣṭvā hi tvāṁ pravyathitāntarātmā dhṛtiṁ na vindāmi śamaṁ ca viṣṇo",
+    "meaning": "Seeing you, O Viṣṇu (Kṛṣṇa), I am shaken to the core. I can find neither steadiness nor calm."
+   }
+  ],
+  "words": [
+   {
+    "te": "నభః స్పృశమ్",
+    "iast": "nabhaḥ-spṛśam",
+    "meaning": "touching the sky"
+   },
+   {
+    "te": "దీప్తమ్",
+    "iast": "dīptam",
+    "meaning": "blazing; radiant"
+   },
+   {
+    "te": "అనేక వర్ణమ్",
+    "iast": "aneka-varṇam",
+    "meaning": "of many colors"
+   },
+   {
+    "te": "వ్యాత్త ఆననమ్",
+    "iast": "vyātta-ānanam",
+    "meaning": "with mouths wide open"
+   },
+   {
+    "te": "దీప్త విశాల నేత్రమ్",
+    "iast": "dīpta-viśāla-netram",
+    "meaning": "with large, blazing eyes"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "on seeing"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "indeed"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "ప్రవ్యథిత అంతర్ ఆత్మా",
+    "iast": "pravyathita-antar-ātmā",
+    "meaning": "shaken deep within"
+   },
+   {
+    "te": "ధృతిమ్",
+    "iast": "dhṛtim",
+    "meaning": "steadiness; courage"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "విందామి",
+    "iast": "vindāmi",
+    "meaning": "I find"
+   },
+   {
+    "te": "శమమ్",
+    "iast": "śamam",
+    "meaning": "calm; peace of mind"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "విష్ణో",
+    "iast": "viṣṇo",
+    "meaning": "O Viṣṇu"
+   }
+  ],
+  "summary": "The form reaches the sky, blazing with color, its mouths wide open and its eyes enormous and bright. Arjuna can no longer steady himself or find any peace in its presence.",
+  "tatparyam": "“ఆకాశాన్ని తాకుతున్న నీ రూపం ఎన్నో రంగుల్లో మెరుస్తోంది. నీ నోళ్లు బార్లా తెరుచుకున్నాయి, పెద్ద పెద్ద కళ్లు వెలిగిపోతున్నాయి. కృష్ణా, నిన్నిలా చూస్తుంటే లోలోపల వణికిపోతున్నాను, ధైర్యం కూడదీసుకోలేకపోతున్నాను, మనసూ కుదుటపడడం లేదు” అంటున్నాడు అర్జునుడు.",
+  "note": "Here antar-ātmā refers to Arjuna’s inner state. The two things he cannot find are dhṛti, the steadiness to collect himself, and śama, a sense of calm."
+ },
+ {
+  "id": "bg11-25",
+  "num": 25,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "దంష్ట్రాకరాలాని చ తే ముఖాని దృష్ట్వైవ కాలానలసన్నిభాని",
+    "iast": "daṁṣṭrākarālāni ca te mukhāni dṛṣṭvaiva kālānalasannibhāni",
+    "meaning": "At the very sight of your mouths, terrible with fangs and like the fire at the end of the world…"
+   },
+   {
+    "te": "దిశో న జానే న లభే చ శర్మ ప్రసీద దేవేశ జగన్నివాస",
+    "iast": "diśo na jāne na labhe ca śarma prasīda deveśa jagannivāsa",
+    "meaning": "…I lose my bearings and find no peace. Be gracious, O Lord of the gods (Kṛṣṇa) and abode of the universe."
+   }
+  ],
+  "words": [
+   {
+    "te": "దంష్ట్రా కరాలాని",
+    "iast": "daṁṣṭrā-karālāni",
+    "meaning": "terrifying with fangs"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "your"
+   },
+   {
+    "te": "ముఖాని",
+    "iast": "mukhāni",
+    "meaning": "mouths"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "on seeing"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "just; merely"
+   },
+   {
+    "te": "కాల అనల సన్నిభాని",
+    "iast": "kāla-anala-sannibhāni",
+    "meaning": "like the fire at the end of the world"
+   },
+   {
+    "te": "దిశః",
+    "iast": "diśaḥ",
+    "meaning": "directions"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "జానే",
+    "iast": "jāne",
+    "meaning": "I know; I recognize"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "లభే",
+    "iast": "labhe",
+    "meaning": "I find"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "శర్మ",
+    "iast": "śarma",
+    "meaning": "comfort; peace"
+   },
+   {
+    "te": "ప్రసీద",
+    "iast": "prasīda",
+    "meaning": "be gracious"
+   },
+   {
+    "te": "దేవ ఈశ",
+    "iast": "deva-īśa",
+    "meaning": "O Lord of the gods"
+   },
+   {
+    "te": "జగత్ నివాస",
+    "iast": "jagat-nivāsa",
+    "meaning": "O abode of the universe"
+   }
+  ],
+  "summary": "The fanged mouths look to Arjuna like the fire that ends the world. Now unable to tell one direction from another or find any peace, he asks Kṛṣṇa to be gracious.",
+  "tatparyam": "“నీ భయంకరమైన కోరలున్న నోళ్లు ప్రళయాగ్నిలా ఉన్నాయి. వాటిని చూడగానే నాకు ఏ దిక్కు ఎటుందో తెలియడం లేదు, మనసుకు కుదురూ లేదు. దేవతలకు ప్రభువైన కృష్ణా, ఈ జగత్తుకు ఆశ్రయమైన నువ్వు నా మీద దయ చూపు” అని అర్జునుడు వేడుకుంటున్నాడు.",
+  "note": "Kālānala combines kāla, “time,” and anala, “fire.” The traditional reading is the fire of cosmic dissolution. Kāla returns as Kṛṣṇa’s answer to Arjuna in 11.32."
+ },
+ {
+  "id": "bg11-26",
+  "num": 26,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "అమీ చ త్వాం ధృతరాష్ట్రస్య పుత్రాః సర్వే సహైవావనిపాలసంఘైః",
+    "iast": "amī ca tvāṁ dhṛtarāṣṭrasya putrāḥ sarve sahaivāvanipālasaṅghaiḥ",
+    "meaning": "And toward you, all those sons of Dhṛtarāṣṭra, together with hosts of kings…"
+   },
+   {
+    "te": "భీష్మో ద్రోణః సూతపుత్రస్తథాసౌ సహాస్మదీయైరపి యోధముఖ్యైః",
+    "iast": "bhīṣmo droṇaḥ sūtaputrastathāsau sahāsmadīyairapi yodhamukhyaiḥ",
+    "meaning": "…Bhīṣma, Droṇa, that son of a charioteer (Karṇa), and even the leading warriors on our side…"
+   }
+  ],
+  "words": [
+   {
+    "te": "అమీ",
+    "iast": "amī",
+    "meaning": "those there"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you, whom they enter"
+   },
+   {
+    "te": "ధృతరాష్ట్రస్య",
+    "iast": "dhṛtarāṣṭrasya",
+    "meaning": "of Dhṛtarāṣṭra"
+   },
+   {
+    "te": "పుత్రాః",
+    "iast": "putrāḥ",
+    "meaning": "sons"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all"
+   },
+   {
+    "te": "సహ",
+    "iast": "saha",
+    "meaning": "together with"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "అవని పాల సంఘైః",
+    "iast": "avani-pāla-saṅghaiḥ",
+    "meaning": "with hosts of kings"
+   },
+   {
+    "te": "భీష్మః",
+    "iast": "bhīṣmaḥ",
+    "meaning": "Bhīṣma"
+   },
+   {
+    "te": "ద్రోణః",
+    "iast": "droṇaḥ",
+    "meaning": "Droṇa"
+   },
+   {
+    "te": "సూత పుత్రః",
+    "iast": "sūta-putraḥ",
+    "meaning": "son of a charioteer, Karṇa"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; also"
+   },
+   {
+    "te": "అసౌ",
+    "iast": "asau",
+    "meaning": "that one there"
+   },
+   {
+    "te": "సహ",
+    "iast": "saha",
+    "meaning": "together with"
+   },
+   {
+    "te": "అస్మదీయైః",
+    "iast": "asmadīyaiḥ",
+    "meaning": "belonging to our side"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; even"
+   },
+   {
+    "te": "యోధ ముఖ్యైః",
+    "iast": "yodha-mukhyaiḥ",
+    "meaning": "with the leading warriors"
+   }
+  ],
+  "summary": "Arjuna recognizes the people in the vision. He names Dhṛtarāṣṭra’s sons, the kings with them, Bhīṣma, Droṇa, and Karṇa, and sees leading warriors from his own side as well.",
+  "tatparyam": "“ధృతరాష్ట్రుడి కుమారులంతా, వాళ్లతో పాటు రాజుల గుంపులూ నీ వైపే వస్తున్నారు. భీష్ముడు, ద్రోణుడు, రథసారథి కుమారుడైన కర్ణుడు, మా వైపు ఉన్న ముఖ్యమైన యోధులు కూడా వస్తున్నారు” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.",
+  "note": "The sentence continues into 11.27, where the verb viśanti, “they enter,” tells what all these warriors are doing. Sūta-putra is the epithet used here for Karṇa."
+ },
+ {
+  "id": "bg11-27",
+  "num": 27,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "వక్త్రాణి తే త్వరమాణా విశంతి దంష్ట్రాకరాలాని భయానకాని",
+    "iast": "vaktrāṇi te tvaramāṇā viśanti daṁṣṭrākarālāni bhayānakāni",
+    "meaning": "…rush into your fearsome mouths with their terrible fangs."
+   },
+   {
+    "te": "కేచిద్విలగ్నా దశనాంతరేషు సందృశ్యంతే చూర్ణితైరుత్తమాంగైః",
+    "iast": "kecidvilagnā daśanāntareṣu sandṛśyante cūrṇitairuttamāṅgaiḥ",
+    "meaning": "Some are seen caught between your teeth, their heads crushed."
+   }
+  ],
+  "words": [
+   {
+    "te": "వక్త్రాణి",
+    "iast": "vaktrāṇi",
+    "meaning": "mouths"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "your"
+   },
+   {
+    "te": "త్వరమాణాః",
+    "iast": "tvaramāṇāḥ",
+    "meaning": "rushing; hurrying"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "enter"
+   },
+   {
+    "te": "దంష్ట్రా కరాలాని",
+    "iast": "daṁṣṭrā-karālāni",
+    "meaning": "terrifying with fangs"
+   },
+   {
+    "te": "భయానకాని",
+    "iast": "bhayānakāni",
+    "meaning": "fearsome"
+   },
+   {
+    "te": "కేచిత్",
+    "iast": "kecit",
+    "meaning": "some"
+   },
+   {
+    "te": "విలగ్నాః",
+    "iast": "vilagnāḥ",
+    "meaning": "caught; stuck"
+   },
+   {
+    "te": "దశన అంతరేషు",
+    "iast": "daśana-antareṣu",
+    "meaning": "in the gaps between the teeth"
+   },
+   {
+    "te": "సందృశ్యంతే",
+    "iast": "sandṛśyante",
+    "meaning": "are seen"
+   },
+   {
+    "te": "చూర్ణితైః",
+    "iast": "cūrṇitaiḥ",
+    "meaning": "crushed"
+   },
+   {
+    "te": "ఉత్తమ అంగైః",
+    "iast": "uttama-aṅgaiḥ",
+    "meaning": "with their heads"
+   }
+  ],
+  "summary": "The warriors named in the previous verse rush into the fanged mouths of the universal form. Arjuna sees some caught between the teeth, their heads already crushed.",
+  "tatparyam": "“ఆ యోధులు కోరలతో భయంకరంగా ఉన్న నీ నోళ్లలోకి వేగంగా దూసుకుపోతున్నారు. కొందరు నీ పళ్ల మధ్య చిక్కుకుని కనిపిస్తున్నారు. వాళ్ల తలలు నలిగిపోయాయి” అని అర్జునుడు చెబుతున్నాడు.",
+  "note": "Uttamāṅga is literally the uppermost part of the body, the head. The phrase cūrṇitair uttamāṅgaiḥ describes how the warriors caught between the teeth appear."
+ },
+ {
+  "id": "bg11-28",
+  "num": 28,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "యథా నదీనాం బహవోఽంబువేగాః సముద్రమేవాభిముఖా ద్రవంతి",
+    "iast": "yathā nadīnāṁ bahavo'mbuvegāḥ samudramevābhimukhā dravanti",
+    "meaning": "Just as the many river currents rush straight toward the sea…"
+   },
+   {
+    "te": "తథా తవామీ నరలోకవీరా విశంతి వక్త్రాణ్యభివిజ్వలంతి",
+    "iast": "tathā tavāmī naralokavīrā viśanti vaktrāṇyabhivijvalanti",
+    "meaning": "…so these heroes of the human world enter your blazing mouths."
+   }
+  ],
+  "words": [
+   {
+    "te": "యథా",
+    "iast": "yathā",
+    "meaning": "just as"
+   },
+   {
+    "te": "నదీనామ్",
+    "iast": "nadīnām",
+    "meaning": "of the rivers"
+   },
+   {
+    "te": "బహవః",
+    "iast": "bahavaḥ",
+    "meaning": "many"
+   },
+   {
+    "te": "అంబు వేగాః",
+    "iast": "ambu-vegāḥ",
+    "meaning": "rushes of water; currents"
+   },
+   {
+    "te": "సముద్రమ్",
+    "iast": "samudram",
+    "meaning": "the sea"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "directly; indeed"
+   },
+   {
+    "te": "అభిముఖాః",
+    "iast": "abhimukhāḥ",
+    "meaning": "headed toward"
+   },
+   {
+    "te": "ద్రవంతి",
+    "iast": "dravanti",
+    "meaning": "rush; flow swiftly"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "in the same way"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "అమీ",
+    "iast": "amī",
+    "meaning": "these here"
+   },
+   {
+    "te": "నర లోక వీరాః",
+    "iast": "nara-loka-vīrāḥ",
+    "meaning": "heroes of the human world"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "enter"
+   },
+   {
+    "te": "వక్త్రాణి",
+    "iast": "vaktrāṇi",
+    "meaning": "mouths"
+   },
+   {
+    "te": "అభివిజ్వలంతి",
+    "iast": "abhivijvalanti",
+    "meaning": "blazing fiercely"
+   }
+  ],
+  "summary": "Arjuna compares the warriors rushing into the blazing mouths to many river currents rushing toward the sea. The image gives their movement a single direction and an overwhelming force.",
+  "tatparyam": "“ఎన్నో నదుల ప్రవాహాలు సముద్రం వైపే దూసుకెళ్లినట్టే, మన లోకంలోని ఈ వీరులు నీ మండుతున్న నోళ్లలోకి దూసుకెళ్తున్నారు” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Yathā and tathā mark the two sides of the comparison, “just as” and “so.” The next verse uses this pattern again, changing from the rush of water to the flight of moths."
+ },
+ {
+  "id": "bg11-29",
+  "num": 29,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "యథా ప్రదీప్తం జ్వలనం పతంగా విశంతి నాశాయ సమృద్ధవేగాః",
+    "iast": "yathā pradīptaṁ jvalanaṁ pataṅgā viśanti nāśāya samṛddhavegāḥ",
+    "meaning": "Just as moths rush into a blazing fire to their destruction…"
+   },
+   {
+    "te": "తథైవ నాశాయ విశంతి లోకాస్తవాపి వక్త్రాణి సమృద్ధవేగాః",
+    "iast": "tathaiva nāśāya viśanti lokāstavāpi vaktrāṇi samṛddhavegāḥ",
+    "meaning": "…so too these people rush headlong into your mouths to their destruction."
+   }
+  ],
+  "words": [
+   {
+    "te": "యథా",
+    "iast": "yathā",
+    "meaning": "just as"
+   },
+   {
+    "te": "ప్రదీప్తమ్",
+    "iast": "pradīptam",
+    "meaning": "blazing"
+   },
+   {
+    "te": "జ్వలనమ్",
+    "iast": "jvalanam",
+    "meaning": "fire; flame"
+   },
+   {
+    "te": "పతంగాః",
+    "iast": "pataṅgāḥ",
+    "meaning": "moths; flying insects"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "enter"
+   },
+   {
+    "te": "నాశాయ",
+    "iast": "nāśāya",
+    "meaning": "to their destruction"
+   },
+   {
+    "te": "సమృద్ధ వేగాః",
+    "iast": "samṛddha-vegāḥ",
+    "meaning": "moving at great speed"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "in the same way"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "just; exactly"
+   },
+   {
+    "te": "నాశాయ",
+    "iast": "nāśāya",
+    "meaning": "to their destruction"
+   },
+   {
+    "te": "విశంతి",
+    "iast": "viśanti",
+    "meaning": "enter"
+   },
+   {
+    "te": "లోకాః",
+    "iast": "lokāḥ",
+    "meaning": "people"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also; too"
+   },
+   {
+    "te": "వక్త్రాణి",
+    "iast": "vaktrāṇi",
+    "meaning": "mouths"
+   },
+   {
+    "te": "సమృద్ధ వేగాః",
+    "iast": "samṛddha-vegāḥ",
+    "meaning": "moving at great speed"
+   }
+  ],
+  "summary": "Arjuna now likens the people rushing into the mouths to moths flying into a flame. The new comparison makes clear where their headlong rush leads.",
+  "tatparyam": "“చిమ్మటలు మండుతున్న అగ్నిలోకి ఎంత వేగంగా దూసుకెళ్లి నాశనమవుతాయో, ఈ జనం కూడా అంతే వేగంగా నీ నోళ్లలోకి దూసుకెళ్లి నాశనమవుతున్నారు” అని అర్జునుడు చెబుతున్నాడు.",
+  "note": "Both halves repeat nāśāya, “to their destruction,” and samṛddha-vegāḥ, “moving at great speed.” The repeated words carry the image of the moths directly over to the people Arjuna is watching."
+ },
+ {
+  "id": "bg11-30",
+  "num": 30,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "లేలిహ్యసే గ్రసమానః సమంతాల్లోకాన్సమగ్రాన్వదనైర్జ్వలద్భిః",
+    "iast": "lelihyase grasamānaḥ samantāllokānsamagrānvadanairjvaladbhiḥ",
+    "meaning": "You lick your lips as you swallow whole worlds from every side with your flaming mouths."
+   },
+   {
+    "te": "తేజోభిరాపూర్య జగత్సమగ్రం భాసస్తవోగ్రాః ప్రతపంతి విష్ణో",
+    "iast": "tejobhirāpūrya jagatsamagraṁ bhāsastavogrāḥ pratapanti viṣṇo",
+    "meaning": "Your fierce rays fill the whole universe with brilliance and scorch it, O Viṣṇu (Kṛṣṇa)."
+   }
+  ],
+  "words": [
+   {
+    "te": "లేలిహ్యసే",
+    "iast": "lelihyase",
+    "meaning": "you lick repeatedly"
+   },
+   {
+    "te": "గ్రసమానః",
+    "iast": "grasamānaḥ",
+    "meaning": "swallowing; devouring"
+   },
+   {
+    "te": "సమంతాత్",
+    "iast": "samantāt",
+    "meaning": "from every side"
+   },
+   {
+    "te": "లోకాన్",
+    "iast": "lokān",
+    "meaning": "worlds; peoples"
+   },
+   {
+    "te": "సమగ్రాన్",
+    "iast": "samagrān",
+    "meaning": "whole; entire"
+   },
+   {
+    "te": "వదనైః",
+    "iast": "vadanaiḥ",
+    "meaning": "with mouths"
+   },
+   {
+    "te": "జ్వలద్భిః",
+    "iast": "jvaladbhiḥ",
+    "meaning": "blazing; flaming"
+   },
+   {
+    "te": "తేజోభిః",
+    "iast": "tejobhiḥ",
+    "meaning": "with radiance"
+   },
+   {
+    "te": "ఆపూర్య",
+    "iast": "āpūrya",
+    "meaning": "having filled"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the universe"
+   },
+   {
+    "te": "సమగ్రమ్",
+    "iast": "samagram",
+    "meaning": "whole; entire"
+   },
+   {
+    "te": "భాసః",
+    "iast": "bhāsaḥ",
+    "meaning": "rays; beams of light"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "ఉగ్రాః",
+    "iast": "ugrāḥ",
+    "meaning": "fierce"
+   },
+   {
+    "te": "ప్రతపంతి",
+    "iast": "pratapanti",
+    "meaning": "scorch; give off fierce heat"
+   },
+   {
+    "te": "విష్ణో",
+    "iast": "viṣṇo",
+    "meaning": "O Viṣṇu"
+   }
+  ],
+  "summary": "The vision shifts from people rushing into the mouths to the form devouring from every side. Arjuna sees its fierce light fill the universe and scorch it.",
+  "tatparyam": "“కృష్ణా, మండుతున్న నోళ్లతో నలువైపుల నుంచీ లోకాలన్నిటినీ మింగుతూ పెదవులు నాకుతున్నావు. నీ తీక్షణమైన కిరణాలు జగత్తంతా వ్యాపించి దాన్ని కాలుస్తున్నాయి” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Lelihyase is an intensive verb for licking. Its force suits the repeated motion, while the heat of the rays recalls how Arjuna described the form’s radiance in 11.19."
+ },
+ {
+  "id": "bg11-31",
+  "num": 31,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "ఆఖ్యాహి మే కో భవానుగ్రరూపో నమోఽస్తు తే దేవవర ప్రసీద",
+    "iast": "ākhyāhi me ko bhavānugrarūpo namo'stu te devavara prasīda",
+    "meaning": "Tell me who you are in this fierce form. I bow to you, O foremost of the gods (Kṛṣṇa). Be gracious."
+   },
+   {
+    "te": "విజ్ఞాతుమిచ్ఛామి భవంతమాద్యం న హి ప్రజానామి తవ ప్రవృత్తిమ్",
+    "iast": "vijñātumicchāmi bhavantamādyaṁ na hi prajānāmi tava pravṛttim",
+    "meaning": "I want to know you, the primordial one, for I do not understand what you are doing."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఆఖ్యాహి",
+    "iast": "ākhyāhi",
+    "meaning": "tell; explain"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "కః",
+    "iast": "kaḥ",
+    "meaning": "who"
+   },
+   {
+    "te": "భవాన్",
+    "iast": "bhavān",
+    "meaning": "you, with respect"
+   },
+   {
+    "te": "ఉగ్ర రూపః",
+    "iast": "ugra-rūpaḥ",
+    "meaning": "having a fierce form"
+   },
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "obeisance; a bow"
+   },
+   {
+    "te": "అస్తు",
+    "iast": "astu",
+    "meaning": "let there be"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "దేవ వర",
+    "iast": "deva-vara",
+    "meaning": "O foremost of the gods"
+   },
+   {
+    "te": "ప్రసీద",
+    "iast": "prasīda",
+    "meaning": "be gracious"
+   },
+   {
+    "te": "విజ్ఞాతుమ్",
+    "iast": "vijñātum",
+    "meaning": "to understand clearly"
+   },
+   {
+    "te": "ఇచ్ఛామి",
+    "iast": "icchāmi",
+    "meaning": "I wish"
+   },
+   {
+    "te": "భవంతమ్",
+    "iast": "bhavantam",
+    "meaning": "you, with respect"
+   },
+   {
+    "te": "ఆద్యమ్",
+    "iast": "ādyam",
+    "meaning": "the first; the primordial one"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "హి",
+    "iast": "hi",
+    "meaning": "for; indeed"
+   },
+   {
+    "te": "ప్రజానామి",
+    "iast": "prajānāmi",
+    "meaning": "I understand"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "ప్రవృత్తిమ్",
+    "iast": "pravṛttim",
+    "meaning": "what you are doing; your activity"
+   }
+  ],
+  "summary": "Arjuna bows and asks who Kṛṣṇa is in this fierce form. He calls him the primordial one and asks to understand what he is doing, opening the way for Kṛṣṇa’s answer.",
+  "tatparyam": "“కృష్ణా, ఈ భయంకరమైన రూపంలో ఉన్న నువ్వెవరో నాకు చెప్పు. దేవతలందరిలో గొప్పవాడివైన నీకు నమస్కరిస్తున్నాను, నా మీద దయ చూపు. ఆదినుంచీ ఉన్న నిన్ను తెలుసుకోవాలనుకుంటున్నాను, నువ్వేం చేస్తున్నావో నాకు అర్థం కావడం లేదు” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Arjuna asks about Kṛṣṇa’s pravṛtti, what he is engaged in. Kṛṣṇa answers with the related word pravṛttaḥ, “set about,” in 11.32 as he explains what he is there to do."
+ },
+ {
+  "id": "bg11-32",
+  "num": 32,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "కాలోఽస్మి లోకక్షయకృత్ప్రవృద్ధో లోకాన్సమాహర్తుమిహ ప్రవృత్తః",
+    "iast": "kālo'smi lokakṣayakṛtpravṛddho lokānsamāhartumiha pravṛttaḥ",
+    "meaning": "I am Time, grown mighty, the destroyer of worlds. I am here to sweep these worlds away."
+   },
+   {
+    "te": "ఋతేఽపి త్వాం న భవిష్యంతి సర్వే యేఽవస్థితాః ప్రత్యనీకేషు యోధాః",
+    "iast": "ṛte'pi tvāṁ na bhaviṣyanti sarve ye'vasthitāḥ pratyanīkeṣu yodhāḥ",
+    "meaning": "Even without you, all these warriors drawn up in the opposing ranks will cease to be."
+   }
+  ],
+  "words": [
+   {
+    "te": "కాలః",
+    "iast": "kālaḥ",
+    "meaning": "Time"
+   },
+   {
+    "te": "అస్మి",
+    "iast": "asmi",
+    "meaning": "I am"
+   },
+   {
+    "te": "లోక క్షయ కృత్",
+    "iast": "loka-kṣaya-kṛt",
+    "meaning": "destroyer of worlds"
+   },
+   {
+    "te": "ప్రవృద్ధః",
+    "iast": "pravṛddhaḥ",
+    "meaning": "grown mighty"
+   },
+   {
+    "te": "లోకాన్",
+    "iast": "lokān",
+    "meaning": "worlds; peoples"
+   },
+   {
+    "te": "సమాహర్తుమ్",
+    "iast": "samāhartum",
+    "meaning": "to sweep away; to destroy"
+   },
+   {
+    "te": "ఇహ",
+    "iast": "iha",
+    "meaning": "here"
+   },
+   {
+    "te": "ప్రవృత్తః",
+    "iast": "pravṛttaḥ",
+    "meaning": "set about; engaged"
+   },
+   {
+    "te": "ఋతే",
+    "iast": "ṛte",
+    "meaning": "without"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "భవిష్యంతి",
+    "iast": "bhaviṣyanti",
+    "meaning": "will be; will survive"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all"
+   },
+   {
+    "te": "యే",
+    "iast": "ye",
+    "meaning": "those who"
+   },
+   {
+    "te": "అవస్థితాః",
+    "iast": "avasthitāḥ",
+    "meaning": "are drawn up; stationed"
+   },
+   {
+    "te": "ప్రత్యనీకేషు",
+    "iast": "pratyanīkeṣu",
+    "meaning": "in the opposing ranks"
+   },
+   {
+    "te": "యోధాః",
+    "iast": "yodhāḥ",
+    "meaning": "warriors"
+   }
+  ],
+  "summary": "Kṛṣṇa answers Arjuna’s question by identifying himself as Time in its power to destroy. He says the warriors in the opposing ranks will perish even if Arjuna takes no part.",
+  "tatparyam": "“నేనే కాలం. నా మహాబలంతో ఈ లోకాలను అంతం చేయడానికి ఇప్పుడు పూనుకున్నాను. నువ్వు లేకపోయినా ఎదుటి సేనల్లో నిలిచిన యోధులంతా నశిస్తారు” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "The verse turns from lokān, “worlds” or “peoples,” to the warriors already arrayed on this battlefield. In 11.33 Kṛṣṇa draws out what that means for Arjuna’s part in the battle."
+ },
+ {
+  "id": "bg11-33",
+  "num": 33,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "తస్మాత్త్వముత్తిష్ఠ యశో లభస్వ జిత్వా శత్రూన్ భుంక్ష్వ రాజ్యం సమృద్ధమ్",
+    "iast": "tasmāttvamuttiṣṭha yaśo labhasva jitvā śatrūn bhuṅkṣva rājyaṁ samṛddham",
+    "meaning": "So rise, win glory, and, once you have defeated your enemies, enjoy a prosperous kingdom."
+   },
+   {
+    "te": "మయైవైతే నిహతాః పూర్వమేవ నిమిత్తమాత్రం భవ సవ్యసాచిన్",
+    "iast": "mayaivaite nihatāḥ pūrvameva nimittamātraṁ bhava savyasācin",
+    "meaning": "I alone have already struck these men down. Be merely the instrument, O Savyasācin (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore; so"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "ఉత్తిష్ఠ",
+    "iast": "uttiṣṭha",
+    "meaning": "rise; stand up"
+   },
+   {
+    "te": "యశః",
+    "iast": "yaśaḥ",
+    "meaning": "glory; renown"
+   },
+   {
+    "te": "లభస్వ",
+    "iast": "labhasva",
+    "meaning": "gain; win"
+   },
+   {
+    "te": "జిత్వా",
+    "iast": "jitvā",
+    "meaning": "having defeated"
+   },
+   {
+    "te": "శత్రూన్",
+    "iast": "śatrūn",
+    "meaning": "enemies"
+   },
+   {
+    "te": "భుంక్ష్వ",
+    "iast": "bhuṅkṣva",
+    "meaning": "enjoy"
+   },
+   {
+    "te": "రాజ్యమ్",
+    "iast": "rājyam",
+    "meaning": "a kingdom"
+   },
+   {
+    "te": "సమృద్ధమ్",
+    "iast": "samṛddham",
+    "meaning": "prosperous; flourishing"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "alone"
+   },
+   {
+    "te": "ఏతే",
+    "iast": "ete",
+    "meaning": "these men"
+   },
+   {
+    "te": "నిహతాః",
+    "iast": "nihatāḥ",
+    "meaning": "struck down; slain"
+   },
+   {
+    "te": "పూర్వమ్",
+    "iast": "pūrvam",
+    "meaning": "beforehand"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "already"
+   },
+   {
+    "te": "నిమిత్త మాత్రమ్",
+    "iast": "nimitta-mātram",
+    "meaning": "merely the instrument"
+   },
+   {
+    "te": "భవ",
+    "iast": "bhava",
+    "meaning": "be"
+   },
+   {
+    "te": "సవ్యసాచిన్",
+    "iast": "savyasācin",
+    "meaning": "O archer who can shoot with either hand"
+   }
+  ],
+  "summary": "Kṛṣṇa tells Arjuna to get up, overcome his enemies, and enjoy a prosperous kingdom. Because Kṛṣṇa has already struck down the warriors, Arjuna is to act as the instrument.",
+  "tatparyam": "“అర్జునా, అందుకే లేచి కీర్తి సంపాదించు. శత్రువులను ఓడించి సిరిసంపదలున్న రాజ్యాన్ని అనుభవించు. వీళ్లను నేనే ముందే సంహరించాను, నువ్వు నిమిత్తమాత్రుడిగా ఉండు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Nimitta-mātram means “merely an instrument.” In 11.32 Kṛṣṇa says the warriors will perish even without Arjuna. Here he still tells Arjuna to rise and act, assigning him a part in an outcome already decided."
+ },
+ {
+  "id": "bg11-34",
+  "num": 34,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "ద్రోణం చ భీష్మం చ జయద్రథం చ కర్ణం తథాన్యానపి యోధవీరాన్",
+    "iast": "droṇaṁ ca bhīṣmaṁ ca jayadrathaṁ ca karṇaṁ tathānyānapi yodhavīrān",
+    "meaning": "Droṇa, Bhīṣma, Jayadratha, Karṇa, and the other heroic warriors as well…"
+   },
+   {
+    "te": "మయా హతాంస్త్వం జహి మా వ్యథిష్ఠా యుధ్యస్వ జేతాసి రణే సపత్నాన్",
+    "iast": "mayā hatāṁstvaṁ jahi mā vyathiṣṭhā yudhyasva jetāsi raṇe sapatnān",
+    "meaning": "…they are already slain by me. Strike them down yourself. Do not be shaken. Fight, and you will defeat your enemies in battle."
+   }
+  ],
+  "words": [
+   {
+    "te": "ద్రోణమ్",
+    "iast": "droṇam",
+    "meaning": "Droṇa"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "భీష్మమ్",
+    "iast": "bhīṣmam",
+    "meaning": "Bhīṣma"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "జయద్రథమ్",
+    "iast": "jayadratham",
+    "meaning": "Jayadratha"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "కర్ణమ్",
+    "iast": "karṇam",
+    "meaning": "Karṇa"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "likewise; also"
+   },
+   {
+    "te": "అన్యాన్",
+    "iast": "anyān",
+    "meaning": "other"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "also"
+   },
+   {
+    "te": "యోధ వీరాన్",
+    "iast": "yodha-vīrān",
+    "meaning": "heroic warriors"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "హతాన్",
+    "iast": "hatān",
+    "meaning": "slain"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you yourself"
+   },
+   {
+    "te": "జహి",
+    "iast": "jahi",
+    "meaning": "strike down; slay"
+   },
+   {
+    "te": "మా",
+    "iast": "mā",
+    "meaning": "do not"
+   },
+   {
+    "te": "వ్యథిష్ఠాః",
+    "iast": "vyathiṣṭhāḥ",
+    "meaning": "be shaken; be distressed"
+   },
+   {
+    "te": "యుధ్యస్వ",
+    "iast": "yudhyasva",
+    "meaning": "fight"
+   },
+   {
+    "te": "జేతా",
+    "iast": "jetā",
+    "meaning": "conqueror; with asi, you will conquer"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "auxiliary of jetā, “you will conquer”"
+   },
+   {
+    "te": "రణే",
+    "iast": "raṇe",
+    "meaning": "in battle"
+   },
+   {
+    "te": "సపత్నాన్",
+    "iast": "sapatnān",
+    "meaning": "enemies; rivals"
+   }
+  ],
+  "summary": "Kṛṣṇa singles out Droṇa, Bhīṣma, Jayadratha, and Karṇa among the warriors he says he has already slain. He tells Arjuna to strike them down and assures him of victory.",
+  "tatparyam": "“ద్రోణుడు, భీష్ముడు, జయద్రథుడు, కర్ణుడు, మిగతా వీరయోధులు కూడా నా చేతిలో ముందే చనిపోయారు. వాళ్లను నువ్వు సంహరించు. కలవరపడకుండా పోరాడు, యుద్ధంలో శత్రువులను ఓడిస్తావు” అని శ్రీకృష్ణుడు అర్జునుడితో చెబుతున్నాడు.",
+  "note": "In 2.4 Arjuna asks how he can fight Bhīṣma and Droṇa, whom he holds in honor. Kṛṣṇa now singles them out by name alongside Jayadratha and Karṇa."
+ },
+ {
+  "id": "bg11-35",
+  "num": 35,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "speaker": "sanjaya",
+    "te": "ఏతచ్ఛ్రుత్వా వచనం కేశవస్య కృతాంజలిర్వేపమానః కిరీటీ",
+    "iast": "etacchrutvā vacanaṁ keśavasya kṛtāñjalirvepamānaḥ kirīṭī",
+    "meaning": "Hearing these words of Keśava (Kṛṣṇa), the crowned one (Arjuna), trembling with joined palms…"
+   },
+   {
+    "te": "నమస్కృత్వా భూయ ఏవాహ కృష్ణం సగద్గదం భీతభీతః ప్రణమ్య",
+    "iast": "namaskṛtvā bhūya evāha kṛṣṇaṁ sagadgadaṁ bhītabhītaḥ praṇamya",
+    "meaning": "…paid homage and, deeply afraid, bowed and spoke again to Kṛṣṇa in a faltering voice."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఏతత్",
+    "iast": "etat",
+    "meaning": "this; these"
+   },
+   {
+    "te": "శ్రుత్వా",
+    "iast": "śrutvā",
+    "meaning": "having heard"
+   },
+   {
+    "te": "వచనమ్",
+    "iast": "vacanam",
+    "meaning": "speech; words"
+   },
+   {
+    "te": "కేశవస్య",
+    "iast": "keśavasya",
+    "meaning": "of Keśava, Kṛṣṇa"
+   },
+   {
+    "te": "కృత అంజలిః",
+    "iast": "kṛta-añjaliḥ",
+    "meaning": "with palms joined"
+   },
+   {
+    "te": "వేపమానః",
+    "iast": "vepamānaḥ",
+    "meaning": "trembling"
+   },
+   {
+    "te": "కిరీటీ",
+    "iast": "kirīṭī",
+    "meaning": "the crowned one, Arjuna"
+   },
+   {
+    "te": "నమస్ కృత్వా",
+    "iast": "namas-kṛtvā",
+    "meaning": "having paid homage"
+   },
+   {
+    "te": "భూయః",
+    "iast": "bhūyaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "ఆహ",
+    "iast": "āha",
+    "meaning": "he spoke"
+   },
+   {
+    "te": "కృష్ణమ్",
+    "iast": "kṛṣṇam",
+    "meaning": "to Kṛṣṇa"
+   },
+   {
+    "te": "స గద్గదమ్",
+    "iast": "sa-gadgadam",
+    "meaning": "with a faltering voice"
+   },
+   {
+    "te": "భీత భీతః",
+    "iast": "bhīta-bhītaḥ",
+    "meaning": "very frightened"
+   },
+   {
+    "te": "ప్రణమ్య",
+    "iast": "praṇamya",
+    "meaning": "having bowed down"
+   }
+  ],
+  "summary": "Sañjaya returns to describe Arjuna’s response to Kṛṣṇa’s words. Arjuna trembles with joined palms, bows in fear, and begins to speak again in a faltering voice.",
+  "tatparyam": "శ్రీకృష్ణుడి మాటలు విని అర్జునుడు భయంతో వణికిపోయాడు. చేతులు జోడించి వంగి నమస్కరించాడు. గొంతు తడబడుతూ మళ్లీ శ్రీకృష్ణుడితో మాట్లాడాడని సంజయుడు చెబుతున్నాడు.",
+  "note": "Bhīta-bhītaḥ repeats the word for “afraid” to convey how deeply frightened Arjuna is. Sañjaya’s brief account leads into Arjuna’s own words in 11.36."
+ },
+ {
+  "id": "bg11-36",
+  "num": 36,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "స్థానే హృషీకేశ తవ ప్రకీర్త్యా జగత్ ప్రహృష్యత్యనురజ్యతే చ",
+    "iast": "sthāne hṛṣīkeśa tava prakīrtyā jagat prahṛṣyatyanurajyate ca",
+    "meaning": "It is fitting, O Hṛṣīkeśa (Kṛṣṇa), that the world rejoices and is drawn to you when your praises are sung…"
+   },
+   {
+    "te": "రక్షాంసి భీతాని దిశో ద్రవంతి సర్వే నమస్యంతి చ సిద్ధసంఘాః",
+    "iast": "rakṣāṁsi bhītāni diśo dravanti sarve namasyanti ca siddhasaṅghāḥ",
+    "meaning": "…that the frightened Rākṣasas flee in all directions, and that all the hosts of Siddhas bow."
+   }
+  ],
+  "words": [
+   {
+    "te": "స్థానే",
+    "iast": "sthāne",
+    "meaning": "rightly; it is fitting"
+   },
+   {
+    "te": "హృషీక ఈశ",
+    "iast": "hṛṣīka-īśa",
+    "meaning": "O lord of the senses, Kṛṣṇa"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "ప్రకీర్త్యా",
+    "iast": "prakīrtyā",
+    "meaning": "by the singing of praise"
+   },
+   {
+    "te": "జగత్",
+    "iast": "jagat",
+    "meaning": "the world"
+   },
+   {
+    "te": "ప్రహృష్యతి",
+    "iast": "prahṛṣyati",
+    "meaning": "rejoices"
+   },
+   {
+    "te": "అనురజ్యతే",
+    "iast": "anurajyate",
+    "meaning": "is drawn to; feels affection"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "రక్షాంసి",
+    "iast": "rakṣāṁsi",
+    "meaning": "the Rākṣasas"
+   },
+   {
+    "te": "భీతాని",
+    "iast": "bhītāni",
+    "meaning": "frightened"
+   },
+   {
+    "te": "దిశః",
+    "iast": "diśaḥ",
+    "meaning": "in all directions"
+   },
+   {
+    "te": "ద్రవంతి",
+    "iast": "dravanti",
+    "meaning": "run; flee"
+   },
+   {
+    "te": "సర్వే",
+    "iast": "sarve",
+    "meaning": "all"
+   },
+   {
+    "te": "నమస్యంతి",
+    "iast": "namasyanti",
+    "meaning": "bow in homage"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "సిద్ధ సంఘాః",
+    "iast": "siddha-saṅghāḥ",
+    "meaning": "hosts of Siddhas"
+   }
+  ],
+  "summary": "Arjuna begins his praise by calling the world’s response fitting. It rejoices and is drawn to Kṛṣṇa, while frightened Rākṣasas scatter and the hosts of Siddhas bow.",
+  "tatparyam": "“కృష్ణా, నిన్ను కీర్తిస్తుంటే లోకం ఆనందపడుతోంది, నీ మీద మక్కువ చూపుతోంది. రాక్షసులు భయంతో అన్ని దిక్కులకూ పారిపోతున్నారు, సిద్ధులందరూ నీకు నమస్కరిస్తున్నారు. ఇదంతా సహజమే” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Sthāne means “it is fitting” here and frames all three responses. In 11.37 Arjuna follows it with a question about why anyone would fail to bow."
+ },
+ {
+  "id": "bg11-37",
+  "num": 37,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "కస్మాచ్చ తే న నమేరన్మహాత్మన్ గరీయసే బ్రహ్మణోఽప్యాదికర్త్రే",
+    "iast": "kasmācca te na nameranmahātman garīyase brahmaṇo'pyādikartre",
+    "meaning": "And why would they fail to bow to you, O great one (Kṛṣṇa), so exalted, the first cause of even Brahmā?"
+   },
+   {
+    "te": "అనంత దేవేశ జగన్నివాస త్వమక్షరం సదసత్తత్పరం యత్",
+    "iast": "ananta deveśa jagannivāsa tvamakṣaraṁ sadasattatparaṁ yat",
+    "meaning": "O infinite one, Lord of the gods, home of the universe, you are the imperishable, being and nonbeing, and what lies beyond both."
+   }
+  ],
+  "words": [
+   {
+    "te": "కస్మాత్",
+    "iast": "kasmāt",
+    "meaning": "why"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "నమేరన్",
+    "iast": "nameran",
+    "meaning": "they should bow"
+   },
+   {
+    "te": "మహా ఆత్మన్",
+    "iast": "mahā-ātman",
+    "meaning": "O great one"
+   },
+   {
+    "te": "గరీయసే",
+    "iast": "garīyase",
+    "meaning": "to the greater one"
+   },
+   {
+    "te": "బ్రహ్మణః",
+    "iast": "brahmaṇaḥ",
+    "meaning": "of Brahmā, the creator"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "ఆది కర్త్రే",
+    "iast": "ādi-kartre",
+    "meaning": "to the first creator"
+   },
+   {
+    "te": "అనంత",
+    "iast": "ananta",
+    "meaning": "O infinite one"
+   },
+   {
+    "te": "దేవ ఈశ",
+    "iast": "deva-īśa",
+    "meaning": "O Lord of the gods"
+   },
+   {
+    "te": "జగత్ నివాస",
+    "iast": "jagat-nivāsa",
+    "meaning": "O abode of the universe"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "అక్షరమ్",
+    "iast": "akṣaram",
+    "meaning": "the imperishable"
+   },
+   {
+    "te": "సత్",
+    "iast": "sat",
+    "meaning": "being; what is manifest"
+   },
+   {
+    "te": "అసత్",
+    "iast": "asat",
+    "meaning": "nonbeing; what is unmanifest"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that; both of those"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "beyond; higher"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which; what"
+   }
+  ],
+  "summary": "Arjuna gives a reason for the homage in the previous verse. He calls Kṛṣṇa the source of even Brahmā and the imperishable reality that includes and goes beyond being and nonbeing.",
+  "tatparyam": "“కృష్ణా, నువ్వు బ్రహ్మదేవుడికన్నా గొప్పవాడివి, ఆయనకే మూలం నువ్వే. అలాంటి నీకు వాళ్లు ఎందుకు నమస్కరించరు? అంతులేని నువ్వే దేవతలకు ప్రభువూ, జగత్తుకు ఆశ్రయమూ, నశించని తత్త్వమూ, ఉన్నదీ లేనిదీ, ఆ రెండింటికీ అతీతమైనదీ” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Śaṅkara reads the imperishable as brahman beyond being and nonbeing. Rāmānuja reads akṣaram as the enduring individual self, sat and asat as manifest and unmanifest matter, and what lies beyond them as the liberated self."
+ },
+ {
+  "id": "bg11-38",
+  "num": 38,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "త్వమాదిదేవః పురుషః పురాణస్త్వమస్య విశ్వస్య పరం నిధానమ్",
+    "iast": "tvamādidevaḥ puruṣaḥ purāṇastvamasya viśvasya paraṁ nidhānam",
+    "meaning": "You are the first god, the ancient Person. You are the highest refuge of this universe."
+   },
+   {
+    "te": "వేత్తాసి వేద్యం చ పరం చ ధామ త్వయా తతం విశ్వమనంతరూప",
+    "iast": "vettāsi vedyaṁ ca paraṁ ca dhāma tvayā tataṁ viśvamanantarūpa",
+    "meaning": "You are the knower, what is to be known, and the highest abode. You fill the universe, O one of endless forms (Kṛṣṇa)."
+   }
+  ],
+  "words": [
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "ఆది దేవః",
+    "iast": "ādi-devaḥ",
+    "meaning": "the first god"
+   },
+   {
+    "te": "పురుషః",
+    "iast": "puruṣaḥ",
+    "meaning": "the Person"
+   },
+   {
+    "te": "పురాణః",
+    "iast": "purāṇaḥ",
+    "meaning": "ancient; primordial"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "of this"
+   },
+   {
+    "te": "విశ్వస్య",
+    "iast": "viśvasya",
+    "meaning": "of the universe"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "highest"
+   },
+   {
+    "te": "నిధానమ్",
+    "iast": "nidhānam",
+    "meaning": "refuge; resting place"
+   },
+   {
+    "te": "వేత్తా",
+    "iast": "vettā",
+    "meaning": "the knower"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "వేద్యమ్",
+    "iast": "vedyam",
+    "meaning": "what is to be known"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "highest"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ధామ",
+    "iast": "dhāma",
+    "meaning": "abode"
+   },
+   {
+    "te": "త్వయా",
+    "iast": "tvayā",
+    "meaning": "by you"
+   },
+   {
+    "te": "తతమ్",
+    "iast": "tatam",
+    "meaning": "spread through; pervaded"
+   },
+   {
+    "te": "విశ్వమ్",
+    "iast": "viśvam",
+    "meaning": "the universe"
+   },
+   {
+    "te": "అనంత రూప",
+    "iast": "ananta-rūpa",
+    "meaning": "O one of endless forms"
+   }
+  ],
+  "summary": "Arjuna continues his praise by calling Kṛṣṇa the first god and the universe’s highest refuge. He sees Kṛṣṇa as both the knower and what is to be known, present throughout the universe.",
+  "tatparyam": "“నువ్వే మొదటి దేవుడివి, ఆదినుంచీ ఉన్న పురుషుడివి, ఈ విశ్వమంతటికీ నువ్వే అంతిమ ఆశ్రయం. తెలుసుకునేవాడూ, తెలుసుకోవాల్సినదీ, పరమధామమూ నువ్వే. అంతులేని రూపంతో విశ్వమంతటా వ్యాపించి ఉన్నావు” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.",
+  "note": "Vettā and vedyam come from the same Sanskrit root, vid, “to know.” Vettā names the one who knows and vedyam names what is to be known."
+ },
+ {
+  "id": "bg11-39",
+  "num": 39,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "వాయుర్యమోఽగ్నిర్వరుణః శశాంకః ప్రజాపతిస్త్వం ప్రపితామహశ్చ",
+    "iast": "vāyuryamo'gnirvaruṇaḥ śaśāṅkaḥ prajāpatistvaṁ prapitāmahaśca",
+    "meaning": "You are Vāyu, Yama, Agni, Varuṇa, the Moon, Prajāpati, and the great-grandfather."
+   },
+   {
+    "te": "నమో నమస్తేఽస్తు సహస్రకృత్వః పునశ్చ భూయోఽపి నమో నమస్తే",
+    "iast": "namo namaste'stu sahasrakṛtvaḥ punaśca bhūyo'pi namo namaste",
+    "meaning": "Homage, homage to you a thousand times. Again and yet again, homage, homage to you."
+   }
+  ],
+  "words": [
+   {
+    "te": "వాయుః",
+    "iast": "vāyuḥ",
+    "meaning": "Vāyu, the wind god"
+   },
+   {
+    "te": "యమః",
+    "iast": "yamaḥ",
+    "meaning": "Yama, lord of death"
+   },
+   {
+    "te": "అగ్నిః",
+    "iast": "agniḥ",
+    "meaning": "Agni, the fire god"
+   },
+   {
+    "te": "వరుణః",
+    "iast": "varuṇaḥ",
+    "meaning": "Varuṇa, lord of the waters"
+   },
+   {
+    "te": "శశ అంకః",
+    "iast": "śaśa-aṅkaḥ",
+    "meaning": "the Moon, marked with a hare"
+   },
+   {
+    "te": "ప్రజా పతిః",
+    "iast": "prajā-patiḥ",
+    "meaning": "Prajāpati, lord of creatures"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "ప్రపితామహః",
+    "iast": "prapitāmahaḥ",
+    "meaning": "great-grandfather"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "homage"
+   },
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "homage"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "అస్తు",
+    "iast": "astu",
+    "meaning": "let there be"
+   },
+   {
+    "te": "సహస్ర కృత్వః",
+    "iast": "sahasra-kṛtvaḥ",
+    "meaning": "a thousand times"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "భూయః",
+    "iast": "bhūyaḥ",
+    "meaning": "once more"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "again; yet"
+   },
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "homage"
+   },
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "homage"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   }
+  ],
+  "summary": "Arjuna identifies Kṛṣṇa with figures such as Vāyu, Agni, and Prajāpati and calls him the great-grandfather. His list gives way to repeated homage, a thousand times and still again.",
+  "tatparyam": "“వాయుదేవుడూ, యముడూ, అగ్నిదేవుడూ, వరుణుడూ, చంద్రుడూ నువ్వే. ప్రజాపతివీ, ముత్తాతవీ నువ్వే. నీకు వెయ్యిసార్లు నమస్కరిస్తున్నాను, మళ్లీ మళ్లీ నీకు నమస్కారం” అని అర్జునుడు శ్రీకృష్ణుడితో అంటున్నాడు.",
+  "note": "Śaśāṅka, a name for the Moon, means “marked with a hare.” The title prapitāmaha, “great-grandfather,” recalls 11.37, where Arjuna calls Kṛṣṇa the source of even Brahmā."
+ },
+ {
+  "id": "bg11-40",
+  "num": 40,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "నమః పురస్తాదథ పృష్ఠతస్తే నమోఽస్తు తే సర్వత ఏవ సర్వ",
+    "iast": "namaḥ purastādatha pṛṣṭhataste namo'stu te sarvata eva sarva",
+    "meaning": "I bow to you from the front and from behind. I bow to you from every side, O you who are all (Kṛṣṇa)."
+   },
+   {
+    "te": "అనంతవీర్యామితవిక్రమస్త్వం సర్వం సమాప్నోషి తతోఽసి సర్వః",
+    "iast": "anantavīryāmitavikramastvaṁ sarvaṁ samāpnoṣi tato'si sarvaḥ",
+    "meaning": "Your strength is endless and your prowess immeasurable. You pervade everything, and so you are all."
+   }
+  ],
+  "words": [
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "homage"
+   },
+   {
+    "te": "పురస్తాత్",
+    "iast": "purastāt",
+    "meaning": "from the front"
+   },
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "and then"
+   },
+   {
+    "te": "పృష్ఠతః",
+    "iast": "pṛṣṭhataḥ",
+    "meaning": "from behind"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "నమః",
+    "iast": "namaḥ",
+    "meaning": "homage"
+   },
+   {
+    "te": "అస్తు",
+    "iast": "astu",
+    "meaning": "let there be"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "to you"
+   },
+   {
+    "te": "సర్వతః",
+    "iast": "sarvataḥ",
+    "meaning": "from every side"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "indeed"
+   },
+   {
+    "te": "సర్వ",
+    "iast": "sarva",
+    "meaning": "O you who are all"
+   },
+   {
+    "te": "అనంత వీర్య అమిత విక్రమః",
+    "iast": "ananta-vīrya-amita-vikramaḥ",
+    "meaning": "of endless strength and immeasurable prowess"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "సర్వమ్",
+    "iast": "sarvam",
+    "meaning": "everything"
+   },
+   {
+    "te": "సమాప్నోషి",
+    "iast": "samāpnoṣi",
+    "meaning": "you pervade; fill"
+   },
+   {
+    "te": "తతః",
+    "iast": "tataḥ",
+    "meaning": "therefore"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "సర్వః",
+    "iast": "sarvaḥ",
+    "meaning": "all; everything"
+   }
+  ],
+  "summary": "Arjuna extends his repeated homage to every direction. He sees Kṛṣṇa as the one whose strength has no limit and whose presence fills the whole universe.",
+  "tatparyam": "“నీకు ఎదురుగా, నీ వెనక నుంచి, అన్ని దిక్కుల నుంచీ నమస్కరిస్తున్నాను. నీ బలానికి అంతం లేదు, నీ పరాక్రమానికి కొలత లేదు. నువ్వు అన్నింటిలోనూ వ్యాపించి ఉన్నావు కాబట్టే అంతా నువ్వే” అని అర్జునుడు అంటున్నాడు.",
+  "note": "Sarva is a direct address at the end of the first line. Sarvaḥ comes back at the end of the second line and completes the statement “you are all.”"
+ },
+ {
+  "id": "bg11-41",
+  "num": 41,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "సఖేతి మత్వా ప్రసభం యదుక్తం హే కృష్ణ హే యాదవ హే సఖేతి",
+    "iast": "sakheti matvā prasabhaṁ yaduktaṁ he kṛṣṇa he yādava he sakheti",
+    "meaning": "Whatever I said too freely when I took you for a friend, calling out “O Kṛṣṇa! O Yādava (Kṛṣṇa)! O my friend!”…"
+   },
+   {
+    "te": "అజానతా మహిమానం తవేదం మయా ప్రమాదాత్ప్రణయేన వాపి",
+    "iast": "ajānatā mahimānaṁ tavedaṁ mayā pramādātpraṇayena vāpi",
+    "meaning": "…without knowing this greatness of yours, through carelessness or even out of affection…"
+   }
+  ],
+  "words": [
+   {
+    "te": "సఖా",
+    "iast": "sakhā",
+    "meaning": "a friend"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marks the thought"
+   },
+   {
+    "te": "మత్వా",
+    "iast": "matvā",
+    "meaning": "having thought"
+   },
+   {
+    "te": "ప్రసభమ్",
+    "iast": "prasabham",
+    "meaning": "rashly; too freely"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "ఉక్తమ్",
+    "iast": "uktam",
+    "meaning": "was said"
+   },
+   {
+    "te": "హే",
+    "iast": "he",
+    "meaning": "O; a call to someone"
+   },
+   {
+    "te": "కృష్ణ",
+    "iast": "kṛṣṇa",
+    "meaning": "O Kṛṣṇa"
+   },
+   {
+    "te": "హే",
+    "iast": "he",
+    "meaning": "O; a call to someone"
+   },
+   {
+    "te": "యాదవ",
+    "iast": "yādava",
+    "meaning": "O descendant of Yadu"
+   },
+   {
+    "te": "హే",
+    "iast": "he",
+    "meaning": "O; a call to someone"
+   },
+   {
+    "te": "సఖే",
+    "iast": "sakhe",
+    "meaning": "O friend"
+   },
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus; marks the quoted words"
+   },
+   {
+    "te": "అజానతా",
+    "iast": "ajānatā",
+    "meaning": "by one who did not know"
+   },
+   {
+    "te": "మహిమానమ్",
+    "iast": "mahimānam",
+    "meaning": "greatness; majesty"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "ప్రమాదాత్",
+    "iast": "pramādāt",
+    "meaning": "out of carelessness"
+   },
+   {
+    "te": "ప్రణయేన",
+    "iast": "praṇayena",
+    "meaning": "out of affection; familiarity"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   }
+  ],
+  "summary": "Arjuna’s praise turns into an apology. He recalls how freely he used to address Kṛṣṇa as a friend, speaking from carelessness or affection before he understood Kṛṣṇa’s greatness.",
+  "tatparyam": "“నిన్ను స్నేహితుడిగా చూసి, నీ గొప్పతనం తెలియక, ‘కృష్ణా, యాదవా, స్నేహితుడా’ అని మితిమీరి మాట్లాడాను. అజాగ్రత్తతోనో, చనువుతోనో అలా అన్నాను” అని అర్జునుడు గుర్తుచేసుకుంటున్నాడు.",
+  "note": "Yādava identifies Kṛṣṇa as a member of Yadu’s lineage. The repeated he calls to him directly, and the second iti closes the string of familiar addresses."
+ },
+ {
+  "id": "bg11-42",
+  "num": 42,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "యచ్చావహాసార్థమసత్కృతోఽసి విహారశయ్యాసనభోజనేషు",
+    "iast": "yaccāvahāsārthamasatkṛto'si vihāraśayyāsanabhojaneṣu",
+    "meaning": "…and whatever disrespect I showed you in jest while playing, lying down, sitting, or eating…"
+   },
+   {
+    "te": "ఏకోఽథవాప్యచ్యుత తత్సమక్షం తత్క్షామయే త్వామహమప్రమేయమ్",
+    "iast": "eko'thavāpyacyuta tatsamakṣaṁ tatkṣāmaye tvāmahamaprameyam",
+    "meaning": "…whether in private or in company, O Acyuta (Kṛṣṇa), I ask you, the immeasurable one, to forgive all of it."
+   }
+  ],
+  "words": [
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "whatever"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "అవహాస అర్థమ్",
+    "iast": "avahāsa-artham",
+    "meaning": "for the sake of a joke"
+   },
+   {
+    "te": "అసత్ కృతః",
+    "iast": "asat-kṛtaḥ",
+    "meaning": "treated disrespectfully"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you were"
+   },
+   {
+    "te": "విహార శయ్యా ఆసన భోజనేషు",
+    "iast": "vihāra-śayyā-āsana-bhojaneṣu",
+    "meaning": "during play, rest, sitting, or meals"
+   },
+   {
+    "te": "ఏకః",
+    "iast": "ekaḥ",
+    "meaning": "alone; in private"
+   },
+   {
+    "te": "అథ",
+    "iast": "atha",
+    "meaning": "then; or"
+   },
+   {
+    "te": "వా",
+    "iast": "vā",
+    "meaning": "or"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అచ్యుత",
+    "iast": "acyuta",
+    "meaning": "O unfailing one, Kṛṣṇa"
+   },
+   {
+    "te": "తత్ సమక్షమ్",
+    "iast": "tat-samakṣam",
+    "meaning": "in the presence of others"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "all that"
+   },
+   {
+    "te": "క్షామయే",
+    "iast": "kṣāmaye",
+    "meaning": "I ask forgiveness for"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Arjuna"
+   },
+   {
+    "te": "అప్రమేయమ్",
+    "iast": "aprameyam",
+    "meaning": "the immeasurable one"
+   }
+  ],
+  "summary": "Arjuna completes the apology he began in 11.41. He asks Kṛṣṇa to forgive the disrespect he may have shown in everyday moments of friendship, whether privately or in front of others.",
+  "tatparyam": "“మనిద్దరమే ఉన్నప్పుడో, ఇతరుల ముందో, ఆటల్లోనో, పడుకున్నప్పుడో, కూర్చున్నప్పుడో, తినేటప్పుడో సరదాగా నిన్ను అగౌరవపరిచాను. కొలవలేని గొప్పతనం ఉన్న కృష్ణా, ఆ తప్పులన్నీ క్షమించు” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "The two clauses that begin with yat, “whatever,” in 11.41–42 lead to tat, “all that,” just before Arjuna asks for forgiveness."
+ },
+ {
+  "id": "bg11-43",
+  "num": 43,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "పితాసి లోకస్య చరాచరస్య త్వమస్య పూజ్యశ్చ గురుర్గరీయాన్",
+    "iast": "pitāsi lokasya carācarasya tvamasya pūjyaśca gururgarīyān",
+    "meaning": "You are the father of the world and all that moves or stands still in it. You are worthy of its reverence, its greatest teacher."
+   },
+   {
+    "te": "న త్వత్సమోఽస్త్యభ్యధికః కుతోఽన్యో లోకత్రయేఽప్యప్రతిమప్రభావ",
+    "iast": "na tvatsamo'styabhyadhikaḥ kuto'nyo lokatraye'pyapratimaprabhāva",
+    "meaning": "No one equals you. How could anyone surpass you even in the three worlds, O one of incomparable power (Kṛṣṇa)?"
+   }
+  ],
+  "words": [
+   {
+    "te": "పితా",
+    "iast": "pitā",
+    "meaning": "father"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are"
+   },
+   {
+    "te": "లోకస్య",
+    "iast": "lokasya",
+    "meaning": "of the world"
+   },
+   {
+    "te": "చర అచరస్య",
+    "iast": "cara-acarasya",
+    "meaning": "of all that moves or stays still"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "of this world"
+   },
+   {
+    "te": "పూజ్యః",
+    "iast": "pūjyaḥ",
+    "meaning": "worthy of reverence"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "గురుః",
+    "iast": "guruḥ",
+    "meaning": "teacher"
+   },
+   {
+    "te": "గరీయాన్",
+    "iast": "garīyān",
+    "meaning": "greater; foremost"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "త్వత్ సమః",
+    "iast": "tvat-samaḥ",
+    "meaning": "equal to you"
+   },
+   {
+    "te": "అస్తి",
+    "iast": "asti",
+    "meaning": "there is"
+   },
+   {
+    "te": "అభ్యధికః",
+    "iast": "abhyadhikaḥ",
+    "meaning": "superior; greater"
+   },
+   {
+    "te": "కుతః",
+    "iast": "kutaḥ",
+    "meaning": "how could there be"
+   },
+   {
+    "te": "అన్యః",
+    "iast": "anyaḥ",
+    "meaning": "anyone else"
+   },
+   {
+    "te": "లోక త్రయే",
+    "iast": "loka-traye",
+    "meaning": "in the three worlds"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అప్రతిమ ప్రభావ",
+    "iast": "apratima-prabhāva",
+    "meaning": "O one of incomparable power"
+   }
+  ],
+  "summary": "Arjuna calls Kṛṣṇa the father and greatest teacher of the whole world. His question about who could equal or surpass Kṛṣṇa gives the reason for the deference with which he asks forgiveness.",
+  "tatparyam": "“కదిలేవీ కదలనివీ ఉన్న ఈ జగత్తంతటికీ నువ్వే తండ్రివి. నువ్వు ఈ జగత్తుకు పూజ్యుడివి, అందరికన్నా గొప్ప గురువువి. సాటిలేని శక్తి ఉన్న నీకు మూడు లోకాల్లో సమానమైనవారే లేనప్పుడు, నిన్ను మించినవారు ఎక్కడుంటారు?” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "Cara-acara is a pair that covers everything moving and still. In 11.7 Kṛṣṇa used the same pair when inviting Arjuna to see the whole world gathered in his body."
+ },
+ {
+  "id": "bg11-44",
+  "num": 44,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "తస్మాత్ప్రణమ్య ప్రణిధాయ కాయం ప్రసాదయే త్వామహమీశమీడ్యమ్",
+    "iast": "tasmātpraṇamya praṇidhāya kāyaṁ prasādaye tvāmahamīśamīḍyam",
+    "meaning": "So I bow and prostrate myself before you, the Lord worthy of praise (Kṛṣṇa), to seek your favor."
+   },
+   {
+    "te": "పితేవ పుత్రస్య సఖేవ సఖ్యుః ప్రియః ప్రియాయార్హసి దేవ సోఢుమ్",
+    "iast": "piteva putrasya sakheva sakhyuḥ priyaḥ priyāyārhasi deva soḍhum",
+    "meaning": "O God, please bear with me as a father with a son, a friend with a friend, or a lover with a beloved."
+   }
+  ],
+  "words": [
+   {
+    "te": "తస్మాత్",
+    "iast": "tasmāt",
+    "meaning": "therefore"
+   },
+   {
+    "te": "ప్రణమ్య",
+    "iast": "praṇamya",
+    "meaning": "having bowed"
+   },
+   {
+    "te": "ప్రణిధాయ",
+    "iast": "praṇidhāya",
+    "meaning": "having lowered"
+   },
+   {
+    "te": "కాయమ్",
+    "iast": "kāyam",
+    "meaning": "the body"
+   },
+   {
+    "te": "ప్రసాదయే",
+    "iast": "prasādaye",
+    "meaning": "I seek your grace"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Arjuna"
+   },
+   {
+    "te": "ఈశమ్",
+    "iast": "īśam",
+    "meaning": "the Lord"
+   },
+   {
+    "te": "ఈడ్యమ్",
+    "iast": "īḍyam",
+    "meaning": "worthy of praise"
+   },
+   {
+    "te": "పితా",
+    "iast": "pitā",
+    "meaning": "a father"
+   },
+   {
+    "te": "ఇవ",
+    "iast": "iva",
+    "meaning": "like; as"
+   },
+   {
+    "te": "పుత్రస్య",
+    "iast": "putrasya",
+    "meaning": "of a son"
+   },
+   {
+    "te": "సఖా",
+    "iast": "sakhā",
+    "meaning": "a friend"
+   },
+   {
+    "te": "ఇవ",
+    "iast": "iva",
+    "meaning": "like; as"
+   },
+   {
+    "te": "సఖ్యుః",
+    "iast": "sakhyuḥ",
+    "meaning": "of a friend"
+   },
+   {
+    "te": "ప్రియః",
+    "iast": "priyaḥ",
+    "meaning": "a lover; a dear one"
+   },
+   {
+    "te": "ప్రియాయాః",
+    "iast": "priyāyāḥ",
+    "meaning": "of a beloved"
+   },
+   {
+    "te": "అర్హసి",
+    "iast": "arhasi",
+    "meaning": "you should; please"
+   },
+   {
+    "te": "దేవ",
+    "iast": "deva",
+    "meaning": "O Lord, Kṛṣṇa"
+   },
+   {
+    "te": "సోఢుమ్",
+    "iast": "soḍhum",
+    "meaning": "to bear with; to forgive"
+   }
+  ],
+  "summary": "Arjuna bows low and asks Kṛṣṇa to bear with his faults. He draws on familiar bonds of affection, those of parent and child, friends, and lovers, to express the forgiveness he seeks.",
+  "tatparyam": "“స్తుతించదగిన ప్రభువైన కృష్ణా, ఒళ్లంతా వంచి నీకు నమస్కరిస్తున్నాను. నా మీద దయ చూపు. తండ్రి కొడుకు పట్ల, స్నేహితుడు స్నేహితుడి పట్ల, ప్రేమించినవారు ఒకరి పట్ల ఒకరు ఎంత ఓర్పు చూపుతారో, నా పట్లా అంతే ఓర్పు చూపించు” అని అర్జునుడు వేడుకుంటున్నాడు.",
+  "note": "Śaṅkara reads priyāyāḥ, “of a beloved,” as a third comparison after father and friend. Rāmānuja reads priyāya, “for a dear one,” as a direct appeal for Kṛṣṇa to bear with Arjuna, who is dear to him."
+ },
+ {
+  "id": "bg11-45",
+  "num": 45,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "అదృష్టపూర్వం హృషితోఽస్మి దృష్ట్వా భయేన చ ప్రవ్యథితం మనో మే",
+    "iast": "adṛṣṭapūrvaṁ hṛṣito'smi dṛṣṭvā bhayena ca pravyathitaṁ mano me",
+    "meaning": "I am delighted to see what I had never seen before, and my mind is shaken with fear."
+   },
+   {
+    "te": "తదేవ మే దర్శయ దేవ రూపం ప్రసీద దేవేశ జగన్నివాస",
+    "iast": "tadeva me darśaya deva rūpaṁ prasīda deveśa jagannivāsa",
+    "meaning": "Show me that very form, O Lord (Kṛṣṇa). Be gracious, O Lord of the gods and abode of the universe."
+   }
+  ],
+  "words": [
+   {
+    "te": "అదృష్ట పూర్వమ్",
+    "iast": "adṛṣṭa-pūrvam",
+    "meaning": "something never seen before"
+   },
+   {
+    "te": "హృషితః",
+    "iast": "hṛṣitaḥ",
+    "meaning": "delighted; thrilled"
+   },
+   {
+    "te": "అస్మి",
+    "iast": "asmi",
+    "meaning": "I am"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "భయేన",
+    "iast": "bhayena",
+    "meaning": "with fear"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ప్రవ్యథితమ్",
+    "iast": "pravyathitam",
+    "meaning": "shaken; deeply troubled"
+   },
+   {
+    "te": "మనః",
+    "iast": "manaḥ",
+    "meaning": "mind"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "my"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "very; just"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "to me"
+   },
+   {
+    "te": "దర్శయ",
+    "iast": "darśaya",
+    "meaning": "show"
+   },
+   {
+    "te": "దేవ",
+    "iast": "deva",
+    "meaning": "O Lord, Kṛṣṇa"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "ప్రసీద",
+    "iast": "prasīda",
+    "meaning": "be gracious"
+   },
+   {
+    "te": "దేవ ఈశ",
+    "iast": "deva-īśa",
+    "meaning": "O Lord of the gods"
+   },
+   {
+    "te": "జగత్ నివాస",
+    "iast": "jagat-nivāsa",
+    "meaning": "O abode of the universe"
+   }
+  ],
+  "summary": "Arjuna is delighted by the sight of the universal form and at the same time frightened by it. After asking forgiveness, he now asks Kṛṣṇa to show him the form he knew before.",
+  "tatparyam": "“ఇంతకుముందెన్నడూ చూడని ఈ రూపాన్ని చూసి నాకు ఎంతో ఆనందం కలిగింది. అదే సమయంలో భయంతో నా మనసు కలతపడుతోంది. దేవతలకు ప్రభువైన కృష్ణా, ఈ జగత్తుకు ఆశ్రయమైన నువ్వు దయచేసి నాకు తెలిసిన ఆ రూపాన్నే మళ్లీ చూపించు” అని అర్జునుడు వేడుకుంటున్నాడు.",
+  "note": "Arjuna uses the same pair of titles, Deveśa and Jagan-nivāsa, in 11.25, when the sight of the terrible faces first makes him ask Kṛṣṇa for relief."
+ },
+ {
+  "id": "bg11-46",
+  "num": 46,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "కిరీటినం గదినం చక్రహస్తమిచ్ఛామి త్వాం ద్రష్టుమహం తథైవ",
+    "iast": "kirīṭinaṁ gadinaṁ cakrahastamicchāmi tvāṁ draṣṭumahaṁ tathaiva",
+    "meaning": "I want to see you as before, wearing a crown, carrying a mace, and holding a discus."
+   },
+   {
+    "te": "తేనైవ రూపేణ చతుర్భుజేన సహస్రబాహో భవ విశ్వమూర్తే",
+    "iast": "tenaiva rūpeṇa caturbhujena sahasrabāho bhava viśvamūrte",
+    "meaning": "Appear in that very four-armed form, O thousand-armed one (Kṛṣṇa), whose body is the universe."
+   }
+  ],
+  "words": [
+   {
+    "te": "కిరీటినమ్",
+    "iast": "kirīṭinam",
+    "meaning": "wearing a crown"
+   },
+   {
+    "te": "గదినమ్",
+    "iast": "gadinam",
+    "meaning": "bearing a mace"
+   },
+   {
+    "te": "చక్ర హస్తమ్",
+    "iast": "cakra-hastam",
+    "meaning": "with a discus in hand"
+   },
+   {
+    "te": "ఇచ్ఛామి",
+    "iast": "icchāmi",
+    "meaning": "I wish"
+   },
+   {
+    "te": "త్వామ్",
+    "iast": "tvām",
+    "meaning": "you"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Arjuna"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "in that way"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "just; the very same"
+   },
+   {
+    "te": "తేన",
+    "iast": "tena",
+    "meaning": "in that"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "that very"
+   },
+   {
+    "te": "రూపేణ",
+    "iast": "rūpeṇa",
+    "meaning": "in the form"
+   },
+   {
+    "te": "చతుర్ భుజేన",
+    "iast": "catur-bhujena",
+    "meaning": "with four arms"
+   },
+   {
+    "te": "సహస్ర బాహో",
+    "iast": "sahasra-bāho",
+    "meaning": "O thousand-armed one"
+   },
+   {
+    "te": "భవ",
+    "iast": "bhava",
+    "meaning": "be; appear"
+   },
+   {
+    "te": "విశ్వ మూర్తే",
+    "iast": "viśva-mūrte",
+    "meaning": "O one whose body is the universe"
+   }
+  ],
+  "summary": "Arjuna makes his request specific. He wants to see Kṛṣṇa with a crown, mace, and discus in a four-armed form, and he addresses him as the thousand-armed one while making the request.",
+  "tatparyam": "“కృష్ణా, ఇంతకుముందులాగే కిరీటం ధరించి, గద, చక్రం చేతుల్లో పట్టుకున్న నిన్ను చూడాలనుకుంటున్నాను. వేయి చేతులతో విశ్వరూపంలో కనిపిస్తున్న నువ్వు, నాలుగు చేతులున్న ఆ రూపంలోనే నాకు కనిపించు” అని అర్జునుడు అడుగుతున్నాడు.",
+  "note": "Arjuna already describes a crown, mace, and discus in 11.17. Here he asks to see those same features in a form with four arms."
+ },
+ {
+  "id": "bg11-47",
+  "num": 47,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "మయా ప్రసన్నేన తవార్జునేదం రూపం పరం దర్శితమాత్మయోగాత్",
+    "iast": "mayā prasannena tavārjunedaṁ rūpaṁ paraṁ darśitamātmayogāt",
+    "meaning": "O Arjuna, I showed you this highest form out of grace, through the power of my own yoga…"
+   },
+   {
+    "te": "తేజోమయం విశ్వమనంతమాద్యం యన్మే త్వదన్యేన న దృష్టపూర్వమ్",
+    "iast": "tejomayaṁ viśvamanantamādyaṁ yanme tvadanyena na dṛṣṭapūrvam",
+    "meaning": "…radiant, all-encompassing, endless, and primordial, a form of mine no one other than you has seen before."
+   }
+  ],
+  "words": [
+   {
+    "te": "మయా",
+    "iast": "mayā",
+    "meaning": "by me"
+   },
+   {
+    "te": "ప్రసన్నేన",
+    "iast": "prasannena",
+    "meaning": "acting out of grace"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "toward you"
+   },
+   {
+    "te": "అర్జున",
+    "iast": "arjuna",
+    "meaning": "O Arjuna"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "పరమ్",
+    "iast": "param",
+    "meaning": "highest"
+   },
+   {
+    "te": "దర్శితమ్",
+    "iast": "darśitam",
+    "meaning": "shown; revealed"
+   },
+   {
+    "te": "ఆత్మ యోగాత్",
+    "iast": "ātma-yogāt",
+    "meaning": "by the power of my own yoga"
+   },
+   {
+    "te": "తేజో మయమ్",
+    "iast": "tejo-mayam",
+    "meaning": "full of radiance"
+   },
+   {
+    "te": "విశ్వమ్",
+    "iast": "viśvam",
+    "meaning": "all-encompassing"
+   },
+   {
+    "te": "అనంతమ్",
+    "iast": "anantam",
+    "meaning": "endless"
+   },
+   {
+    "te": "ఆద్యమ్",
+    "iast": "ādyam",
+    "meaning": "primordial; present at the beginning"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "of mine"
+   },
+   {
+    "te": "త్వద్ అన్యేన",
+    "iast": "tvad-anyena",
+    "meaning": "by anyone other than you"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not"
+   },
+   {
+    "te": "దృష్ట పూర్వమ్",
+    "iast": "dṛṣṭa-pūrvam",
+    "meaning": "seen before"
+   }
+  ],
+  "summary": "Kṛṣṇa answers Arjuna by explaining how he came to see the universal form. Kṛṣṇa says he revealed it by his own power and out of grace, and that no one else had seen it before.",
+  "tatparyam": "“అర్జునా, నీ మీద దయతో నా యోగశక్తిని ఉపయోగించి ఈ పరమరూపాన్ని నీకు చూపించాను. వెలుగుతో నిండిన ఈ ఆదిరూపం విశ్వమంతా వ్యాపించి ఉంది, దీనికి అంతు లేదు. నువ్వు తప్ప ఈ రూపాన్ని ఇంతకుముందు మరెవరూ చూడలేదు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Ātma-yogāt points to Kṛṣṇa’s own power to reveal the form. In 11.8 he gives Arjuna divine sight so that Arjuna can behold the vision."
+ },
+ {
+  "id": "bg11-48",
+  "num": 48,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "న వేదయజ్ఞాధ్యయనైర్న దానైర్న చ క్రియాభిర్న తపోభిరుగ్రైః",
+    "iast": "na vedayajñādhyayanairna dānairna ca kriyābhirna tapobhirugraiḥ",
+    "meaning": "Neither by studying the Vedas and sacrifices, nor by gifts, rites, or severe austerities…"
+   },
+   {
+    "te": "ఏవంరూపః శక్య అహం నృలోకే ద్రష్టుం త్వదన్యేన కురుప్రవీర",
+    "iast": "evaṁrūpaḥ śakya ahaṁ nṛloke draṣṭuṁ tvadanyena kurupravīra",
+    "meaning": "…can anyone else in the human world see me in this form, O Kuru champion (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; neither"
+   },
+   {
+    "te": "వేద యజ్ఞ అధ్యయనైః",
+    "iast": "veda-yajña-adhyayanaiḥ",
+    "meaning": "by studies of the Vedas and sacrifices"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "దానైః",
+    "iast": "dānaiḥ",
+    "meaning": "by giving gifts"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "క్రియాభిః",
+    "iast": "kriyābhiḥ",
+    "meaning": "by performing rites"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "తపోభిః",
+    "iast": "tapobhiḥ",
+    "meaning": "by austerities"
+   },
+   {
+    "te": "ఉగ్రైః",
+    "iast": "ugraiḥ",
+    "meaning": "severe; intense"
+   },
+   {
+    "te": "ఏవమ్ రూపః",
+    "iast": "evam-rūpaḥ",
+    "meaning": "in such a form"
+   },
+   {
+    "te": "శక్యః",
+    "iast": "śakyaḥ",
+    "meaning": "able to be"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Kṛṣṇa"
+   },
+   {
+    "te": "నృ లోకే",
+    "iast": "nṛ-loke",
+    "meaning": "in the human world"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "త్వద్ అన్యేన",
+    "iast": "tvad-anyena",
+    "meaning": "by anyone other than you"
+   },
+   {
+    "te": "కురు ప్రవీర",
+    "iast": "kuru-pravīra",
+    "meaning": "O foremost warrior of the Kurus"
+   }
+  ],
+  "summary": "Kṛṣṇa sets Arjuna’s vision apart from what can be reached through study, ritual, giving, or austerity. He says that no one else on earth can see this form by those means.",
+  "tatparyam": "“అర్జునా, వేదాలూ యజ్ఞవిధులూ చదివినా, దానాలు చేసినా, కర్మకాండలు నిర్వహించినా, కఠినమైన తపస్సు చేసినా, మనుషుల లోకంలో నువ్వు తప్ప మరెవరూ నన్ను ఈ రూపంలో చూడలేరు” అని శ్రీకృష్ణుడు అంటున్నాడు.",
+  "note": "The long opening compound groups together study of the Vedas and study of sacrifices. Kriyābhiḥ later in the line refers to the performance of rites."
+ },
+ {
+  "id": "bg11-49",
+  "num": 49,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "te": "మా తే వ్యథా మా చ విమూఢభావో దృష్ట్వా రూపం ఘోరమీదృఙ్మమేదమ్",
+    "iast": "mā te vyathā mā ca vimūḍhabhāvo dṛṣṭvā rūpaṁ ghoramīdṛṅmamedam",
+    "meaning": "Let there be no distress or confusion in you after seeing this terrifying form of mine."
+   },
+   {
+    "te": "వ్యపేతభీః ప్రీతమనాః పునస్త్వం తదేవ మే రూపమిదం ప్రపశ్య",
+    "iast": "vyapetabhīḥ prītamanāḥ punastvaṁ tadeva me rūpamidaṁ prapaśya",
+    "meaning": "Let your fear go and take heart. Look again at that very form of mine, here before you."
+   }
+  ],
+  "words": [
+   {
+    "te": "మా",
+    "iast": "mā",
+    "meaning": "let there not be"
+   },
+   {
+    "te": "తే",
+    "iast": "te",
+    "meaning": "for you"
+   },
+   {
+    "te": "వ్యథా",
+    "iast": "vyathā",
+    "meaning": "distress; fear"
+   },
+   {
+    "te": "మా",
+    "iast": "mā",
+    "meaning": "let there not be"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "విమూఢ భావః",
+    "iast": "vimūḍha-bhāvaḥ",
+    "meaning": "a state of confusion"
+   },
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "ఘోరమ్",
+    "iast": "ghoram",
+    "meaning": "terrifying"
+   },
+   {
+    "te": "ఈదృక్",
+    "iast": "īdṛk",
+    "meaning": "such as this"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my; of mine"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "వ్యపేత భీః",
+    "iast": "vyapeta-bhīḥ",
+    "meaning": "with fear gone"
+   },
+   {
+    "te": "ప్రీత మనాః",
+    "iast": "prīta-manāḥ",
+    "meaning": "with a glad heart"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "త్వమ్",
+    "iast": "tvam",
+    "meaning": "you"
+   },
+   {
+    "te": "తత్",
+    "iast": "tat",
+    "meaning": "that"
+   },
+   {
+    "te": "ఏవ",
+    "iast": "eva",
+    "meaning": "very; the same"
+   },
+   {
+    "te": "మే",
+    "iast": "me",
+    "meaning": "of mine"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "ప్రపశ్య",
+    "iast": "prapaśya",
+    "meaning": "look upon; behold"
+   }
+  ],
+  "summary": "Kṛṣṇa reassures Arjuna after seeing how frightened he is by the universal form. He asks Arjuna to let his fear and confusion subside and look again with a glad heart.",
+  "tatparyam": "“నా భయంకరమైన రూపాన్ని చూసి నువ్వు కలతపడకు, అయోమయంలో ఉండకు. భయం వదిలి, నీకు తెలిసిన నా రూపాన్నే మళ్లీ సంతోషంగా చూడు” అని శ్రీకృష్ణుడు అర్జునుడికి ధైర్యం చెబుతున్నాడు.",
+  "note": "Tad eva, “that very one,” picks up Arjuna’s request in 11.45–46. Kṛṣṇa is directing his attention to the form he asked to see again."
+ },
+ {
+  "id": "bg11-50",
+  "num": 50,
+  "meter": "Triṣṭubh",
+  "lines": [
+   {
+    "speaker": "sanjaya",
+    "te": "ఇత్యర్జునం వాసుదేవస్తథోక్త్వా స్వకం రూపం దర్శయామాస భూయః",
+    "iast": "ityarjunaṁ vāsudevastathoktvā svakaṁ rūpaṁ darśayāmāsa bhūyaḥ",
+    "meaning": "Having spoken to Arjuna in this way, Vāsudeva (Kṛṣṇa) showed his own form again."
+   },
+   {
+    "te": "ఆశ్వాసయామాస చ భీతమేనం భూత్వా పునః సౌమ్యవపుర్మహాత్మా",
+    "iast": "āśvāsayāmāsa ca bhītamenaṁ bhūtvā punaḥ saumyavapurmahātmā",
+    "meaning": "The great one reassured the frightened Arjuna by taking on a gentle appearance again."
+   }
+  ],
+  "words": [
+   {
+    "te": "ఇతి",
+    "iast": "iti",
+    "meaning": "thus"
+   },
+   {
+    "te": "అర్జునమ్",
+    "iast": "arjunam",
+    "meaning": "to Arjuna"
+   },
+   {
+    "te": "వాసుదేవః",
+    "iast": "vāsudevaḥ",
+    "meaning": "Vāsudeva, Kṛṣṇa"
+   },
+   {
+    "te": "తథా",
+    "iast": "tathā",
+    "meaning": "in that way"
+   },
+   {
+    "te": "ఉక్త్వా",
+    "iast": "uktvā",
+    "meaning": "having spoken"
+   },
+   {
+    "te": "స్వకమ్",
+    "iast": "svakam",
+    "meaning": "his own"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "దర్శయామ్",
+    "iast": "darśayām",
+    "meaning": "with āsa, showed"
+   },
+   {
+    "te": "ఆస",
+    "iast": "āsa",
+    "meaning": "auxiliary of darśayām, “showed”"
+   },
+   {
+    "te": "భూయః",
+    "iast": "bhūyaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "ఆశ్వాసయామ్",
+    "iast": "āśvāsayām",
+    "meaning": "with āsa, reassured"
+   },
+   {
+    "te": "ఆస",
+    "iast": "āsa",
+    "meaning": "auxiliary of āśvāsayām, “reassured”"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "భీతమ్",
+    "iast": "bhītam",
+    "meaning": "frightened"
+   },
+   {
+    "te": "ఏనమ్",
+    "iast": "enam",
+    "meaning": "him; Arjuna"
+   },
+   {
+    "te": "భూత్వా",
+    "iast": "bhūtvā",
+    "meaning": "having become; taking on"
+   },
+   {
+    "te": "పునః",
+    "iast": "punaḥ",
+    "meaning": "again"
+   },
+   {
+    "te": "సౌమ్య వపుః",
+    "iast": "saumya-vapuḥ",
+    "meaning": "gentle in appearance"
+   },
+   {
+    "te": "మహా ఆత్మా",
+    "iast": "mahā-ātmā",
+    "meaning": "the great one"
+   }
+  ],
+  "summary": "Sañjaya takes over the narration as Kṛṣṇa shows his own form again. Kṛṣṇa’s gentle appearance reassures the frightened Arjuna and prepares the way for him to speak calmly.",
+  "tatparyam": "అలా చెప్పాక శ్రీకృష్ణుడు మళ్లీ తన రూపాన్ని అర్జునుడికి చూపించాడు. సౌమ్యమైన రూపంలో తిరిగి కనిపించి, భయపడుతున్న అర్జునుడికి ధైర్యం చెప్పాడని సంజయుడు చెబుతున్నాడు.",
+  "note": "The verse calls what Kṛṣṇa shows “his own form” and then describes him as gentle in appearance. Arjuna has asked for a four-armed form in 11.46, and in 11.51 he calls the gentle form human."
+ },
+ {
+  "id": "bg11-51",
+  "num": 51,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "arjuna",
+    "te": "దృష్ట్వేదం మానుషం రూపం తవసౌమ్యం జనార్దన",
+    "iast": "dṛṣṭvedaṁ mānuṣaṁ rūpaṁ tavasaumyaṁ janārdana",
+    "meaning": "Seeing this gentle human form of yours, O Janārdana (Kṛṣṇa)…"
+   },
+   {
+    "te": "ఇదానీమస్మి సంవృత్తః సచేతాః ప్రకృతిం గతః",
+    "iast": "idānīmasmi saṁvṛttaḥ sacetāḥ prakṛtiṁ gataḥ",
+    "meaning": "…I have now regained my composure and returned to my usual self."
+   }
+  ],
+  "words": [
+   {
+    "te": "దృష్ట్వా",
+    "iast": "dṛṣṭvā",
+    "meaning": "having seen"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "మానుషమ్",
+    "iast": "mānuṣam",
+    "meaning": "human"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "తవ",
+    "iast": "tava",
+    "meaning": "your"
+   },
+   {
+    "te": "సౌమ్యమ్",
+    "iast": "saumyam",
+    "meaning": "gentle; serene"
+   },
+   {
+    "te": "జనార్దన",
+    "iast": "janārdana",
+    "meaning": "O Janārdana, a name of Kṛṣṇa"
+   },
+   {
+    "te": "ఇదానీమ్",
+    "iast": "idānīm",
+    "meaning": "now"
+   },
+   {
+    "te": "అస్మి",
+    "iast": "asmi",
+    "meaning": "I am; I have"
+   },
+   {
+    "te": "సంవృత్తః",
+    "iast": "saṁvṛttaḥ",
+    "meaning": "become"
+   },
+   {
+    "te": "స చేతాః",
+    "iast": "sa-cetāḥ",
+    "meaning": "clear-minded; composed"
+   },
+   {
+    "te": "ప్రకృతిమ్",
+    "iast": "prakṛtim",
+    "meaning": "my usual state"
+   },
+   {
+    "te": "గతః",
+    "iast": "gataḥ",
+    "meaning": "returned; come back"
+   }
+  ],
+  "summary": "Arjuna says the sight of Kṛṣṇa’s gentle human form has brought him back to himself. His composure returns after the fear and confusion that overwhelmed him during the vision.",
+  "tatparyam": "“కృష్ణా, నీ సౌమ్యమైన మానవ రూపాన్ని చూసి ఇప్పుడు తేరుకున్నాను. నా మనసు కుదుటపడింది, మళ్లీ నా మామూలు స్థితికి వచ్చాను” అని అర్జునుడు శ్రీకృష్ణుడితో చెబుతున్నాడు.",
+  "note": "Prakṛti here means Arjuna’s usual disposition. In 11.24 he could find neither composure nor peace, so this verse answers that earlier moment of distress."
+ },
+ {
+  "id": "bg11-52",
+  "num": 52,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "speaker": "bhagavan",
+    "te": "సుదుర్దర్శమిదం రూపం దృష్టవానసి యన్మమ",
+    "iast": "sudurdarśamidaṁ rūpaṁ dṛṣṭavānasi yanmama",
+    "meaning": "This form of mine that you have seen is very hard to behold."
+   },
+   {
+    "te": "దేవా అప్యస్య రూపస్య నిత్యం దర్శనకాంక్షిణః",
+    "iast": "devā apyasya rūpasya nityaṁ darśanakāṅkṣiṇaḥ",
+    "meaning": "Even the gods are always longing to see this form."
+   }
+  ],
+  "words": [
+   {
+    "te": "సుదుర్దర్శమ్",
+    "iast": "sudurdarśam",
+    "meaning": "very hard to behold"
+   },
+   {
+    "te": "ఇదమ్",
+    "iast": "idam",
+    "meaning": "this"
+   },
+   {
+    "te": "రూపమ్",
+    "iast": "rūpam",
+    "meaning": "form"
+   },
+   {
+    "te": "దృష్టవాన్",
+    "iast": "dṛṣṭavān",
+    "meaning": "have seen"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are; with dṛṣṭavān, you have seen"
+   },
+   {
+    "te": "యత్",
+    "iast": "yat",
+    "meaning": "which; that"
+   },
+   {
+    "te": "మమ",
+    "iast": "mama",
+    "meaning": "my; of mine"
+   },
+   {
+    "te": "దేవాః",
+    "iast": "devāḥ",
+    "meaning": "gods"
+   },
+   {
+    "te": "అపి",
+    "iast": "api",
+    "meaning": "even"
+   },
+   {
+    "te": "అస్య",
+    "iast": "asya",
+    "meaning": "of this"
+   },
+   {
+    "te": "రూపస్య",
+    "iast": "rūpasya",
+    "meaning": "of the form"
+   },
+   {
+    "te": "నిత్యమ్",
+    "iast": "nityam",
+    "meaning": "always"
+   },
+   {
+    "te": "దర్శన కాంక్షిణః",
+    "iast": "darśana-kāṅkṣiṇaḥ",
+    "meaning": "longing to see"
+   }
+  ],
+  "summary": "Kṛṣṇa returns to the rarity of the vision now that Arjuna has regained his composure. Even the gods, he says, are always eager for a sight of the form Arjuna has seen.",
+  "tatparyam": "“అర్జునా, నువ్వు చూసిన నా ఈ రూపాన్ని చూడడం చాలా కష్టం. దేవతలు కూడా ఈ రూపాన్ని చూడాలని ఎప్పుడూ కోరుకుంటూ ఉంటారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Rāmānuja and Viśvanātha Cakravartī read “this form” as the universal form. Baladeva Vidyābhūṣaṇa takes it to mean Kṛṣṇa’s familiar human form, which Arjuna has just welcomed in 11.51."
+ },
+ {
+  "id": "bg11-53",
+  "num": 53,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "నాహం వేదైర్న తపసా న దానేన న చేజ్యయా",
+    "iast": "nāhaṁ vedairna tapasā na dānena na cejyayā",
+    "meaning": "Neither by the Vedas, nor by austerity, nor by gifts, nor by sacrifice…"
+   },
+   {
+    "te": "శక్య ఏవంవిధో ద్రష్టుం దృష్టవానసి మాం యథా",
+    "iast": "śakya evaṁvidho draṣṭuṁ dṛṣṭavānasi māṁ yathā",
+    "meaning": "…can I be seen in this form, the way you have seen me."
+   }
+  ],
+  "words": [
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "not; neither"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Kṛṣṇa"
+   },
+   {
+    "te": "వేదైః",
+    "iast": "vedaiḥ",
+    "meaning": "by means of the Vedas"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "తపసా",
+    "iast": "tapasā",
+    "meaning": "by austerity"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "దానేన",
+    "iast": "dānena",
+    "meaning": "by giving gifts"
+   },
+   {
+    "te": "న",
+    "iast": "na",
+    "meaning": "nor"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "ఇజ్యయా",
+    "iast": "ijyayā",
+    "meaning": "by sacrifice; by ritual worship"
+   },
+   {
+    "te": "శక్యః",
+    "iast": "śakyaḥ",
+    "meaning": "able to be"
+   },
+   {
+    "te": "ఏవమ్ విధః",
+    "iast": "evam-vidhaḥ",
+    "meaning": "in such a form"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "దృష్టవాన్",
+    "iast": "dṛṣṭavān",
+    "meaning": "have seen"
+   },
+   {
+    "te": "అసి",
+    "iast": "asi",
+    "meaning": "you are; with dṛṣṭavān, you have seen"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me"
+   },
+   {
+    "te": "యథా",
+    "iast": "yathā",
+    "meaning": "as; in the way that"
+   }
+  ],
+  "summary": "Kṛṣṇa repeats that Vedic learning, austerity, gifts, and sacrifice cannot bring about the sight Arjuna has had. The next verse takes up how Kṛṣṇa can be known and seen in this way.",
+  "tatparyam": "“నువ్వు నన్ను చూసినట్టుగా ఈ రూపంలో చూడాలంటే వేదాలు, తపస్సు, దానం, యజ్ఞం ఏవీ సరిపోవు” అని శ్రీకృష్ణుడు అర్జునుడికి చెబుతున్నాడు.",
+  "note": "Ijyā refers to an act of sacrificial worship. Compare 11.48, where studying sacrifices and performing rites appear separately in the list of practices."
+ },
+ {
+  "id": "bg11-54",
+  "num": 54,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "భక్త్యా త్వనన్యయా శక్య అహమేవంవిధోఽర్జున",
+    "iast": "bhaktyā tvananyayā śakya ahamevaṁvidho'rjuna",
+    "meaning": "But through devotion to me alone, O Arjuna, I can, in this form…"
+   },
+   {
+    "te": "జ్ఞాతుం ద్రష్టుం చ తత్త్వేన ప్రవేష్టుం చ పరంతప",
+    "iast": "jñātuṁ draṣṭuṁ ca tattvena praveṣṭuṁ ca parantapa",
+    "meaning": "…be truly known, seen, and entered into, O subduer of foes (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "భక్త్యా",
+    "iast": "bhaktyā",
+    "meaning": "by devotion"
+   },
+   {
+    "te": "తు",
+    "iast": "tu",
+    "meaning": "but; however"
+   },
+   {
+    "te": "అనన్యయా",
+    "iast": "ananyayā",
+    "meaning": "single-minded; directed to no other"
+   },
+   {
+    "te": "శక్యః",
+    "iast": "śakyaḥ",
+    "meaning": "able to be"
+   },
+   {
+    "te": "అహమ్",
+    "iast": "aham",
+    "meaning": "I, Kṛṣṇa"
+   },
+   {
+    "te": "ఏవమ్ విధః",
+    "iast": "evam-vidhaḥ",
+    "meaning": "in such a form"
+   },
+   {
+    "te": "అర్జున",
+    "iast": "arjuna",
+    "meaning": "O Arjuna"
+   },
+   {
+    "te": "జ్ఞాతుమ్",
+    "iast": "jñātum",
+    "meaning": "to know"
+   },
+   {
+    "te": "ద్రష్టుమ్",
+    "iast": "draṣṭum",
+    "meaning": "to see"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "తత్త్వేన",
+    "iast": "tattvena",
+    "meaning": "in reality; as I truly am"
+   },
+   {
+    "te": "ప్రవేష్టుమ్",
+    "iast": "praveṣṭum",
+    "meaning": "to enter"
+   },
+   {
+    "te": "చ",
+    "iast": "ca",
+    "meaning": "and"
+   },
+   {
+    "te": "పరంతప",
+    "iast": "parantapa",
+    "meaning": "O subduer of foes"
+   }
+  ],
+  "summary": "Kṛṣṇa says that devotion directed to him alone makes it possible to know him as he truly is, see him, and enter into him. This answers how the sight unavailable through the practices listed in 11.53 can be attained.",
+  "tatparyam": "“అర్జునా, నా మీదే మనసు నిలిపిన భక్తితో నన్ను ఈ రూపంలో ఉన్నది ఉన్నట్టుగా తెలుసుకోవచ్చు, చూడవచ్చు, నాలో ప్రవేశించవచ్చు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "Ananyā qualifies bhakti as devotion wholly directed to Kṛṣṇa. The verse gives that devotion three consequences in sequence, using verbs for knowing, seeing, and entering."
+ },
+ {
+  "id": "bg11-55",
+  "num": 55,
+  "meter": "Anuṣṭubh",
+  "lines": [
+   {
+    "te": "మత్కర్మకృన్మత్పరమో మద్భక్తః సంగవర్జితః",
+    "iast": "matkarmakṛnmatparamo madbhaktaḥ saṅgavarjitaḥ",
+    "meaning": "Acting for me, taking me as their highest goal, devoted to me, and free from attachment…"
+   },
+   {
+    "te": "నిర్వైరః సర్వభూతేషు యః స మామేతి పాండవ",
+    "iast": "nirvairaḥ sarvabhūteṣu yaḥ sa māmeti pāṇḍava",
+    "meaning": "…whoever bears no ill will toward any being comes to me, O Pāṇḍava (Arjuna)."
+   }
+  ],
+  "words": [
+   {
+    "te": "మత్ కర్మ కృత్",
+    "iast": "mat-karma-kṛt",
+    "meaning": "one who acts for me"
+   },
+   {
+    "te": "మత్ పరమః",
+    "iast": "mat-paramaḥ",
+    "meaning": "one whose highest goal is me"
+   },
+   {
+    "te": "మద్ భక్తః",
+    "iast": "mad-bhaktaḥ",
+    "meaning": "one devoted to me"
+   },
+   {
+    "te": "సంగ వర్జితః",
+    "iast": "saṅga-varjitaḥ",
+    "meaning": "free from attachment"
+   },
+   {
+    "te": "నిర్వైరః",
+    "iast": "nirvairaḥ",
+    "meaning": "free from ill will"
+   },
+   {
+    "te": "సర్వ భూతేషు",
+    "iast": "sarva-bhūteṣu",
+    "meaning": "toward all beings"
+   },
+   {
+    "te": "యః",
+    "iast": "yaḥ",
+    "meaning": "whoever"
+   },
+   {
+    "te": "సః",
+    "iast": "saḥ",
+    "meaning": "that person"
+   },
+   {
+    "te": "మామ్",
+    "iast": "mām",
+    "meaning": "me; to me"
+   },
+   {
+    "te": "ఏతి",
+    "iast": "eti",
+    "meaning": "comes; reaches"
+   },
+   {
+    "te": "పాండవ",
+    "iast": "pāṇḍava",
+    "meaning": "O son of Pāṇḍu"
+   }
+  ],
+  "summary": "Kṛṣṇa closes the chapter by describing the devotee who reaches him. Such a person makes Kṛṣṇa their highest goal, acts for him, and lives without attachment or ill will toward any being.",
+  "tatparyam": "“అర్జునా, నా కోసం కర్మలు చేస్తూ, నన్నే పరమ లక్ష్యంగా పెట్టుకుని, నాపై భక్తితో ఉంటూ, దేనిపైనా మమకారం గానీ ఏ జీవిపట్లా ద్వేషం గానీ లేకుండా జీవించేవారు నన్ను చేరుకుంటారు” అని శ్రీకృష్ణుడు చెబుతున్నాడు.",
+  "note": "A common traditional reading takes this verse as the essence of the Gītā’s path of devotion. Its call to bear no ill will toward any being recurs in 12.13."
+ }
+]
